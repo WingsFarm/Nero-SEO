@@ -43,13 +43,13 @@ Write a full blog post about: **${topic}**
 ## Required Output Format
 Deliver the post in this exact order:
 
-**Title (H1)** — Hebrew, includes primary keyword, 50–65 characters
-**Meta Title** — SEO optimized, includes primary keyword, may include NERO
-**Meta Description** — 140–160 characters, Hebrew, clear benefit, encourages click
-**URL Slug** — English, lowercase, hyphen-separated, keyword-focused
-**Full Article** — Written in Hebrew, structured with H2/H3 headings
-**Suggested Internal Links** — natural anchor text suggestions (if applicable)
-**Image Prompt** — a short prompt suitable for image generation
+**Title (H1)** - Hebrew, includes primary keyword, 50–65 characters
+**Meta Title** - SEO optimized, includes primary keyword, may include NERO
+**Meta Description** - 140–160 characters, Hebrew, clear benefit, encourages click
+**URL Slug** - English, lowercase, hyphen-separated, keyword-focused
+**Full Article** - Written in Hebrew, structured with H2/H3 headings
+**Suggested Internal Links** - natural anchor text suggestions (if applicable)
+**Image Prompt** - a short prompt suitable for image generation
 
 Where internal links are appropriate, write: [INTERNAL_LINK: anchor text]`,
           },

@@ -9,7 +9,7 @@ export function registerGenerateImageTool(server: McpServer) {
     "generate_image",
     "Generate a blog post image using DALL-E and return the URL with SEO-ready alt text",
     {
-      topic: z.string().describe("Blog post topic — used to craft the image prompt"),
+      topic: z.string().describe("Blog post topic - used to craft the image prompt"),
       style: z.enum(["realistic", "illustration", "minimal", "infographic"]).optional().default("illustration"),
       alt_text: z.string().optional().describe("Custom alt text. If omitted, one is generated from the topic."),
     },
@@ -25,7 +25,7 @@ export function registerGenerateImageTool(server: McpServer) {
       }
 
       const imagePrompt = `${style} style blog header image about: ${topic}. Clean, professional, suitable for a blog post.`;
-      const finalAltText = alt_text ?? `${topic} — blog post illustration`;
+      const finalAltText = alt_text ?? `${topic} - blog post illustration`;
 
       const response = await fetch("https://api.openai.com/v1/images/generations", {
         method: "POST",

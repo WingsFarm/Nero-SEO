@@ -1,11 +1,11 @@
-# SEO Writing Rules — NERO Blog
+# SEO Writing Rules - NERO Blog
 
 ## Title
 - Written in Hebrew
-- Clear and direct — no clickbait
+- Clear and direct - no clickbait
 - Includes the primary keyword
 - 50–65 characters if possible
-- **Do NOT add an `<h1>` tag in the HTML** — Shopify automatically renders the post title as H1. The HTML body must start with `<p>` or `<h2>`.
+- **Do NOT add an `<h1>` tag in the HTML** - Shopify automatically renders the post title as H1. The HTML body must start with `<p>` or `<h2>`.
 
 ## Meta Title
 - SEO optimized
@@ -17,7 +17,7 @@
 - Written in Hebrew
 - States a clear benefit
 - Encourages the click
-- Natural language — no keyword stuffing
+- Natural language - no keyword stuffing
 
 ## URL Slug
 - Written in **English**
@@ -29,7 +29,7 @@
 ## Article Length
 - Target: **900–1500 words**
 - Deep enough to rank, structured for readability
-- Do not pad artificially — if the topic requires less, prioritize clarity over length
+- Do not pad artificially - if the topic requires less, prioritize clarity over length
 
 ## Keyword Usage
 - Primary keyword in: H1, first 100 words, at least 2 H2 headings, meta description
@@ -65,7 +65,7 @@ Every article must include:
 
 ## Internal Links
 - Add 2–4 internal links per post
-- Use natural, descriptive anchor text — never "click here"
+- Use natural, descriptive anchor text - never "click here"
 - Link to NERO collections or related blog posts when relevant
 - **All links must open in a new tab:** include `target="_blank" rel="noopener noreferrer"` on every `<a>` tag
 - **Link distribution per post:**
@@ -82,18 +82,18 @@ Every article must include:
 
 ## Formatting
 - All posts must use the structure and inline styles from `context/blog-template.html`
-- HTML is pasted directly into Shopify — inline styles are required, no external CSS classes
+- HTML is pasted directly into Shopify - inline styles are required, no external CSS classes
 - No emojis
-- **Bold** only for key concepts — do not overuse
+- **Bold** only for key concepts - do not overuse
 - No large unbroken text blocks
 - Always include the CTA block at the end
 - Always include the header image tag at the top with the correct alt text
 - **CTA block must link to the most relevant collection, not always `/collections/all`:**
-  - `/collections/ocean-gems` — posts about ocean-themed products, Meduza, Beluga, Lagoon, Reef
-  - `/collections/wild-spirit` — posts about natural stones, beaded necklaces, Onyx, Tulum, Marine, Kai, Bloom
-  - `/collections/essence-of-god` — posts about minimalist chains/bracelets, Helios, Eros, Zeus, Apollo, Aura, Neptune
-  - `/collections/minimalist` — posts about clean lines, stacking, first jewelry, everyday wear, Orca, Manta, Piranha, Barracuda, Polar
-  - `/collections/best-sellers` — general posts with no clear collection fit (style guides, mistakes, dosage, layering)
+  - `/collections/ocean-gems` - posts about ocean-themed products, Meduza, Beluga, Lagoon, Reef
+  - `/collections/wild-spirit` - posts about natural stones, beaded necklaces, Onyx, Tulum, Marine, Kai, Bloom
+  - `/collections/essence-of-god` - posts about minimalist chains/bracelets, Helios, Eros, Zeus, Apollo, Aura, Neptune
+  - `/collections/minimalist` - posts about clean lines, stacking, first jewelry, everyday wear, Orca, Manta, Piranha, Barracuda, Polar
+  - `/collections/best-sellers` - general posts with no clear collection fit (style guides, mistakes, dosage, layering)
 
 ## Authority & Credibility
 - Reference material facts when relevant (e.g., 316L stainless steel properties)

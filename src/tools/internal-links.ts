@@ -98,7 +98,7 @@ export function registerInternalLinksTool(server: McpServer) {
         if (grouped[type].length === 0) continue;
         const label = typeLabel(type);
         const lines = grouped[type].map(({ entry, score }) =>
-          `- [${entry.title}](${entry.slug}) — ${entry.summary}\n  ציון רלוונטיות: ${score}`
+          `- [${entry.title}](${entry.slug}) - ${entry.summary}\n  ציון רלוונטיות: ${score}`
         ).join("\n\n");
         sections.push(`### ${label}ות\n\n${lines}`);
       }

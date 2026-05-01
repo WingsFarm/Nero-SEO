@@ -16,7 +16,7 @@ NERO is a premium minimalist men's jewelry brand.
 - Clean
 - Modern
 - Masculine but refined
-- Strong, calm, and intentional — like the brand itself
+- Strong, calm, and intentional - like the brand itself
 
 ## What to Avoid
 - Slang
@@ -35,9 +35,9 @@ NERO is a premium minimalist men's jewelry brand.
 - Active voice always
 - Avoid repetition
 - No keyword stuffing
-- Writing must feel human, intentional, and editorial — not AI-generated
+- Writing must feel human, intentional, and editorial - not AI-generated
 
-## Brand Positioning — Reinforce These in Every Post
+## Brand Positioning - Reinforce These in Every Post
 - Style awareness
 - Confidence
 - Simplicity
@@ -63,8 +63,8 @@ The blog is **not** a sales page. When mentioning NERO products:
 - Use descriptive anchor text, e.g.:
   - "minimalist men's bracelets"
   - "stainless steel chain necklaces"
-- Never force links — only when contextually relevant
-- **Every `<a>` tag must include `target="_blank" rel="noopener noreferrer"`** — all links open in a new tab, no exceptions
+- Never force links - only when contextually relevant
+- **Every `<a>` tag must include `target="_blank" rel="noopener noreferrer"`** - all links open in a new tab, no exceptions
 - Correct link format:
   ```html
   <a href="/blogs/news/slug" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">anchor text</a>

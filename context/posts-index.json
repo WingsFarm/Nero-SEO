@@ -481,5 +481,26 @@
       { "anchor": "המדריך המלא לאצבעות וטבעות גבריות", "slug": "/blogs/news/men-ring-which-finger" }
     ],
     "image_alt": "טבעת נישואין לגבר על קמיצת יד ימין - טבעת מינימליסטית מפלדת אל-חלד"
+  },
+  {
+    "title": "תכשיטים בהשראת הים: שפת העיצוב של הסגנון הימי הגברי",
+    "slug": "/blogs/news/ocean-inspired-jewelry-men",
+    "meta_title": "תכשיטים בהשראת הים לגברים: המדריך המלא | NERO STUDIO",
+    "meta_description": "מה הופך תכשיט ל'בהשראת ים', למה הסגנון עובד לגבר ישראלי, ואיך לשלב פריט בסגנון חוף בלוק יומיומי בלי שייראה תחפושת.",
+    "main_keyword": "תכשיטים בהשראת הים",
+    "secondary_keywords": ["תכשיטי חוף לגבר", "תכשיטים בסגנון ים", "תכשיטי ים לגברים", "Ocean Gems", "תכשיטים מינימליסטיים לחוף", "סגנון ימי גברי"],
+    "topics": ["תכשיטים בהשראת ים", "סגנון ימי", "חוף", "Ocean Gems", "טקסטורות אורגניות", "אבני ים", "אקוואמרין", "אבן ירח", "פלדת 316L", "תכשיטים לגברים"],
+    "summary": "מדריך לסגנון העיצובי של תכשיטי גברים בהשראת הים - שלושת מרכיבי השפה (טקסטורה, צורה, גוון), למה הסגנון עובד לגבר ישראלי, שלוש קטגוריות מרכזיות וקולקציית Ocean Gems",
+    "published_at": "2026-05-01",
+    "word_count": 770,
+    "funnel_stage": "tofu",
+    "internal_links": [
+      { "anchor": "מדריך עמידות התכשיטים למים", "slug": "/blogs/news/waterproof-jewelry-men" },
+      { "anchor": "המדריך לפלדת אל-חלד", "slug": "/blogs/news/what-is-stainless-steel" },
+      { "anchor": "המדריך לשרשרת חרוזים לגבר", "slug": "/blogs/news/beaded-necklace-men" },
+      { "anchor": "מדריך מהמשרד לבר", "slug": "/blogs/news/business-to-bar-jewelry" },
+      { "anchor": "Ocean Gems", "slug": "/collections/ocean-gems" }
+    ],
+    "image_alt": "תכשיטי חוף לגבר בהשראת הים - שרשרת וצמיד מינימליסטיים מפלדת אל-חלד על רקע חול וים"
   }
 ]

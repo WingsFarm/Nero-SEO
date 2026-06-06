@@ -74,7 +74,7 @@ These are non-negotiable because the content is pasted directly into Shopify's e
 2. **Inline styles only.** No external CSS classes - Shopify strips them.
 3. **Every `<a>` tag must include `target="_blank" rel="noopener noreferrer"`.** No exceptions, internal links included.
 4. Use the exact structure and inline styles from `context/blog-template.html`.
-5. **Do NOT add a hero image `<img>` tag in the HTML body.** Hero image is uploaded directly in Shopify admin — Shopify renders it above the post content automatically.
+5. **Do NOT add a hero image `<img>` tag in the HTML body.** Hero image is uploaded directly in Shopify admin - Shopify renders it above the post content automatically.
 6. Always include the CTA block at the end, pointing to the **correct collection** (see Section 9).
 
 ---
@@ -180,7 +180,7 @@ The CTA block at the bottom of every post must point to the **most relevant coll
 ## 9. Images
 
 - Every post needs **at least one** image. The header image is required.
-- **Hero image is uploaded via Shopify admin** — do not add it to the HTML body. Shopify renders it automatically above post content.
+- **Hero image is uploaded via Shopify admin** - do not add it to the HTML body. Shopify renders it automatically above post content.
 - Save images inside the post folder: `context/posts/{slug}/images/`. **Never** use the top-level `context/images/` folder.
 - Compress before uploading (target < 200 KB for hero images).
 - Alt text:
@@ -195,7 +195,7 @@ Full image rules: `context/image-guidelines.md`.
 
 ## 10. Schema Markup - Theme Only, Never in HTML Body
 
-Shopify does not add Article schema for blog posts by default. Schema must be added **via the Shopify theme** (`article.liquid` or equivalent) — **never** injected into the post HTML body.
+Shopify does not add Article schema for blog posts by default. Schema must be added **via the Shopify theme** (`article.liquid` or equivalent) - **never** injected into the post HTML body.
 
 **Rule:** Never add `<!-- SCHEMA MARKUP -->` or any JSON-LD `<script>` block inside the post HTML. It belongs in the theme, not the content.
 
@@ -231,7 +231,7 @@ Verify every item before publishing:
 - [ ] Link distribution roughly 50–60% posts / 20–30% products / 10–20% collections
 - [ ] Every `<a>` has `target="_blank" rel="noopener noreferrer"`
 - [ ] At least one image, stored in `context/posts/{slug}/images/`, with Hebrew alt text
-- [ ] Hero image uploaded via Shopify admin — **not** added as `<img>` in HTML body
+- [ ] Hero image uploaded via Shopify admin - **not** added as `<img>` in HTML body
 - [ ] CTA block present at bottom of HTML
 - [ ] CTA block points to the correct collection per Section 8 - not `/collections/all` by default
 - [ ] No banned filler phrases (Section 6)

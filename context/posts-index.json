@@ -745,5 +745,74 @@
       { "anchor": "פלדת אל חלד 316L", "slug": "/products/beluga-necklace" }
     ],
     "image_alt": "מדריך לבחירת שרשרת חרוזים לגבר – חרוזי אבנות טבעיות על רקע כהה"
+  },
+  {
+    "title": "תכשיטים בהשראת הים: הסיפור מאחורי הקולקציה",
+    "slug": "/blogs/news/ocean-gems-collection-story",
+    "meta_title": "תכשיטים בהשראת הים לגברים: הסיפור מאחורי Ocean Gems | NERO STUDIO",
+    "meta_description": "מה מושך גברים לסגנון הים, מה מסמלים אוקטופוס ומדוזה ומנטה, ואיך בונים לוק חוף שנראה מכוון ולא מקרי.",
+    "main_keyword": "תכשיטים בהשראת הים",
+    "secondary_keywords": [
+      "תכשיטי חוף לגבר",
+      "ocean inspired jewelry men",
+      "Ocean Gems",
+      "סמלים בתכשיטים לגברים",
+      "לוק חוף לגבר",
+      "אבן ירח תכשיטים גברים"
+    ],
+    "topics": [
+      "תכשיטים בהשראת ים",
+      "Ocean Gems",
+      "סמלים ימיים",
+      "אוקטופוס",
+      "מדוזה",
+      "מנטה",
+      "אבן ירח",
+      "חוטי שעווה",
+      "לוק חוף",
+      "פלדת 316L",
+      "תכשיטים לגברים"
+    ],
+    "summary": "פוסט brand storytelling על קולקציית Ocean Gems: מה מושך גברים לסגנון הים, המשמעות מאחורי שמות הפריטים (Meduza, Octopus, Manta, Reef), חומרים שמרגישים ים, ומדריך לוק חוף מכוון",
+    "published_at": "2026-06-06",
+    "word_count": 1050,
+    "funnel_stage": "tofu",
+    "internal_links": [
+      { "anchor": "שפת העיצוב של הסגנון הימי", "slug": "/blogs/news/ocean-inspired-jewelry-men" },
+      { "anchor": "למה הסגנון הימי חזר", "slug": "/blogs/news/nautical-style-comeback-men" },
+      { "anchor": "מדריך עמידות למים", "slug": "/blogs/news/waterproof-jewelry-men" },
+      { "anchor": "צמיד Reef", "slug": "/products/reef-bracelet" },
+      { "anchor": "שרשרת Lagoon", "slug": "/products/lagoon-necklace" },
+      { "anchor": "Ocean Gems", "slug": "/collections/ocean-gems" }
+    ],
+    "image_alt": "תכשיטי גברים בהשראת הים - צמיד וטבעת מפלדת אל-חלד על רקע חול כהה וים תיכוני"
+  },
+  {
+    "title": "עמידות במים: תכשיטים שאפשר לקחת לים, לבריכה ולמקלחת (ומה לא)",
+    "slug": "/blogs/news/sea-pool-shower-jewelry-men",
+    "meta_title": "תכשיטים עמידים במים לגברים: ים, בריכה, מקלחת | NERO STUDIO",
+    "meta_description": "אילו תכשיטים שורדים ים, בריכה ומקלחת ואילו לא? דירוג חומרים מלא, 10 הטעויות שגורמות להשחרה - ומה לקחת לחוף ללא פחד. קרא את המדריך.",
+    "main_keyword": "תכשיטים עמידים במים",
+    "secondary_keywords": [
+      "תכשיט לים גבר",
+      "תכשיט לבריכה גבר",
+      "תכשיט שלא משחיר",
+      "waterproof תכשיטים גברים",
+      "תכשיטים לים ובריכה",
+      "פלדת 316L עמידות למים"
+    ],
+    "topics": ["עמידות למים", "ים", "בריכה", "מקלחת", "פלדת 316L", "ציפוי IP", "כסף 925", "חומרים", "שגיאות נפוצות", "תחזוקה", "Ocean Gems"],
+    "summary": "מדריך מעשי לתכשיטים עמידים במים: דירוג חומרים לפי עמידות לים ובריכה, 10 הטעויות שגורמות לתכשיטים להשחיר, ואיזה תכשיטי NERO אפשר לקחת לחוף בלי לחשוב פעמיים",
+    "published_at": "2026-06-06",
+    "word_count": 1050,
+    "funnel_stage": "tofu",
+    "internal_links": [
+      { "anchor": "פלדת 316L", "slug": "/blogs/news/stainless-steel-316l" },
+      { "anchor": "כסף 925 מחמצן", "slug": "/blogs/news/stainless-steel-vs-silver" },
+      { "anchor": "עמידות למים בשגרה היומיומית", "slug": "/blogs/news/waterproof-jewelry-men" },
+      { "anchor": "צמיד Eros", "slug": "/products/eros-bracelet" }
+    ],
+    "image_alt": "תכשיטי פלדת 316L גבריים עמידים במים - צמיד ושרשרת מינימליסטיים על חוף ים עם גלים",
+    "image_prompt": "Minimalist men's stainless steel bracelet and chain necklace resting on wet sand at the Mediterranean shoreline, shallow seawater washing gently over them, warm golden afternoon light, close-up editorial composition, monochromatic dark silver tones, clean and sharp focus, no text, no hands, no faces"
   }
 ]

@@ -74,7 +74,7 @@ These are non-negotiable because the content is pasted directly into Shopify's e
 2. **Inline styles only.** No external CSS classes - Shopify strips them.
 3. **Every `<a>` tag must include `target="_blank" rel="noopener noreferrer"`.** No exceptions, internal links included.
 4. Use the exact structure and inline styles from `context/blog-template.html`.
-5. Always include the header image at the top with descriptive Hebrew alt text.
+5. **Do NOT add a hero image `<img>` tag in the HTML body.** Hero image is uploaded directly in Shopify admin — Shopify renders it above the post content automatically.
 6. Always include the CTA block at the end, pointing to the **correct collection** (see Section 9).
 
 ---
@@ -154,7 +154,8 @@ When a new post is published, add an entry to `posts-index.json` immediately wit
 - `summary` (1–2 sentences)
 - `published_at` (YYYY-MM-DD), `word_count`, `funnel_stage` (`tofu` / `mofu` / `bofu`)
 - `internal_links` - the actual links used in the post
-- `image_alt`
+- `image_alt` - Hebrew, natural sentence with primary keyword where it fits
+- `image_prompt` - English, detailed visual description for AI image generation (composition, materials, lighting, mood; no text, no hands unless intentional)
 
 A new post is not "done" until it appears in `posts-index.json`.
 
@@ -179,6 +180,7 @@ The CTA block at the bottom of every post must point to the **most relevant coll
 ## 9. Images
 
 - Every post needs **at least one** image. The header image is required.
+- **Hero image is uploaded via Shopify admin** — do not add it to the HTML body. Shopify renders it automatically above post content.
 - Save images inside the post folder: `context/posts/{slug}/images/`. **Never** use the top-level `context/images/` folder.
 - Compress before uploading (target < 200 KB for hero images).
 - Alt text:
@@ -191,26 +193,11 @@ Full image rules: `context/image-guidelines.md`.
 
 ---
 
-## 10. Schema Markup - Add to All Blog Posts
+## 10. Schema Markup - Theme Only, Never in HTML Body
 
-Shopify does not add Article schema for blog posts by default. Each post should include the following JSON-LD inside the post body (or via the theme):
+Shopify does not add Article schema for blog posts by default. Schema must be added **via the Shopify theme** (`article.liquid` or equivalent) — **never** injected into the post HTML body.
 
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "[Hebrew post title]",
-  "image": ["[Hero image URL]"],
-  "datePublished": "[YYYY-MM-DD]",
-  "author": { "@type": "Organization", "name": "NERO Studio" },
-  "publisher": {
-    "@type": "Organization",
-    "name": "NERO Studio",
-    "logo": { "@type": "ImageObject", "url": "[Logo URL]" }
-  },
-  "mainEntityOfPage": "[Full post URL]"
-}
-```
+**Rule:** Never add `<!-- SCHEMA MARKUP -->` or any JSON-LD `<script>` block inside the post HTML. It belongs in the theme, not the content.
 
 For product pages and the store homepage, ensure `Product` and `Organization` schema are in place - these are usually theme-controlled; audit once.
 
@@ -244,11 +231,12 @@ Verify every item before publishing:
 - [ ] Link distribution roughly 50–60% posts / 20–30% products / 10–20% collections
 - [ ] Every `<a>` has `target="_blank" rel="noopener noreferrer"`
 - [ ] At least one image, stored in `context/posts/{slug}/images/`, with Hebrew alt text
-- [ ] Header image present at top, CTA block present at bottom
+- [ ] Hero image uploaded via Shopify admin — **not** added as `<img>` in HTML body
+- [ ] CTA block present at bottom of HTML
 - [ ] CTA block points to the correct collection per Section 8 - not `/collections/all` by default
 - [ ] No banned filler phrases (Section 6)
-- [ ] Article schema JSON-LD included
-- [ ] Entry added to `posts-index.json` with all required fields
+- [ ] No `<!-- SCHEMA MARKUP -->` or JSON-LD in the HTML body (schema is theme-managed)
+- [ ] Entry added to `posts-index.json` with all required fields including `image_alt` and `image_prompt`
 
 ---
 

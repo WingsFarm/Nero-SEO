@@ -1,0 +1,268 @@
+{
+  "_doc": "Registry of every image used on nerostudio.co.il blog. Check before using any new image; scripts/fetch-pixabay.mjs refuses IDs already here. Append on every new image.",
+  "images": [
+    {
+      "source": "unsplash",
+      "id": "fdiXdOdYtLE",
+      "post": "316l-vs-304-stainless-steel",
+      "file": "316l-vs-304-stainless-steel-hero.jpg",
+      "credit": "Vinicius \"amnx\" Amano (@viniciusamano)"
+    },
+    {
+      "source": "unsplash",
+      "id": "rA0JizhDDPQ",
+      "post": "anniversary-gift-men-jewelry",
+      "file": "anniversary-gift-men-jewelry-hero.jpg",
+      "credit": "Alexey Demidov (@alexeydemidov)"
+    },
+    {
+      "source": "unsplash",
+      "id": "TGCe4hfihLo",
+      "post": "chain-link-types-guide-men",
+      "file": "chain-link-types-guide-men-hero.jpg",
+      "credit": "Tao Yuan (@peek_a_boo_who)"
+    },
+    {
+      "source": "unsplash",
+      "id": "vpEiDfZVoGo",
+      "post": "chain-vs-beaded-necklace-men",
+      "file": "chain-vs-beaded-necklace-men-hero.webp",
+      "credit": "The Cleveland Museum of Art (@clevelandart)"
+    },
+    {
+      "source": "unsplash",
+      "id": "AIEpvj61ROg",
+      "post": "formal-event-jewelry-men",
+      "file": "formal-event-jewelry-men-hero.webp",
+      "credit": "1MilliKarat (@1millikarat)"
+    },
+    {
+      "source": "unsplash",
+      "id": "yYUqkTt96iA",
+      "post": "gold-chain-men-guide",
+      "file": "gold-chain-men-guide-hero.webp",
+      "credit": "Norbert Buduczki (@buduczki)"
+    },
+    {
+      "source": "unsplash",
+      "id": "aldDZePniqg",
+      "post": "gold-vs-silver-skin-tone-men",
+      "file": "gold-vs-silver-skin-tone-men-hero.webp",
+      "credit": "Syed F Hashemi (@sfhashemi)"
+    },
+    {
+      "source": "unsplash",
+      "id": "DnJioJ8nhxI",
+      "post": "groom-jewelry-guide-men",
+      "file": "groom-jewelry-guide-men-hero.jpg",
+      "credit": "Alvin Mahmudov (@alvinmahmudov)"
+    },
+    {
+      "source": "unsplash",
+      "id": "O02oK7YFcDs",
+      "post": "how-to-choose-ring-men",
+      "file": "how-to-choose-ring-men-hero.jpg",
+      "credit": "Mikhail Pushkarev (@dismilated)"
+    },
+    {
+      "source": "unsplash",
+      "id": "T13d-JxZyiY",
+      "post": "hypoallergenic-jewelry-men",
+      "file": "hypoallergenic-jewelry-men-hero.jpg",
+      "credit": "Luiz Rogério Nunes (@luizr_ph)"
+    },
+    {
+      "source": "unknown",
+      "id": null,
+      "post": "index-finger-ring-men-guide",
+      "file": "index-finger-ring-men-guide-hero.jpg",
+      "credit": null,
+      "note": "no source recorded"
+    },
+    {
+      "source": "unsplash",
+      "id": "gOjF0lv2sro",
+      "post": "jewelry-gym-workout-men",
+      "file": "jewelry-gym-workout-men-hero.jpg",
+      "credit": "yousef samuil (@joosamm)"
+    },
+    {
+      "source": "unsplash",
+      "id": "kppyUThcnmE",
+      "post": "jewelry-with-tattoos-men",
+      "file": "jewelry-with-tattoos-men-hero.jpg",
+      "credit": "Chu CHU (@chuchu123456)"
+    },
+    {
+      "source": "unsplash",
+      "id": "0qYl_FcuS7g",
+      "post": "mens-jewelry-by-age",
+      "file": "mens-jewelry-by-age-hero.webp",
+      "credit": "mehdi pezhvak (@mehdipezhvak)"
+    },
+    {
+      "source": "unsplash",
+      "id": "md87xXz3le4",
+      "post": "mens-jewelry-summer-winter-guide",
+      "file": "mens-jewelry-summer-winter-guide-hero.webp",
+      "credit": "Alexey Demidov (@alexeydemidov)"
+    },
+    {
+      "source": "unsplash",
+      "id": "yCUUv8nVuAg",
+      "post": "mens-vs-womens-jewelry-design",
+      "file": "mens-vs-womens-jewelry-design-hero.webp",
+      "credit": "set.sj (@setsj)"
+    },
+    {
+      "source": "unsplash",
+      "id": "qUgVvJHS9Dc",
+      "post": "minimalist-wedding-ring-men",
+      "file": "minimalist-wedding-ring-men-hero.jpg",
+      "credit": "Roman Derrick Okello (@okello_1)"
+    },
+    {
+      "source": "unsplash",
+      "id": "RrzZE96QK4U",
+      "post": "necklace-by-neckline-guide-men",
+      "file": "necklace-by-neckline-guide-men-hero.webp",
+      "credit": "Griffin Wooldridge (@dzngriffin)"
+    },
+    {
+      "source": "unsplash",
+      "id": "KEDmW9nrCIk",
+      "post": "pvd-coating-jewelry-explained",
+      "file": "pvd-coating-jewelry-explained-hero.jpg",
+      "credit": "Spencer Liao (@spencerliao)"
+    },
+    {
+      "source": "unsplash",
+      "id": "FTc0e1zLwzU",
+      "post": "ring-size-guide-men",
+      "file": "ring-size-guide-men-hero.webp",
+      "credit": "Anne Nygård (@polarmermaid)"
+    },
+    {
+      "source": "unsplash",
+      "id": "l3X3rcG_A44",
+      "post": "signet-ring-men-guide",
+      "file": "signet-ring-men-guide-hero.webp",
+      "credit": "Nsey Benajah (@nseylubangi)"
+    },
+    {
+      "source": "unsplash",
+      "id": "-7w8MyJ7OrQ",
+      "post": "stainless-steel-jewelry-cleaning-guide",
+      "file": "stainless-steel-jewelry-cleaning-guide-hero.webp",
+      "credit": "Mihai Lazăr (@mihai14)"
+    },
+    {
+      "source": "unsplash",
+      "id": "oT6URanI-B4",
+      "post": "thumb-ring-men-guide",
+      "file": "thumb-ring-men-guide-hero.jpg",
+      "credit": "Demid Druz (@demidsega)"
+    },
+    {
+      "source": "unsplash",
+      "id": "KEDmW9nrCIk",
+      "post": "waterproof-gold-jewelry-men",
+      "file": "waterproof-gold-jewelry-men-hero.jpg",
+      "credit": "Spencer Liao (@spencerliao)"
+    },
+    {
+      "source": "unsplash",
+      "id": "Zyp3t67rrP4",
+      "post": "wedding-vs-engagement-ring-men",
+      "file": "wedding-vs-engagement-ring-men-hero.jpg",
+      "credit": "Amanda Mocci (@amandamocci)"
+    },
+    {
+      "source": "unsplash",
+      "id": "Zyp3t67rrP4",
+      "post": "what-is-silver-925",
+      "file": "what-is-silver-925-hero.webp",
+      "credit": "Amanda Mocci (@amandamocci)"
+    },
+    {
+      "source": "pixabay",
+      "id": 3492305,
+      "post": "jewelry-stamps-meaning",
+      "file": "jewelry-stamps-meaning-hero.jpg",
+      "credit": "MasterTux (pixabay user 470906)",
+      "page": "https://pixabay.com/photos/magnifying-glass-diamonds-tweezers-3492305/",
+      "md5": "86725b53fcee642ffb72a0b3b4f20270",
+      "added": "2026-10-04"
+    },
+    {
+      "source": "pixabay",
+      "id": 1203959,
+      "post": "pearl-necklace-men",
+      "file": "pearl-necklace-men-hero.jpg",
+      "credit": "Sponchia (pixabay user 443272)",
+      "page": "https://pixabay.com/photos/jewellery-chain-pearl-necklace-1203959/",
+      "md5": "684b3e6bea6da0d3a6cc378cd930a113",
+      "added": "2026-10-04"
+    },
+    {
+      "source": "pixabay",
+      "id": 3037342,
+      "post": "which-wrist-bracelet-men",
+      "file": "which-wrist-bracelet-men-hero.jpg",
+      "credit": "Akshay93 (pixabay user 5703120)",
+      "page": "https://pixabay.com/photos/man-people-adult-business-portrait-3037342/",
+      "md5": "6425f7ea4f8c0dc0fbd16284a5406fbf",
+      "added": "2026-10-04"
+    },
+    {
+      "source": "pixabay",
+      "id": 3412537,
+      "post": "jewelry-metals-guide",
+      "file": "jewelry-metals-guide-hero.jpg",
+      "credit": "JacquesBarrette (pixabay user 9038390)",
+      "page": "https://pixabay.com/photos/texture-metal-metals-brushed-metal-3412537/",
+      "md5": "8524fc35066ae59c4c3d36187aae8e0d",
+      "added": "2026-10-04"
+    },
+    {
+      "source": "pixabay",
+      "id": 3067820,
+      "post": "pinky-ring-men-guide",
+      "file": "pinky-ring-men-guide-hero.jpg",
+      "credit": "Lolame (pixabay user 37761)",
+      "page": "https://pixabay.com/photos/ring-signet-ring-gold-man-initials-3067820/",
+      "md5": "0dae04d99454f9ff12622f40ec13a03b",
+      "added": "2026-10-04"
+    },
+    {
+      "source": "pixabay",
+      "id": 4697241,
+      "post": "thin-chain-men",
+      "file": "thin-chain-men-hero.jpg",
+      "credit": "YakupIpek (pixabay user 13990135)",
+      "page": "https://pixabay.com/photos/necklace-silver-chain-4697241/",
+      "md5": "348515bb856db6d2cb18fab1cadf6a3d",
+      "added": "2026-10-04"
+    },
+    {
+      "source": "pixabay",
+      "id": 448622,
+      "post": "bracelet-types-men",
+      "file": "bracelet-types-men-hero.jpg",
+      "credit": "HolgersFotografie (pixabay user 47038)",
+      "page": "https://pixabay.com/photos/bracelets-poor-bracelet-leather-448622/",
+      "md5": "113ab967952f1f63dda20f7e85352e59",
+      "added": "2026-10-04"
+    },
+    {
+      "source": "pixabay",
+      "id": 1420830,
+      "post": "luxury-gift-men",
+      "file": "luxury-gift-men-hero.jpg",
+      "credit": "image4you (pixabay user 2459255)",
+      "page": "https://pixabay.com/photos/gift-present-wood-package-gift-box-1420830/",
+      "md5": "f4e8bb47fba818f4fa6fac67bb7b529c",
+      "added": "2026-10-04"
+    }
+  ]
+}

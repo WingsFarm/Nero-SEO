@@ -1,5 +1,13 @@
 # Pixabay API - Fetching Images for the Template
 
+> **NERO workflow (current, use this):** never repeat an image on the site.
+> 1. `node --env-file=.env scripts/pixabay-search.mjs "<query>" <preview-dir>` - lists unused candidates
+>    (skips IDs in `context/used-images.json`) and saves previews to review by eye.
+> 2. `node --env-file=.env scripts/fetch-pixabay.mjs <pixabay-id> <slug>-hero <slug>` - refuses any ID or
+>    identical file already used, saves to `context/posts/<slug>/images/`, appends to
+>    `context/used-images.json` and the post's `SOURCE.txt`.
+> 3. Compress to < 200 KB (ffmpeg `-q:v 4..8`), write Hebrew alt by hand.
+
 How to pull images from the Pixabay **API** (search, pick, download, localize) into
 this template. End state same as `docs/image-rules.md`: renamed, compressed
 **`public/*.webp`** with Hebrew alt text. API is just the sourcing step.

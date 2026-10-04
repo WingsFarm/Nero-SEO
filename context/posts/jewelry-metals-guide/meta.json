@@ -1,0 +1,61 @@
+{
+  "title": "סוגי מתכות לתכשיטים - השוואה מלאה לפני שבוחרים",
+  "slug": "/blogs/news/jewelry-metals-guide",
+  "meta_title": "סוגי מתכות לתכשיטים: השוואה מלאה | NERO STUDIO",
+  "meta_description": "סוגי מתכות לתכשיטים - פלדה, טיטניום, טונגסטן, כסף, זהב ופליז. מה משחיר, מה עמיד במים ומה מתאים לעור רגיש. קרא את ההשוואה המלאה.",
+  "url_slug": "jewelry-metals-guide",
+  "main_keyword": "סוגי מתכות לתכשיטים",
+  "secondary_keywords": [
+    "טיטניום או פלדת אל חלד",
+    "טבעת טונגסטן",
+    "האם פליז משחיר",
+    "מתכת לתכשיטים שלא מחלידה"
+  ],
+  "topics": [
+    "מתכות לתכשיטים",
+    "פלדת 316L",
+    "טיטניום",
+    "טונגסטן",
+    "כסף 925",
+    "זהב",
+    "פליז",
+    "אלרגיה לניקל"
+  ],
+  "summary": "השוואה בין סוגי המתכות הנפוצים בתכשיטים - פלדת 316L, טיטניום, טונגסטן קרביד, כסף 925, זהב, פליז ותכשיטים מצופים - לפי משקל, עמידות, השחרה, אלרגיה ותחזוקה.",
+  "published_at": "2026-10-18",
+  "publish_at_utc": "2026-10-18T06:00:00Z",
+  "funnel_stage": "mofu",
+  "tags": [
+    "NERO STUDIO",
+    "סוגי מתכות לתכשיטים",
+    "פלדת אל-חלד",
+    "טיטניום",
+    "חומרי תכשיטים",
+    "אלרגיה לניקל"
+  ],
+  "image_alt": "משטח מתכת מוברשת בפסים מקבילים עם השתקפויות אור - סוגי מתכות לתכשיטים",
+  "image_prompt": "Close-up of brushed steel panels in parallel lines with soft reflections, monochrome, low-key lighting, abstract industrial texture, minimal, no text",
+  "image_source": "Pixabay photo id 3412537 (see images/SOURCE.txt)",
+  "word_count": 898,
+  "internal_links": [
+    {
+      "anchor": "מדריך לתכשיטים היפואלרגניים לגברים",
+      "slug": "/blogs/news/hypoallergenic-jewelry-men"
+    },
+    {
+      "anchor": "המדריך פלדת אל חלד מול כסף",
+      "slug": "/blogs/news/stainless-steel-vs-silver"
+    },
+    {
+      "anchor": "מדריך לציפוי PVD",
+      "slug": "/blogs/news/pvd-coating-jewelry-explained"
+    }
+  ],
+  "external_sources": [
+    "https://www.aad.org/public/diseases/eczema/insider/nickel-allergy",
+    "https://www.britannica.com/science/titanium",
+    "https://www.polymersolutions.com/why-cant-tungsten-carbide-rings-be-resized/"
+  ],
+  "shopify_article_id": "gid://shopify/Article/694467232062",
+  "status": "scheduled"
+}

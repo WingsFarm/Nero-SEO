@@ -5213,3 +5213,1876 @@
 ```
 
 ---
+
+---
+
+# NERO STUDIO — Shopify Blog Upload Queue, Batch 3 (8 posts, GSC 2026-10-04 driven)
+
+> Already created in Shopify via articleCreate as **scheduled** articles (isPublished=false + future publishDate; Shopify flips them live at publishDate). Hero images uploaded via stagedUploadsCreate (Pixabay, tracked in context/used-images.json). SEO title/description set as global.title_tag / global.description_tag metafields. Article JSON-LD comes from the theme (verified live). Schedule: 2/week, Sun + Wed, 06:00 UTC.
+
+---
+
+## Post 1 of 8 — publish 2026-10-07 (2026-10-07T06:00:00Z)
+
+- **Title (H1, Shopify-rendered):** חותמות על תכשיטים - מה אומרים 925, 750 ו-316L
+- **Handle / slug:** jewelry-stamps-meaning  (full URL: /blogs/news/jewelry-stamps-meaning)
+- **Shopify article:** gid://shopify/Article/694467133758 — status: scheduled
+- **SEO title (meta_title):** חותמות על תכשיטים: מה אומרים 925 ו-316L? | NERO STUDIO
+- **SEO description (meta_description):** חותמות על תכשיטים - מה המספרים 925, 750, 585 ו-316L אומרים על החומר, ואיך מזהים ציפוי זהב לפי הסימון הקטן שבפנים. קרא את המדריך המלא.
+- **Main keyword:** חותמות על תכשיטים
+- **Secondary keywords:** חותמת 925, מה זה S925, חותמת זהב 585, סימון 316L
+- **Tags:** NERO STUDIO, חותמות על תכשיטים, כסף 925, פלדת אל-חלד, ציפוי זהב, חומרי תכשיטים
+- **Word count:** 920
+- **Funnel stage:** tofu
+- **Image alt text:** זכוכית מגדלת של צורף מונחת על משטח אבן כהה לצד אבנים קטנות ופינצטה - בדיקת חותמות על תכשיטים
+- **Image source:** Pixabay photo id 3492305 (see images/SOURCE.txt)
+- **External sources cited:** https://www.assayofficelondon.co.uk/hallmarking , https://www.law.cornell.edu/cfr/text/16/part-23 , https://www.sii.org.il/he/jewelry/
+
+**Full HTML body:**
+
+```html
+<!-- NERO STUDIO - Blog Post
+     Title (H1 rendered by Shopify): חותמות על תכשיטים - מה אומרים 925, 750 ו-316L
+     Slug: /blogs/news/jewelry-stamps-meaning
+-->
+
+<div style="max-width:760px; margin:0 auto; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; color:#1a1a1a; line-height:1.7; padding:0 16px;" dir="rtl">
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הפכתם פעם טבעת או צמיד ומצאתם בפנים מספר זעיר? חותמות על תכשיטים הן תעודת הזהות של הפריט. שלוש או ארבע ספרות שמספרות ממה הוא עשוי, כמה מתכת יקרה יש בו, ולפעמים גם מי ייצר אותו.
+  </p>
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הבעיה היא שרוב האנשים לא יודעים לקרוא אותן. 925, S925, 750, GF, 316L - כל סימון אומר משהו אחר, וחלק מהם בכלל לא מבטיחים את מה שנדמה. המדריך הזה מפרק את הקוד, כדי שתדעו מה אתם קונים לפני שאתם משלמים.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך קוראים חותמות על תכשיטים - השיטה של אלפיות
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    רוב החותמות המספריות עובדות לפי אותו עיקרון: כמה חלקים של מתכת טהורה יש בכל 1,000 חלקים של הסגסוגת. 925 אומר 925 חלקים כסף מתוך 1,000, כלומר 92.5%. 750 אומר 75% זהב.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    השיטה הזו מקובלת בינלאומית ומופיעה בהנחיות של <a href="https://www.assayofficelondon.co.uk/hallmarking" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">משרד האימות בלונדון</a>, אחד הגופים הוותיקים בעולם בתחום. היתרון שלה פשוט - מספר אחד במקום שמות שונים בכל מדינה.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    חותמות כסף - 925, S925 ו-999
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    <strong>925</strong> הוא הסימון הנפוץ ביותר לכסף בתכשיטים, והוא מוכר גם כ"כסף סטרלינג". שאר 7.5% הם בדרך כלל נחושת, שמוסיפה קשיות - כסף טהור רך מדי לתכשיט יומיומי. הרחבה על ההרכב ועל ההשחרה נמצאת במדריך <a href="/blogs/news/what-is-silver-925" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מה זה כסף 925</a>.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    <strong>S925 או 925S</strong> הם וריאציות של אותו סימון, נפוצים במיוחד על תכשיטים שמיוצרים באסיה. ה-S פשוט מציין Silver. המשמעות זהה - אבל כמו כל חותמת יצרן, זו הצהרה ולא בדיקה.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    <strong>999</strong> מסמן כסף טהור (99.9%). הוא רך, נשרט בקלות ופחות מתאים לטבעת או לצמיד שעובדים קשה. <strong>958</strong> הוא כסף בריטניה, סימון שתראו בעיקר על פריטים מבריטניה.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    חותמות זהב - קראטים מול אלפיות
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    בזהב יש שתי שפות שאומרות את אותו דבר. אפשר לראות קראטים (14K, 18K) או אלפיות (585, 750). הטבלה מתרגמת ביניהן:
+  </p>
+
+  <div style="overflow-x:auto; margin:0 0 32px;">
+    <table style="width:100%; border-collapse:collapse; font-size:0.95rem;">
+      <thead>
+        <tr style="background:#0d0d0d; color:#fff;">
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">חותמת באלפיות</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">קראט</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">אחוז זהב טהור</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">375</td>
+          <td style="padding:10px 14px;">9K</td>
+          <td style="padding:10px 14px;">37.5%</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0; background:#f9f9f9;">
+          <td style="padding:10px 14px;">585</td>
+          <td style="padding:10px 14px;">14K</td>
+          <td style="padding:10px 14px;">58.5%</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">750</td>
+          <td style="padding:10px 14px;">18K</td>
+          <td style="padding:10px 14px;">75%</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0; background:#f9f9f9;">
+          <td style="padding:10px 14px;">916</td>
+          <td style="padding:10px 14px;">22K</td>
+          <td style="padding:10px 14px;">91.6%</td>
+        </tr>
+        <tr style="">
+          <td style="padding:10px 14px;">999</td>
+          <td style="padding:10px 14px;">24K</td>
+          <td style="padding:10px 14px;">99.9%</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    ככל שהמספר גבוה יותר, הזהב רך וצהוב יותר. לכן 14K ו-18K הם הבחירה הנפוצה בתכשיטים - איזון בין גוון עשיר לבין עמידות לשריטות.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    סימונים נוספים שתפגשו על תכשיטים
+  </h2>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>STER / Sterling</strong> - עוד דרך לסמן כסף 925, נפוצה על פריטים ישנים או אמריקאיים.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>PT950 / PLAT</strong> - פלטינה בטוהר של 95%. מתכת כבדה ויקרה, נדירה יחסית בתכשיטי גברים יומיומיים.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>שם מדינה לצד המספר</strong> - למשל 925 ITALY. זה מציין מקום ייצור, לא רמת איכות.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>K לבד, בלי מספר</strong> - סימון חלקי שלא אומר הרבה. חותמת אמינה תמיד כוללת את דרגת הטוהר המלאה.</li>
+  </ul>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כלל אצבע אחד עובד כמעט תמיד: חותמת ברורה, עמוקה ואחידה מרמזת על ייצור מסודר. חותמת מטושטשת, עקומה או חלקית מצדיקה שאלה נוספת למוכר.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    GF, GP ו-Vermeil - החותמות שמסמנות ציפוי
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כאן רוב הבלבול. חותמת כמו 14K GF או 18K GP <strong>לא</strong> אומרת שהתכשיט עשוי מזהב. היא אומרת שיש שכבת זהב מעל מתכת אחרת.
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>GF (Gold Filled)</strong> - שכבת זהב עבה יחסית שמחוברת בחום ובלחץ. לפי <a href="https://www.law.cornell.edu/cfr/text/16/part-23" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">הנחיות ה-FTC האמריקאי לענף התכשיטים</a>, השכבה צריכה להיות לפחות 1/20 ממשקל המתכת הכולל.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>GP / GEP (Gold Plated / Electroplated)</strong> - ציפוי דק שנוצר בתהליך חשמלי. נראה זהה ביום הקנייה, אבל נשחק מהר יותר בחיכוך ובמים.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>Vermeil</strong> - כסף 925 עם ציפוי זהב של 10 קראט לפחות ובעובי של 2.5 מיקרון לפחות, לפי אותן הנחיות.</li>
+  </ul>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אם אתם מתלבטים בין שתי האפשרויות הראשונות, ההשוואה המלאה נמצאת במדריך <a href="/blogs/news/gold-plated-vs-gold-filled" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">ההבדל בין גולדפילד לציפוי זהב</a>.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    316L, 304 ו-Stainless - חותמות על פלדה
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    על תכשיטי פלדה תמצאו סימונים כמו 316L, 304 או פשוט Stainless Steel. אלה לא חותמות של מתכת יקרה, אלא ציון של דרגת הפלדה. האות L מסמנת Low Carbon - פחמן נמוך, שמשפר את העמידות בפני קורוזיה.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    ההבדל בין הדרגות משמעותי לתכשיט שנמצא על העור כל היום. 316L מכילה מוליבדן ועמידה יותר במים, בזיעה ובמלח. ההסבר המלא נמצא במדריך <a href="/blogs/news/316l-vs-304-stainless-steel" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">פלדת 316L מול 304</a>.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    למי שיש רגישות לניקל, הסימון הזה שווה זהב. פלדה בלי דרגה מוצהרת יכולה להיות כמעט כל סגסוגת, ואילו 316L היא דרגה מוגדרת עם הרכב ידוע ומבוקר.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לצד דרגת הפלדה תמצאו לפעמים גם סימן מותג. בטבעת Oyster של NERO, למשל, החותמת היא חתימת היצרן - היא מספרת מי עיצב את הפריט, לא ממה הוא עשוי.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    חותמת יצרן מול חותמת אימות - ההבדל שחשוב
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    רוב החותמות שתראו הן חותמות יצרן. היצרן מטביע את המספר, ואף אחד לא בדק אותו מבחוץ. זו הצהרה שאפשר לסמוך עליה ממותג מוכר, ופחות ממקור אנונימי.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    חותמת אימות היא סיפור אחר. בישראל, <a href="https://www.sii.org.il/he/jewelry/" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מכון התקנים</a> מסביר שתקן ת"י 299 לסימון מוצרי זהב הוא תקן רשמי - כלומר חובה על פי חוק. תכשיט זהב צריך לשאת שלושה סימנים: סימן היצרן או היבואן, סימן הטוהר בקראטים או באלפיות, וסימן אימות שמוטבע על ידי מכון התקנים בצורת כינור דוד.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך לבדוק חותמות על תכשיטים לפני קנייה
+  </h2>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>חפשו במקום הנכון</strong> - בטבעת החותמת בצד הפנימי, בשרשרת ובצמיד ליד הסוגר או על לוחית קטנה בקצה.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>השתמשו בהגדלה</strong> - חותמות הן לפעמים בגובה של חצי מילימטר. זכוכית מגדלת או מצלמת טלפון בזום יספיקו.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>בדקו התאמה לתיאור</strong> - אם המוכר כותב "זהב" והחותמת אומרת GP, הציפוי הוא התשובה, לא התיאור.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>אל תסמכו רק על מגנט</strong> - כסף וזהב לא נמשכים למגנט, אבל גם פלדת 316L כמעט לא נמשכת. מבחן מגנט יכול לפסול, לא לאשר.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>שאלו על אישור</strong> - בזהב בישראל, בקשו לראות את סימן האימות. בתכשיט פלדה, שאלו מה דרגת הפלדה.</li>
+  </ul>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">האם תכשיט בלי חותמת הוא מזויף?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לא בהכרח. פריטים קטנים מאוד, שרשראות דקות ותכשיטי עבודת יד לפעמים לא נושאים חותמת בגלל מגבלת מקום. אבל במקרה כזה המוכר צריך לתת לכם את המידע בכתב.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">האם חותמת 925 על זהב אומרת שזה זהב?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לא. 925 על תכשיט בגוון זהב אומר בדרך כלל כסף עם ציפוי זהב. הבסיס הוא כסף, והגוון הוא שכבה עליונה.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    מה לקחת מזה
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    חותמות על תכשיטים הן לא קישוט - הן מידע. שלוש ספרות מספרות לכם אם מדובר בכסף, בזהב מלא, בציפוי או בפלדה, וכמה הפריט יחזיק מעמד.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הקונה המיומן לא מסתפק בצבע. הוא הופך את הטבעת, קורא את הסימון ושואל את השאלה הנכונה. זה ההבדל בין תכשיט שנראה טוב ביום הראשון לבין תכשיט שנשאר נאמן לשנים.
+  </p>
+
+  <div style="background:#f5f5f5; border-radius:8px; padding:28px 32px; margin:40px 0 0; text-align:center;">
+    <p style="font-size:1.05rem; color:#1a1a1a; margin:0 0 16px; font-weight:500; line-height:1.6;">
+      תכשיטי NERO - פלדת 316L מסומנת, עיצוב נקי ועמידות לכל יום.
+    </p>
+    <a href="/collections/best-sellers" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0d0d0d; color:#fff; font-size:0.95rem; font-weight:600; padding:12px 28px; border-radius:4px; text-decoration:none; letter-spacing:0.03em;">
+      לקולקציית הנמכרים ביותר
+    </a>
+  </div>
+
+</div>
+```
+
+---
+
+## Post 2 of 8 — publish 2026-10-11 (2026-10-11T06:00:00Z)
+
+- **Title (H1, Shopify-rendered):** שרשרת פנינים לגבר - איך לענוד אותה נכון ובלי להגזים
+- **Handle / slug:** pearl-necklace-men  (full URL: /blogs/news/pearl-necklace-men)
+- **Shopify article:** gid://shopify/Article/694467166526 — status: scheduled
+- **SEO title (meta_title):** שרשרת פנינים לגבר: איך לענוד נכון | NERO STUDIO
+- **SEO description (meta_description):** שרשרת פנינים לגבר כבר מזמן לא רק טרנד. איך לבחור אורך וגודל פנינה, עם מה לשלב, ואיך לשמור עליה שתחזיק שנים. קרא את המדריך המלא.
+- **Main keyword:** שרשרת פנינים לגבר
+- **Secondary keywords:** פנינים לגבר, פניני מים מתוקים, שרשרת פנינים לגברים, איך לענוד שרשרת פנינים
+- **Tags:** NERO STUDIO, שרשרת פנינים לגבר, פנינים, שרשראות לגבר, WILD SPIRIT, סטייל גברי
+- **Word count:** 907
+- **Funnel stage:** mofu
+- **Image alt text:** שרשרת פנינים לגבר - מחרוזות פנינים בגוונים טבעיים עם סוגר מתכתי על רקע שחור
+- **Image source:** Pixabay photo id 1203959 (see images/SOURCE.txt)
+- **External sources cited:** https://www.gia.edu/UK-EN/pearl-description , https://www.gia.edu/pearl-care-cleaning
+
+**Full HTML body:**
+
+```html
+<!-- NERO STUDIO - Blog Post
+     Title (H1 rendered by Shopify): שרשרת פנינים לגבר - איך לענוד אותה נכון ובלי להגזים
+     Slug: /blogs/news/pearl-necklace-men
+-->
+
+<div style="max-width:760px; margin:0 auto; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; color:#1a1a1a; line-height:1.7; padding:0 16px;" dir="rtl">
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לפני עשור, שרשרת פנינים לגבר הייתה נראית כמו טעות בארון. היום היא מופיעה על השטיח האדום, במסלולי אופנה ובלוק יומיומי של גברים שיודעים בדיוק מה הם עושים.
+  </p>
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הסיבה פשוטה. פנינה היא חומר טבעי, עם ברק רך ומרקם שאף מתכת לא משחזרת. כשהיא נבחרת נכון, היא לא נראית נשית - היא נראית בטוחה בעצמה. המדריך הזה מסביר איך לבחור אחת כזו, ואיך לענוד אותה בלי להגזים.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    למה שרשרת פנינים לגבר חזרה לסטייל
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    פנינים מעולם לא היו שמורות לנשים בלבד. מלכים, אצילים ויורדי ים ענדו אותן לאורך ההיסטוריה כסימן של מעמד וחיבור לים. רק במאה ה-20 הן הפכו לסמל נשי מובהק.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    השינוי של השנים האחרונות הוא חזרה, לא המצאה. גברים מחפשים תכשיטים עם אופי, לא רק מתכת מבריקה. פנינה נותנת בדיוק את זה - פריט אחד שמשנה את כל הלוק, בלי לצעוק.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    יש גם סיבה מעשית. הסטייל הגברי נעשה רגוע יותר - פחות חליפות, יותר חולצות טי, פשתן וסריגים. בלוק כזה, שרשרת מתכת לבד יכולה להרגיש קרה. פנינים מוסיפות חום, טקסטורה וחיבור לים, בלי לאבד את הקו הנקי.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    וכשהשרשרת משולבת עם אבנים כהות או עם פרטי פלדה, היא מפסיקה להזכיר את תכשיט הערב של סבתא ומתחילה להיראות כמו בחירה מודרנית ומדויקת.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    פניני מים מתוקים מול פניני ים
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לפי <a href="https://www.gia.edu/UK-EN/pearl-description" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">המכון הגמולוגי האמריקאי GIA</a>, רוב הפנינים בשוק היום הן פנינים מתורבתות - כלומר נוצרו בתוך רכיכה בהתערבות אדם. ההבדל המרכזי הוא איפה הרכיכה גדלה.
+  </p>
+
+  <div style="overflow-x:auto; margin:0 0 32px;">
+    <table style="width:100%; border-collapse:collapse; font-size:0.95rem;">
+      <thead>
+        <tr style="background:#0d0d0d; color:#fff;">
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">מאפיין</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">פניני מים מתוקים</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">פניני ים</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">מקור</td>
+          <td style="padding:10px 14px;">צדפות מים מתוקים, בעיקר בסין</td>
+          <td style="padding:10px 14px;">צדפות ים: Akoya, טהיטי, South Sea</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0; background:#f9f9f9;">
+          <td style="padding:10px 14px;">צורה</td>
+          <td style="padding:10px 14px;">לעיתים קרובות לא סימטרית ואורגנית</td>
+          <td style="padding:10px 14px;">נוטה להיות עגולה וסימטרית</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">מראה</td>
+          <td style="padding:10px 14px;">ברק רך, טבעי ופחות "מושלם"</td>
+          <td style="padding:10px 14px;">ברק חד ומלוטש</td>
+        </tr>
+        <tr style=" background:#f9f9f9;">
+          <td style="padding:10px 14px;">התאמה לגבר</td>
+          <td style="padding:10px 14px;">גבוהה - נראית טבעית ולא רשמית</td>
+          <td style="padding:10px 14px;">מתאימה יותר לאירוע ערב</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לסטייל גברי יומיומי, פניני מים מתוקים הן כמעט תמיד הבחירה הנכונה. הצורה הלא מושלמת שלהן היא בדיוק מה שמונע מהשרשרת להיראות כמו תכשיט ערב קלאסי.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך לבחור שרשרת פנינים לגבר
+  </h2>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">גודל הפנינה</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    פנינים של 6 עד 8 מ"מ הן נקודת פתיחה בטוחה. הן נראות, אבל לא משתלטות. פנינים גדולות יותר כבר הופכות את השרשרת להצהרה, ומתאימות למי שכבר נוח עם תכשיטים בולטים.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">אורך השרשרת</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    שרשרת שיושבת על בסיס הצוואר או ממש מתחתיו עובדת הכי טוב עם פנינים. אורך כזה מחמיא לחולצת טי ולצווארון פתוח, ולא נבלע מתחת לבגד. לכל השיקולים של אורך לפי מבנה גוף, ראו את <a href="/blogs/news/necklace-length-guide-men" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">המדריך לאורך שרשרת לגבר</a>.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">פנינים בלבד או שילוב</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    שרשרת שכולה פנינים לבנות אחידות היא הבחירה הכי קלאסית - וגם הכי קרובה למראה נשי. שילוב של פנינים עם אבנים כהות, כמו המטיט או לפיס, מוסיף משקל ויזואלי וקו גברי ברור.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    זה בדיוק הרעיון מאחורי <a href="/products/caviar-necklace" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">שרשרת Caviar</a> של NERO, שמשלבת המטיט ופניני מים מתוקים. הניגוד בין האבן הכהה לברק הבהיר יוצר פריט שנראה מחושב, לא מקרי.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איזה צבע פנינה מתאים לגבר
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לבן הוא לא האפשרות היחידה. פנינים מגיעות בגוונים טבעיים רבים, וכל גוון משנה את האופי של השרשרת.
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>לבן ושמנת</strong> - הקלאסיקה. בולט מאוד על עור שזוף ועל בגדים כהים, ולכן כדאי לבחור פנינה קטנה יותר.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>אפור וכסוף</strong> - הגוון הכי קל להתחלה. משתלב עם תכשיטי פלדה ונראה מאופק ומודרני.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>כהה וגוונים עמוקים</strong> - מראה דרמטי ושקט בו-זמנית. מתאים במיוחד לבגדים בהירים.</li>
+  </ul>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כלל עזר: ככל שהגוון של הפנינה קרוב יותר לגוון של המתכת שאתם כבר עונדים, כך השרשרת תשתלב בקלות רבה יותר בסגנון הקיים שלכם.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך לענוד שרשרת פנינים לגבר ביום-יום
+  </h2>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>עם חולצת טי חלקה</strong> - הקומבינציה הכי פשוטה. צבע אחיד ונקי נותן לפנינים להיות המוקד.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>עם חולצה מכופתרת פתוחה</strong> - כפתור או שניים פתוחים, והשרשרת מציצה בדיוק במקום הנכון.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>עם סריג דק בצווארון עגול</strong> - בחורף, פנינים מעל צווארון סריג הן לוק מוקפד ושקט.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>לצד שרשרת מתכת דקה</strong> - שכבה של פנינים ושרשרת פלדה מינימליסטית יוצרת ניגוד מעניין בין טבעי לתעשייתי.</li>
+  </ul>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אם אתם רוצים לבנות שכבות, כדאי להתחיל מ<a href="/blogs/news/how-to-layer-beaded-necklaces-men" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">העקרונות של שילוב שרשראות חרוזים</a> - אותם כללים של הפרשי אורך ומשקל ויזואלי עובדים גם עם פנינים.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    מתי שרשרת פנינים לגבר לא עובדת
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    יש מצבים שבהם עדיף להשאיר אותה בבית. מתחת לחליפה רשמית עם עניבה היא בדרך כלל נבלעת או נראית לא במקום. גם שילוב עם יותר מדי תכשיטים בולטים אחרים מבטל את האפקט.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הכלל הוא פשוט: פנינים הן הכוכב. כשהן על הצוואר, שאר התכשיטים צריכים להיות שקטים - צמיד דק אחד או טבעת מינימליסטית, לא יותר.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך לשמור על שרשרת פנינים לאורך זמן
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    פנינה היא חומר אורגני ורך. לפי <a href="https://www.gia.edu/pearl-care-cleaning" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מדריך הטיפוח של GIA</a>, פנינה מדורגת 2.5 בסולם הקשיות של מוס - כלומר נשרטת בקלות. כמה הרגלים פשוטים ישמרו עליה:
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>ענדו אותה אחרונה</strong> - אחרי בושם, קרם ותרסיס לשיער. כימיקלים פוגעים בברק.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>נגבו אחרי כל ענידה</strong> - מטלית רכה ונקייה מסירה זיעה ושמנים מהעור.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>הרחיקו ממים כלוריים וממלח</strong> - הורידו לפני בריכה, ים ומקלחת.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>אחסנו בנפרד</strong> - בכיס בד, הרחק מתכשיטי מתכת שעלולים לשרוט.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>בלי ניקוי אולטרסוני</strong> - GIA ממליצים במפורש להימנע ממכשירי אולטרסאונד ואדים.</li>
+  </ul>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    שאלות נפוצות
+  </h2>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">האם שרשרת פנינים מתאימה לסביבת עבודה?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    ברוב המקומות, כן. שרשרת פנינים קצרה מתחת לחולצה מכופתרת פתוחה נראית מוקפדת, לא מתריסה. במקום עבודה שמרני במיוחד, אפשר לענוד אותה מתחת לחולצה ולתת לה להציץ רק כשהצווארון פתוח.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">האם יש גיל שבו זה כבר לא מתאים?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לא. גבר צעיר ייטה לשילובים עם אבנים ושכבות, וגבר מבוגר יותר ייטה לשרשרת אחת נקייה בגוון אפור או שמנת. הסגנון משתנה, הפריט נשאר רלוונטי.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">מה ההבדל בין פנינה אמיתית לחיקוי?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    פנינה טבעית או מתורבתת מרגישה קרירה במגע ראשון, ולכל פנינה יש הבדלים קלים בצורה ובגוון. חיקוי מפלסטיק או זכוכית נראה לרוב אחיד מדי, קל מדי ו"מושלם" מדי.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    שרשרת פנינים לגבר - השורה התחתונה
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    שרשרת פנינים לגבר היא לא טרנד חולף ולא ניסוי. היא פריט שמשדר ביטחון ותשומת לב לפרטים, בתנאי שבוחרים פנינים טבעיות במראה, אורך נכון ושילוב שקט.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    התחילו בפשטות - שרשרת אחת, חולצה חלקה, בלי תוספות. כשתרגישו שהיא חלק מכם, תוכלו לשחק עם שכבות. סטייל אמיתי נבנה בהדרגה, לא ביום אחד.
+  </p>
+
+  <div style="background:#f5f5f5; border-radius:8px; padding:28px 32px; margin:40px 0 0; text-align:center;">
+    <p style="font-size:1.05rem; color:#1a1a1a; margin:0 0 16px; font-weight:500; line-height:1.6;">
+      קולקציית WILD SPIRIT - פניני מים מתוקים, אבנים טבעיות ועיצוב גברי נקי.
+    </p>
+    <a href="/collections/wild-spirit" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0d0d0d; color:#fff; font-size:0.95rem; font-weight:600; padding:12px 28px; border-radius:4px; text-decoration:none; letter-spacing:0.03em;">
+      לקולקציית WILD SPIRIT
+    </a>
+  </div>
+
+</div>
+```
+
+---
+
+## Post 3 of 8 — publish 2026-10-14 (2026-10-14T06:00:00Z)
+
+- **Title (H1, Shopify-rendered):** באיזה יד שמים צמיד? המדריך לגבר - צמיד, שעון ושילובים
+- **Handle / slug:** which-wrist-bracelet-men  (full URL: /blogs/news/which-wrist-bracelet-men)
+- **Shopify article:** gid://shopify/Article/694467199294 — status: scheduled
+- **SEO title (meta_title):** באיזה יד שמים צמיד? המדריך לגבר | NERO STUDIO
+- **SEO description (meta_description):** באיזה יד שמים צמיד - ימין או שמאל, עם שעון או בלעדיו? הכללים הפשוטים שמאזנים את הלוק ושומרים על התכשיט. קרא את המדריך המלא.
+- **Main keyword:** באיזה יד שמים צמיד
+- **Secondary keywords:** צמיד יד ימין או שמאל, צמיד ושעון באותה יד, באיזו יד עונדים צמיד לגבר, צמיד ליד שמאל
+- **Tags:** NERO STUDIO, באיזה יד שמים צמיד, צמידים לגברים, שעון וצמיד, סטייל גברי, stacking
+- **Word count:** 909
+- **Funnel stage:** tofu
+- **Image alt text:** גבר בחליפה מסדר את הז'קט, עם שעון וצמיד חרוזים כהה על אותו פרק יד
+- **Image source:** Pixabay photo id 3037342 (see images/SOURCE.txt)
+- **External sources cited:** https://en.uoa.gr/announcements_and_events/worlds_biggest_study_of_left_handedness
+
+**Full HTML body:**
+
+```html
+<!-- NERO STUDIO - Blog Post
+     Title (H1 rendered by Shopify): באיזה יד שמים צמיד? המדריך לגבר - צמיד, שעון ושילובים
+     Slug: /blogs/news/which-wrist-bracelet-men
+-->
+
+<div style="max-width:760px; margin:0 auto; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; color:#1a1a1a; line-height:1.7; padding:0 16px;" dir="rtl">
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    באיזה יד שמים צמיד? זו אחת השאלות הראשונות שגבר שואל כשהוא קונה צמיד ראשון. התשובה הקצרה: אין חוק. התשובה הארוכה: יש כמה עקרונות פשוטים שמבדילים בין צמיד שנראה מקרי לבין צמיד שנראה כמו החלטה.
+  </p>
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    המדריך הזה עובר על השיקולים המעשיים, על השילוב עם שעון ועל מה שקורה כשיש יותר מצמיד אחד - כדי שתדעו בדיוק איפה לשים כל פריט.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    באיזה יד שמים צמיד - הכלל הבסיסי
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הכלל המקובל אצל סטייליסטים הוא לענוד את הצמיד על היד <strong>הלא דומיננטית</strong>. אם אתם ימניים - יד שמאל. אם אתם שמאליים - יד ימין.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הסיבה מעשית לגמרי. היד הדומיננטית עובדת יותר: כותבת, מקלידה, נשענת על שולחן, מרימה משקל. צמיד עליה נשרט מהר יותר, נתקע בשרוולים ונוקש על כל משטח. על היד השנייה הוא פשוט נשאר במקום ונראה טוב יותר לאורך זמן.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    רוב האנשים בעולם ימניים. <a href="https://en.uoa.gr/announcements_and_events/worlds_biggest_study_of_left_handedness" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מטא-אנליזה גדולה שבחנה יותר משני מיליון אנשים</a> העריכה שכ-10.6% מאוכלוסיית העולם שמאליים. זו הסיבה שיד שמאל הפכה למקום "הטבעי" לשעון ולצמיד - לא בגלל מסורת סגנונית, אלא בגלל נוחות.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    צמיד ושעון - באותה יד או בידיים נפרדות?
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כאן יש שתי גישות לגיטימיות, וכל אחת יוצרת מראה אחר.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">ידיים נפרדות - מראה מאוזן</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    שעון ביד אחת וצמיד ביד השנייה יוצרים סימטריה. כל פרק יד מקבל נוכחות משלו, ואף פריט לא מתחרה בשני. זו הבחירה הבטוחה למי שמתחיל, ולמי שעונד שעון גדול או בולט.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">אותה יד - מראה שכבתי</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    צמיד לצד שעון באותה יד הוא לוק מוקפד יותר, שמזכיר stacking. הוא עובד מצוין כשהצמיד דק והשעון לא ענק. המפתח הוא שהצמיד ישלים את השעון ולא יתחרה בו.
+  </p>
+
+  <div style="overflow-x:auto; margin:0 0 32px;">
+    <table style="width:100%; border-collapse:collapse; font-size:0.95rem;">
+      <thead>
+        <tr style="background:#0d0d0d; color:#fff;">
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">מצב</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">איפה לשים את הצמיד</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">למה</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">בלי שעון</td>
+          <td style="padding:10px 14px;">יד לא דומיננטית</td>
+          <td style="padding:10px 14px;">פחות שחיקה ונוחות בעבודה</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0; background:#f9f9f9;">
+          <td style="padding:10px 14px;">שעון גדול ובולט</td>
+          <td style="padding:10px 14px;">יד שנייה</td>
+          <td style="padding:10px 14px;">איזון ויזואלי בין הידיים</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">שעון קטן או דק</td>
+          <td style="padding:10px 14px;">אפשר באותה יד</td>
+          <td style="padding:10px 14px;">לוק שכבתי מוקפד</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0; background:#f9f9f9;">
+          <td style="padding:10px 14px;">שעון חכם</td>
+          <td style="padding:10px 14px;">בדרך כלל יד שנייה</td>
+          <td style="padding:10px 14px;">חיישנים ורצועה עבה תופסים מקום</td>
+        </tr>
+        <tr style="">
+          <td style="padding:10px 14px;">צמיד בד או חוטי שעווה</td>
+          <td style="padding:10px 14px;">ליד השעון או ביד שנייה</td>
+          <td style="padding:10px 14px;">חומר רך שלא שורט את השעון</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    סדר הענידה כשהצמיד והשעון ביחד
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אם בחרתם לענוד את שניהם על אותו פרק יד, הסדר משנה. השעון יושב בדרך כלל קרוב לעצם פרק היד, והצמיד ממוקם מעליו - לכיוון המרפק - או מתחתיו, לכיוון כף היד.
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>צמיד מתכת ליד שעון מתכת</strong> - השאירו מרווח קטן ביניהם. מגע מתמיד של מתכת במתכת יוצר שריטות בשניהם.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>צמיד רך ליד השעון</strong> - חרוזים, חוטי שעווה או בד יכולים לשבת צמוד לשעון בלי לגרום נזק.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>צמיד דק אחד מספיק</strong> - ליד שעון, צמיד אחד דק נראה מכוון. שלושה צמידים עבים ליד שעון כבר נראים עמוסים.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>התאימו גוון</strong> - שעון בגוון כסף עם צמיד פלדה, שעון זהב עם צמיד בגוון זהב. ערבוב אפשרי, אבל דורש יד בטוחה.</li>
+  </ul>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    מה עושים עם כמה צמידים?
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כשיש שניים או שלושה צמידים, השאלה היא לא רק באיזו יד, אלא איך לחלק אותם. האפשרות הקלה היא לרכז את כולם על היד הלא דומיננטית וליצור stack אחד ברור.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אפשרות מתקדמת יותר היא לפצל: stack על יד אחת ושעון עם צמיד דק על השנייה. זה יוצר עניין בשתי הידיים בלי להעמיס על אחת מהן. לעקרונות של שילוב ומינון, ראו את <a href="/blogs/news/how-to-layer-jewelry-men" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">המדריך לשילוב צמידים ושרשראות לגברים</a>.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כלל אצבע שעובד כמעט תמיד: שלבו עובי שונה וחומר שונה. צמיד מתכת מינימליסטי כמו <a href="/products/orca-bracelet" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">צמיד Orca</a> ברוחב 3.5 מ"מ לצד צמיד חרוזים או חוטי שעווה יוצר ניגוד נקי ומאוזן.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    באיזה יד שמים צמיד לפי סיטואציה
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    היום שלכם משנה את התשובה. אותו צמיד יכול לשבת על יד אחרת בבוקר במשרד ובערב בארוחה.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">בעבודה מול מחשב</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כאן היד הלא דומיננטית היא כמעט חובה. צמיד על יד העכבר נוקש על השולחן בכל תנועה, נשרט ומסיח את הדעת. צמיד מתכת דק על היד השנייה נשאר שקט ונראה מקצועי.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">באימון</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    באימון כוח עדיף להוריד צמידי מתכת, או לפחות להעביר אותם ליד שלא אוחזת במוט. אם חייבים צמיד, חוטי שעווה או חרוזים קלים מתאימים יותר מחוליות מתכת.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">בערב ובאירוע</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    באירוע אפשר להעז יותר. צמיד אחד בולט על היד הפנויה, מתחת לשרוול של חולצה מכופתרת, נראה מכוון ואלגנטי. שם הוא גם מציץ בכל פעם שאתם מרימים כוס או לוחצים יד.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    האם לצמיד על יד ימין יש משמעות?
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    ברשת מסתובבות טענות שצמיד על יד ימין "אומר" משהו אחר מצמיד על יד שמאל. בפועל, אין כלל אופנתי אוניברסלי כזה. במסורות שונות יש משמעויות שונות, אבל בסטייל היומיומי ההחלטה נקבעת לפי נוחות, איזון ושעון.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    המשמעות האמיתית של צמיד נמצאת בבחירה עצמה - בחומר, בעיצוב ובסיפור שלו. לא ביד שעליה הוא יושב.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    מתי כדאי לשבור את הכלל
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הכלל של היד הלא דומיננטית הוא נקודת פתיחה, לא חוק. יש מצבים שבהם דווקא היד הדומיננטית נכונה יותר:
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>כשהשעון כבר תופס את היד הלא דומיננטית</strong> ואתם רוצים לשמור עליו לבד.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>כשיש קעקוע או פרט אחר</strong> שהצמיד מסתיר על יד אחת, ועל השנייה הוא מחמיא.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>כשזה פשוט מרגיש נכון יותר</strong> - נוחות היא חלק מהסטייל. צמיד שמפריע לכם לא ייענד.</li>
+  </ul>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    כמה מילים על מידה
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לא משנה באיזו יד בחרתם, צמיד במידה לא נכונה ייראה לא נכון. צמיד רפוי מדי מחליק לכף היד ונתקע, וצמיד צמוד מדי לוחץ ומשאיר סימן. בדרך כלל כדאי מרווח של כאצבע אחת בין הצמיד לעור.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    חשוב לדעת שהידיים לא תמיד באותו היקף. אצל רבים פרק היד הדומיננטי מעט רחב יותר, אז מדדו את היד שעליה תענדו בפועל. כל השיטות למדידה מדויקת בבית נמצאות ב<a href="/blogs/news/how-to-measure-bracelet-size-men" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מדריך למדידת מידה לצמיד</a>.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    באיזה יד שמים צמיד - השורה התחתונה
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אם אתם רוצים תשובה אחת: יד לא דומיננטית, עם רווח קטן מהשעון אם הוא שם. זה עובד לרוב הגברים, ברוב המצבים.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אם יש שעון, החליטו קודם עליו - הוא העוגן. הצמיד מצטרף אליו, באותה יד עם מרווח קטן או ביד השנייה ליצירת איזון. ואם יש כמה צמידים, רכזו אותם במקום אחד לפני שאתם מפצלים.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אבל הצמיד הוא שלכם. מה שחשוב באמת הוא שהוא ייענד יום אחרי יום, ייראה מכוון ויתאים לשאר מה שאתם לובשים. כשזה קורה, היד שבחרתם היא היד הנכונה.
+  </p>
+
+  <div style="background:#f5f5f5; border-radius:8px; padding:28px 32px; margin:40px 0 0; text-align:center;">
+    <p style="font-size:1.05rem; color:#1a1a1a; margin:0 0 16px; font-weight:500; line-height:1.6;">
+      צמידי NERO - פלדת 316L בקווים נקיים, לכל פרק יד ולכל שילוב.
+    </p>
+    <a href="/collections/bracelets" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0d0d0d; color:#fff; font-size:0.95rem; font-weight:600; padding:12px 28px; border-radius:4px; text-decoration:none; letter-spacing:0.03em;">
+      לקולקציית הצמידים
+    </a>
+  </div>
+
+</div>
+```
+
+---
+
+## Post 4 of 8 — publish 2026-10-18 (2026-10-18T06:00:00Z)
+
+- **Title (H1, Shopify-rendered):** סוגי מתכות לתכשיטים - השוואה מלאה לפני שבוחרים
+- **Handle / slug:** jewelry-metals-guide  (full URL: /blogs/news/jewelry-metals-guide)
+- **Shopify article:** gid://shopify/Article/694467232062 — status: scheduled
+- **SEO title (meta_title):** סוגי מתכות לתכשיטים: השוואה מלאה | NERO STUDIO
+- **SEO description (meta_description):** סוגי מתכות לתכשיטים - פלדה, טיטניום, טונגסטן, כסף, זהב ופליז. מה משחיר, מה עמיד במים ומה מתאים לעור רגיש. קרא את ההשוואה המלאה.
+- **Main keyword:** סוגי מתכות לתכשיטים
+- **Secondary keywords:** טיטניום או פלדת אל חלד, טבעת טונגסטן, האם פליז משחיר, מתכת לתכשיטים שלא מחלידה
+- **Tags:** NERO STUDIO, סוגי מתכות לתכשיטים, פלדת אל-חלד, טיטניום, חומרי תכשיטים, אלרגיה לניקל
+- **Word count:** 898
+- **Funnel stage:** mofu
+- **Image alt text:** משטח מתכת מוברשת בפסים מקבילים עם השתקפויות אור - סוגי מתכות לתכשיטים
+- **Image source:** Pixabay photo id 3412537 (see images/SOURCE.txt)
+- **External sources cited:** https://www.aad.org/public/diseases/eczema/insider/nickel-allergy , https://www.britannica.com/science/titanium , https://www.polymersolutions.com/why-cant-tungsten-carbide-rings-be-resized/
+
+**Full HTML body:**
+
+```html
+<!-- NERO STUDIO - Blog Post
+     Title (H1 rendered by Shopify): סוגי מתכות לתכשיטים - השוואה מלאה לפני שבוחרים
+     Slug: /blogs/news/jewelry-metals-guide
+-->
+
+<div style="max-width:760px; margin:0 auto; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; color:#1a1a1a; line-height:1.7; padding:0 16px;" dir="rtl">
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    שני צמידים יכולים להיראות זהים בתמונה ולהתנהג אחרת לגמרי על היד. אחד ישמור על הברק שנים, השני ישחיר אחרי קיץ. ההבדל כמעט תמיד נמצא במתכת.
+  </p>
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    המדריך הזה עובר על סוגי מתכות לתכשיטים הנפוצים ביותר - מה החוזקות של כל אחת, מה החולשות, ולמי היא מתאימה. בסוף תדעו לשאול את השאלה הנכונה לפני כל קנייה.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    למה סוג המתכת חשוב יותר מהעיצוב
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    עיצוב קובע איך התכשיט נראה ביום הראשון. המתכת קובעת איך הוא ייראה בעוד שנה. היא משפיעה על המשקל, על העמידות לשריטות, על התגובה למים ולזיעה, ועל השאלה אם העור שלכם יגיב אליה.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לתכשיט גברי זה קריטי במיוחד. צמיד או טבעת נענדים כל יום, בעבודה, באימון ובים. מתכת שלא בנויה לזה תגלה את עצמה מהר.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    יש גם עניין של ערך לאורך זמן. תכשיט זול ממתכת חלשה שמוחלף כל כמה חודשים עולה בסוף יותר מתכשיט אחד טוב שמחזיק שנים. בחירה נכונה של מתכת היא חיסכון, לא רק העדפה סגנונית.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    סוגי מתכות לתכשיטים - טבלת השוואה
+  </h2>
+
+  <div style="overflow-x:auto; margin:0 0 32px;">
+    <table style="width:100%; border-collapse:collapse; font-size:0.95rem;">
+      <thead>
+        <tr style="background:#0d0d0d; color:#fff;">
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">מתכת</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">משקל</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">עמידות לשריטות</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">משחירה?</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">מתאימה לעור רגיש?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">פלדת 316L</td>
+          <td style="padding:10px 14px;">בינוני</td>
+          <td style="padding:10px 14px;">גבוהה</td>
+          <td style="padding:10px 14px;">לא</td>
+          <td style="padding:10px 14px;">ברוב המקרים כן</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0; background:#f9f9f9;">
+          <td style="padding:10px 14px;">טיטניום</td>
+          <td style="padding:10px 14px;">קל מאוד</td>
+          <td style="padding:10px 14px;">בינונית</td>
+          <td style="padding:10px 14px;">לא</td>
+          <td style="padding:10px 14px;">כן</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">טונגסטן קרביד</td>
+          <td style="padding:10px 14px;">כבד</td>
+          <td style="padding:10px 14px;">גבוהה מאוד</td>
+          <td style="padding:10px 14px;">לא</td>
+          <td style="padding:10px 14px;">בדרך כלל כן</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0; background:#f9f9f9;">
+          <td style="padding:10px 14px;">כסף 925</td>
+          <td style="padding:10px 14px;">בינוני</td>
+          <td style="padding:10px 14px;">נמוכה</td>
+          <td style="padding:10px 14px;">כן, עם הזמן</td>
+          <td style="padding:10px 14px;">ברוב המקרים כן</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">זהב 14K-18K</td>
+          <td style="padding:10px 14px;">כבד</td>
+          <td style="padding:10px 14px;">נמוכה עד בינונית</td>
+          <td style="padding:10px 14px;">לא</td>
+          <td style="padding:10px 14px;">תלוי בסגסוגת</td>
+        </tr>
+        <tr style=" background:#f9f9f9;">
+          <td style="padding:10px 14px;">פליז</td>
+          <td style="padding:10px 14px;">בינוני</td>
+          <td style="padding:10px 14px;">נמוכה</td>
+          <td style="padding:10px 14px;">כן, ועלול להכתים את העור</td>
+          <td style="padding:10px 14px;">לעיתים לא</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הטבלה נותנת תמונה כללית. בפועל, איכות הייצור והגימור משנים לא פחות מהחומר עצמו. בואו נעבור על כל מתכת בנפרד.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    פלדת אל חלד 316L
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    316L היא דרגת פלדה שמכילה כרום, ניקל ומוליבדן. הכרום יוצר שכבת הגנה דקה על פני המתכת, והמוליבדן משפר את העמידות במים מלוחים ובזיעה. התוצאה היא מתכת שלא משחירה, לא מחלידה ושומרת על הגימור.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    האקדמיה האמריקאית לדרמטולוגיה <a href="https://www.aad.org/public/diseases/eczema/insider/nickel-allergy" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">ממליצה על פלדה בדרגה כירורגית</a> כאחת האפשרויות לאנשים עם אלרגיה לניקל, לצד זהב צהוב בדרגות גבוהות, כסף סטרלינג ופלטינה. הניקל בפלדה כזו קשור היטב לסגסוגת. למי שרגיש במיוחד, כדאי להרחיב ב<a href="/blogs/news/hypoallergenic-jewelry-men" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מדריך לתכשיטים היפואלרגניים לגברים</a>.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    <strong>מתאימה ל:</strong> מי שרוצה תכשיט יומיומי שלא צריך לחשוב עליו - מקלחת, ים, אימון ועבודה.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    טיטניום
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    טיטניום הוא המתכת הקלה ביותר ברשימה. לפי <a href="https://www.britannica.com/science/titanium" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">האנציקלופדיה בריטניקה</a>, הצפיפות שלו היא כ-4.5 גרם לסמ"ק - כמעט חצי מזו של פלדה. טבעת טיטניום מרגישה כמעט שקופה על האצבע.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הוא עמיד בפני קורוזיה וידידותי לעור. החיסרון: הגוון שלו אפור וכהה יותר מפלדה מלוטשת, והוא נשרט מעט יותר בקלות ממה שמצפים. גם הגדלה או הקטנה של טבעת טיטניום מוגבלת מאוד.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    <strong>מתאים ל:</strong> מי שלא אוהב להרגיש משקל על היד, ולמי שמחפש מראה מט וטכני.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    טונגסטן קרביד
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    טונגסטן קרביד הוא תרכובת של טונגסטן ופחמן, ונחשב לאחד החומרים הקשים ביותר בתכשיטים. טבעת טונגסטן כמעט לא נשרטת, גם אחרי שנים.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אבל לקשיות יש מחיר. החומר שביר יחסית - מכה חזקה על משטח קשה עלולה לסדוק אותו במקום לכופף. בנוסף, לפי <a href="https://www.polymersolutions.com/why-cant-tungsten-carbide-rings-be-resized/" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מעבדת חומרים שבדקה את הנושא</a>, אי אפשר לשנות מידה של טבעת טונגסטן. אם האצבע משתנה, צריך טבעת חדשה.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    <strong>מתאים ל:</strong> מי שרוצה טבעת שנראית חדשה תמיד, ובטוח במידה שלו.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    כסף 925
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כסף סטרלינג הוא מתכת יקרה, יפה ונעימה לעבודה. הוא מקבל ברק לבן חם שקשה לחקות. החיסרון המרכזי הוא השחרה: כסף מגיב לגופרית באוויר ובעור, ומתכהה עם הזמן אם לא מנקים אותו.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הוא גם רך יחסית, ולכן נשרט ומתעקם בקלות רבה יותר. להשוואה מפורטת בין כסף לפלדה, קראו את <a href="/blogs/news/stainless-steel-vs-silver" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">המדריך פלדת אל חלד מול כסף</a>.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    <strong>מתאים ל:</strong> מי שאוהב את המראה הקלאסי ומוכן להשקיע בניקוי קבוע.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    זהב
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    זהב לא משחיר ולא מחליד, וזו הסיבה שהוא מחזיק ערך לאורך דורות. אבל זהב טהור רך מאוד, ולכן בתכשיטים משתמשים בסגסוגות של 14 או 18 קראט.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    שימו לב לזהב לבן: חלק מהסגסוגות שלו מכילות ניקל, וזה רלוונטי למי שרגיש. גם המחיר הוא שיקול - זהב מלא הוא השקעה, לא קנייה יומיומית.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    <strong>מתאים ל:</strong> טבעת נישואין, פריט מורשת או תכשיט שנקנה פעם אחת לכל החיים.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    פליז ותכשיטים מצופים
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    פליז הוא סגסוגת של נחושת ואבץ. הוא זול וקל לעיבוד, ולכן נפוץ בתכשיטי אופנה. בעיה מוכרת: הנחושת מגיבה לזיעה, הפליז משחיר ולעיתים משאיר סימן ירקרק על העור.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הרבה תכשיטים זולים בגוון זהב הם למעשה פליז עם ציפוי דק. כשהציפוי נשחק, הפליז נחשף. אם חשוב לכם גוון זהב עמיד, עדיף ציפוי PVD על בסיס פלדה - כל הפרטים ב<a href="/blogs/news/pvd-coating-jewelry-explained" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מדריך לציפוי PVD</a>.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך לבחור מבין סוגי מתכות לתכשיטים
+  </h2>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>ענידה יומיומית בלי תחזוקה</strong> - פלדת 316L.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>משקל מינימלי</strong> - טיטניום.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>עמידות מקסימלית לשריטות</strong> - טונגסטן קרביד, בתנאי שהמידה ידועה.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>מראה קלאסי ומתכת יקרה</strong> - כסף 925, עם ניקוי קבוע.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>פריט לכל החיים</strong> - זהב 14K או 18K.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>עור רגיש</strong> - פלדה כירורגית, טיטניום או זהב צהוב בדרגה גבוהה.</li>
+  </ul>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לפני שאתם קונים, שאלו את המוכר שאלה אחת פשוטה: ממה בדיוק עשוי התכשיט, ואם יש ציפוי - מה מתחתיו. מוכר רציני יידע לענות.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    שאלות נפוצות על מתכות בתכשיטים
+  </h2>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">איך יודעים ממה עשוי תכשיט?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    התחילו בחותמת הפנימית - 925 לכסף, 585 או 750 לזהב, 316L לפלדה. אחר כך שימו לב למשקל: טיטניום קל באופן בולט, טונגסטן כבד באופן מפתיע. ואם אין חותמת ואין מידע כתוב, זו כבר תשובה בפני עצמה.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">איזו מתכת הכי עמידה למים?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    פלדת 316L, טיטניום וטונגסטן קרביד לא מחלידים ולא משחירים במגע עם מים. כסף ופליז מגיבים לכלור ולמלח, ותכשיטים מצופים מאבדים את הציפוי מהר יותר במים.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">מה ההבדל בין פלדת אל חלד לנירוסטה?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    בעברית היומיומית אלה כמעט אותו דבר - נירוסטה הוא שם מסחרי ותיק שהפך לשם כללי. מה שבאמת משנה הוא הדרגה המדויקת של הפלדה, ולא השם שבו קוראים לה.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    השורה התחתונה
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אין מתכת אחת שמנצחת בכל קטגוריה. יש מתכת שמתאימה לאופן שבו אתם חיים. מי שעונד תכשיט כל יום, בכל מצב, צריך חומר שעובד קשה ולא דורש תשומת לב.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    זו בדיוק הסיבה ש-NERO בחרה בפלדת 316L: עמידות במים ובזיעה, גימור שנשמר ומשקל מאוזן. תכשיט שנבנה לחיים האמיתיים, לא רק לתמונה.
+  </p>
+
+  <div style="background:#f5f5f5; border-radius:8px; padding:28px 32px; margin:40px 0 0; text-align:center;">
+    <p style="font-size:1.05rem; color:#1a1a1a; margin:0 0 16px; font-weight:500; line-height:1.6;">
+      קולקציית MINIMALIST - פלדת 316L, קווים נקיים ועמידות לכל יום.
+    </p>
+    <a href="/collections/minimalist" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0d0d0d; color:#fff; font-size:0.95rem; font-weight:600; padding:12px 28px; border-radius:4px; text-decoration:none; letter-spacing:0.03em;">
+      לקולקציית MINIMALIST
+    </a>
+  </div>
+
+</div>
+```
+
+---
+
+## Post 5 of 8 — publish 2026-10-21 (2026-10-21T06:00:00Z)
+
+- **Title (H1, Shopify-rendered):** טבעת לזרת לגבר - משמעות, היסטוריה ואיך לבחור נכון
+- **Handle / slug:** pinky-ring-men-guide  (full URL: /blogs/news/pinky-ring-men-guide)
+- **Shopify article:** gid://shopify/Article/694467264830 — status: scheduled
+- **SEO title (meta_title):** טבעת לזרת לגבר: משמעות ואיך לבחור | NERO STUDIO
+- **SEO description (meta_description):** טבעת לזרת לגבר - מטבעות החותם של האצולה ועד טבעת הברזל של המהנדסים. מה זה אומר היום, באיזו יד ואיזה רוחב לבחור. קרא את המדריך.
+- **Main keyword:** טבעת לזרת לגבר
+- **Secondary keywords:** טבעת על הזרת, משמעות טבעת בזרת, טבעת חותם על הזרת, מידת טבעת לזרת
+- **Tags:** NERO STUDIO, טבעת לזרת לגבר, טבעות לגברים, טבעת חותם, מידות טבעת, סטייל גברי
+- **Word count:** 873
+- **Funnel stage:** tofu
+- **Image alt text:** טבעת חותם עתיקה עם חריטה על משטח כהה - טבעת לזרת לגבר בסגנון קלאסי
+- **Image source:** Pixabay photo id 3067820 (see images/SOURCE.txt)
+- **External sources cited:** https://www.ironring.ca/background/
+
+**Full HTML body:**
+
+```html
+<!-- NERO STUDIO - Blog Post
+     Title (H1 rendered by Shopify): טבעת לזרת לגבר - משמעות, היסטוריה ואיך לבחור נכון
+     Slug: /blogs/news/pinky-ring-men-guide
+-->
+
+<div style="max-width:760px; margin:0 auto; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; color:#1a1a1a; line-height:1.7; padding:0 16px;" dir="rtl">
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    טבעת לזרת לגבר היא אחת הבחירות הכי מעניינות בעולם התכשיטים. היא קטנה, יושבת בקצה היד, ובכל זאת מושכת תשומת לב יותר מכמעט כל טבעת אחרת.
+  </p>
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לזרת יש היסטוריה ארוכה של טבעות עם משמעות - מאצילים שחתמו מכתבים ועד מהנדסים שענדו טבעת כתזכורת לאחריות. המדריך הזה מסביר מאיפה זה הגיע, מה זה אומר היום, ואיך לבחור טבעת שתיראה מכוונת ולא מקרית.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    טבעת לזרת לגבר - מאיפה זה התחיל
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הסיפור מתחיל בטבעות חותם. באירופה של ימי הביניים ושל הרנסנס, טבעת חותם שימשה כחתימה אישית: לוחצים אותה בשעווה חמה, והסמל שעליה מאשר שהמסמך אמיתי. הזרת הייתה מקום מעשי - קל להפוך את היד, לחתום ולהמשיך, בלי להוריד את הטבעת ובלי שהיא תפריע לאחיזה.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    במסורת הבריטית, טבעת החותם נענדת עד היום על זרת יד שמאל. היא סימנה שייכות משפחתית, סמל אישי ומעמד, ונשמרה כמנהג גם הרבה אחרי שאיש כבר לא חתם בשעווה. מי שרוצה להעמיק בסגנון הזה ימצא הכול ב<a href="/blogs/news/signet-ring-men-guide" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מדריך לטבעת חותם לגבר</a>.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    טבעת הברזל - הזרת של המהנדסים
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אחת הדוגמאות המרתקות היא טבעת הברזל של מהנדסים בקנדה. לפי <a href="https://www.ironring.ca/background/" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">האתר הרשמי של הטקס</a>, הטבעת נענדת על הזרת של יד העבודה, כתזכורת להתחייבות המקצועית והמוסרית של המהנדס.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הטקס הראשון נערך ב-25 באפריל 1925 במונטריאול, והטקסט שלו נכתב בעזרת הסופר רודיארד קיפלינג. עד היום, מהנדסים רבים בקנדה עונדים את הטבעת הפשוטה הזו כל יום. זו אולי ההוכחה הטובה ביותר שטבעת קטנה על הזרת יכולה לשאת משמעות גדולה.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    מה המשמעות של טבעת על הזרת היום
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    היום, למרבית הגברים, טבעת לזרת היא בחירה סגנונית. היא משדרת ביטחון עצמי ותשומת לב לפרטים - זו לא טבעת שעונדים כברירת מחדל, אלא טבעת שבוחרים.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    יש מי שמקשר את הזרת לתקשורת ולחשיבה חדה, לפי מסורות עממיות של קריאת כף יד. זה נחמד לדעת, אבל לא חובה. המשמעות שאתם נותנים לטבעת חשובה יותר מכל פרשנות חיצונית.
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>טבעת חותם קטנה</strong> - מראה קלאסי ומסורתי, עם רמז לשורשים או לסמל אישי.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>טבעת חלקה ודקה</strong> - מינימליזם נקי, מתאים ליום-יום ולמשרד.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>טבעת מט או מחוספסת</strong> - אופי חזק יותר, מתאים לסטייל יומיומי רגוע.</li>
+  </ul>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    באיזו יד לענוד טבעת לזרת
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אין כלל אחד, אבל יש שתי גישות מוכרות. הגישה הקלאסית היא יד שמאל - כך נהוג במסורת טבעות החותם. גם מבחינה מעשית, היד הלא דומיננטית חשופה פחות לחבטות ולשחיקה.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הגישה השנייה היא יד העבודה, כמו בטבעת המהנדסים. מי שרוצה שהטבעת תהיה בולטת בכל לחיצת יד ובכל תנועה, יבחר בה. בסוף, ההחלטה תלויה גם בטבעות האחרות שאתם עונדים - ועל זה בהמשך.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך לבחור טבעת לזרת לגבר
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הזרת היא האצבע הקצרה והדקה ביותר, ולכן הפרופורציות כאן חשובות במיוחד. טבעת רחבה מדי תכסה את רוב האצבע ותיראה כבדה. טבעת דקה מדי עלולה להיעלם.
+  </p>
+
+  <div style="overflow-x:auto; margin:0 0 32px;">
+    <table style="width:100%; border-collapse:collapse; font-size:0.95rem;">
+      <thead>
+        <tr style="background:#0d0d0d; color:#fff;">
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">מבנה יד</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">רוחב מומלץ</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">סגנון מתאים</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">אצבעות דקות וארוכות</td>
+          <td style="padding:10px 14px;">2-4 מ"מ</td>
+          <td style="padding:10px 14px;">טבעת חלקה ועדינה</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0; background:#f9f9f9;">
+          <td style="padding:10px 14px;">יד בינונית</td>
+          <td style="padding:10px 14px;">3-5 מ"מ</td>
+          <td style="padding:10px 14px;">חלקה או חותם קטן</td>
+        </tr>
+        <tr style="">
+          <td style="padding:10px 14px;">יד רחבה ואצבעות עבות</td>
+          <td style="padding:10px 14px;">5-7 מ"מ</td>
+          <td style="padding:10px 14px;">חותם או טבעת מט בולטת</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    גם החומר משנה. טבעת על הזרת נוגעת בהרבה משטחים - שולחן, מקלדת, כיסים. פלדת 316L שומרת על הגימור גם בשימוש כזה. <a href="/products/oyster-ring" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">טבעת Oyster</a> של NERO, למשל, היא טבעת דקה בגימור מט עם חותמת NERO - בדיוק מה שעובד על זרת בלי להעמיס.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    מידת טבעת לזרת - לא כמו בשאר האצבעות
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    זו הטעות הנפוצה ביותר: קונים טבעת לזרת לפי המידה של הקמיצה. הזרת קטנה משמעותית, ובדרך כלל המידה שלה נמוכה בכמה מספרים.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    עוד נקודה חשובה - פרק הזרת צר יחסית לבסיס שלה אצל חלק מהגברים, וזה אומר שטבעת רפויה מעט עלולה להחליק החוצה. מדדו את הזרת עצמה, בסוף היום כשהאצבעות מעט נפוחות, ובחרו מידה שעוברת את הפרק בהתנגדות קלה. כל השיטות למדידה בבית נמצאות ב<a href="/blogs/news/ring-size-guide-men" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מדריך למדידת מידת טבעת</a>.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך לשלב טבעת לזרת עם טבעות אחרות
+  </h2>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>עם טבעת נישואין</strong> - אם טבעת הנישואין על הקמיצה, טבעת הזרת יכולה לשבת לידה באותה יד. בחרו גוון תואם ורוחב דומה או צר יותר, כדי שהזוג ייראה כמו סט.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>בידיים נפרדות</strong> - טבעת נישואין ביד אחת וטבעת זרת בשנייה יוצרות איזון נקי, בלי עומס על יד אחת.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>לא יותר משתי טבעות בולטות</strong> - זרת, קמיצה ואמה עם טבעות עבות כבר נראות עמוסות.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>שמרו על שפה אחת</strong> - כל הטבעות בגוון מתכת אחד או בסגנון גימור אחד.</li>
+  </ul>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    טעויות נפוצות עם טבעת לזרת
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הטעות הראשונה היא טבעת גדולה מדי - חותם ענק על זרת דקה נראה כמו תחפושת ולא כמו סטייל. הטעות השנייה היא מידה רפויה, שגורמת לטבעת להסתובב ולהחליק.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הטעות השלישית היא עומס. טבעת לזרת עובדת הכי טוב כשהיא הנקודה המעניינת ביד, לא עוד פריט בערימה. פחות טבעות, יותר נוכחות.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    שאלות נפוצות
+  </h2>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">האם טבעת לזרת מתאימה לסביבת עבודה רשמית?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כן, בתנאי שהיא פשוטה. טבעת חלקה ודקה בגוון כסף או טבעת חותם קטנה ונקייה מתאימות גם לחליפה. מה שפחות מתאים למשרד שמרני הוא חותם גדול עם אבן בולטת.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">האם טבעת על זרת יד ימין אומרת משהו אחר?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לא באופן אוניברסלי. במסורת הבריטית מקובלת יד שמאל, ובטבעת המהנדסים - יד העבודה, שאצל רובם היא ימין. בסטייל היומיומי, שתי הידיים לגיטימיות לגמרי.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">איך משלבים טבעת לזרת עם שעון?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אם השעון על יד שמאל, טבעת לזרת באותה יד יוצרת מוקד אחד מרוכז. אם אתם מעדיפים פיזור, העבירו את הטבעת ליד ימין. שני הפתרונות עובדים, כל עוד שאר היד נשארת נקייה.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">האם טבעת לזרת מתאימה למי שלא רגיל לתכשיטים?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    דווקא כן. טבעת דקה על הזרת היא דרך עדינה להתחיל - היא פחות מחייבת מטבעת על האצבע המורה או על האגודל, ומתרגלים אליה מהר.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    טבעת לזרת לגבר - לסיום
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    טבעת לזרת לגבר מחברת בין היסטוריה ארוכה של משמעות לבין סטייל מודרני ונקי. היא קטנה, אבל אף פעם לא שולית.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    בחרו רוחב שמתאים לאצבע, מידה מדויקת וחומר שמחזיק ביום-יום. כשהפרטים האלה נכונים, הטבעת מפסיקה להיות ניסוי והופכת לחלק מהחתימה האישית שלכם.
+  </p>
+
+  <div style="background:#f5f5f5; border-radius:8px; padding:28px 32px; margin:40px 0 0; text-align:center;">
+    <p style="font-size:1.05rem; color:#1a1a1a; margin:0 0 16px; font-weight:500; line-height:1.6;">
+      טבעות NERO - פלדת 316L, קווים נקיים וגימור שנשאר.
+    </p>
+    <a href="/collections/rings" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0d0d0d; color:#fff; font-size:0.95rem; font-weight:600; padding:12px 28px; border-radius:4px; text-decoration:none; letter-spacing:0.03em;">
+      לקולקציית הטבעות
+    </a>
+  </div>
+
+</div>
+```
+
+---
+
+## Post 6 of 8 — publish 2026-10-25 (2026-10-25T06:00:00Z)
+
+- **Title (H1, Shopify-rendered):** שרשרת דקה לגבר - איך לבחור עובי, אורך וסגנון
+- **Handle / slug:** thin-chain-men  (full URL: /blogs/news/thin-chain-men)
+- **Shopify article:** gid://shopify/Article/694467297598 — status: scheduled
+- **SEO title (meta_title):** שרשרת דקה לגבר: איך לבחור עובי | NERO STUDIO
+- **SEO description (meta_description):** שרשרת דקה לגבר היא הדרך הכי נקייה להתחיל לענוד שרשרת. מה נחשב דק, איזה עובי מתאים לך ואיך לשלב עם תליון או שכבות. קרא את המדריך.
+- **Main keyword:** שרשרת דקה לגבר
+- **Secondary keywords:** שרשראות עדינות לגבר, עובי שרשרת לגבר, שרשרת זהב דקה לגבר, שרשרת עם תליון לגבר
+- **Tags:** NERO STUDIO, שרשרת דקה לגבר, שרשראות לגבר, מינימליזם, תליון, layering
+- **Word count:** 904
+- **Funnel stage:** mofu
+- **Image alt text:** שרשרת דקה לגבר עם תליון נוצה כהה תלויה מול רקע מטושטש בגווני אפור
+- **Image source:** Pixabay photo id 4697241 (see images/SOURCE.txt)
+- **External sources cited:** https://robinsonsjewelers.com/blogs/news/the-ultimate-guide-to-chain-thickness-mm-to-inches-visual-stop-the-guesswork-find-your-perfect-fit
+
+**Full HTML body:**
+
+```html
+<!-- NERO STUDIO - Blog Post
+     Title (H1 rendered by Shopify): שרשרת דקה לגבר - איך לבחור עובי, אורך וסגנון
+     Slug: /blogs/news/thin-chain-men
+-->
+
+<div style="max-width:760px; margin:0 auto; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; color:#1a1a1a; line-height:1.7; padding:0 16px;" dir="rtl">
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    שרשרת דקה לגבר היא אולי התכשיט הכי לא מוערך בארון. היא לא צועקת, לא דורשת תשומת לב, ובכל זאת משנה את כל הלוק - מחולצת טי פשוטה למראה שנראה מחושב.
+  </p>
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הבעיה היא שקשה לדעת מה זה "דק" בפועל. מילימטר אחד יכול להפוך שרשרת מעדינה לכמעט בלתי נראית, או מאלגנטית לנשית מדי. המדריך הזה עושה סדר: מה נחשב דק, איזה עובי מתאים לכם, ואיך לענוד את השרשרת כך שתיראה כמו בחירה ולא כמו מקרה.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    למה שרשרת דקה לגבר עובדת כל כך טוב
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הסטייל הגברי של השנים האחרונות זז לכיוון שקט יותר. פחות לוגואים, פחות פריטים גדולים, יותר איכות ופרטים קטנים. שרשרת דקה מתאימה בדיוק לגישה הזו - היא מוסיפה עומק בלי להשתלט.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    יש לה גם יתרון מעשי. שרשרת עדינה מתאימה כמעט לכל מצב: מתחת לחולצה מכופתרת במשרד, מעל חולצת טי בסוף שבוע, ואפילו עם סריג בחורף. מעט תכשיטים מתאימים לכל כך הרבה סיטואציות.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    ולמי שרק מתחיל לענוד תכשיטים, זו נקודת הפתיחה הקלה ביותר. אין צורך "להתרגל" לשרשרת דקה - היא פשוט נעלמת לתוך הסגנון שלכם, ומשם אפשר להתקדם.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    מה נחשב שרשרת דקה - מדריך עובי במילימטרים
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    עובי שרשרת נמדד במילימטרים, לרוחב החוליה. לפי <a href="https://robinsonsjewelers.com/blogs/news/the-ultimate-guide-to-chain-thickness-mm-to-inches-visual-stop-the-guesswork-find-your-perfect-fit" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מדריך עובי שרשראות של צורפים מקצועיים</a>, שרשראות בין 1 ל-3 מ"מ נחשבות עדינות ומשמשות בעיקר לענידה יומיומית, לתליונים ולשכבות.
+  </p>
+
+  <div style="overflow-x:auto; margin:0 0 32px;">
+    <table style="width:100%; border-collapse:collapse; font-size:0.95rem;">
+      <thead>
+        <tr style="background:#0d0d0d; color:#fff;">
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">עובי</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">איך זה נראה</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">למי זה מתאים</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">עד 1 מ"מ</td>
+          <td style="padding:10px 14px;">עדין מאוד, כמעט קו</td>
+          <td style="padding:10px 14px;">תליון קטן או שכבה בסיסית</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0; background:#f9f9f9;">
+          <td style="padding:10px 14px;">1.5-2.5 מ"מ</td>
+          <td style="padding:10px 14px;">דק אבל נראה בבירור</td>
+          <td style="padding:10px 14px;">שרשרת יומיומית ראשונה</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">3-4 מ"מ</td>
+          <td style="padding:10px 14px;">נוכחות מאוזנת</td>
+          <td style="padding:10px 14px;">גבר עם מבנה רחב, או לבד בלי תליון</td>
+        </tr>
+        <tr style=" background:#f9f9f9;">
+          <td style="padding:10px 14px;">5 מ"מ ומעלה</td>
+          <td style="padding:10px 14px;">שרשרת בולטת</td>
+          <td style="padding:10px 14px;">הצהרת סטייל, פחות "דק"</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לרוב הגברים, הטווח שבין 1.5 ל-3 מ"מ הוא נקודת המתיקות. מספיק דק כדי להיראות עדין, ומספיק עבה כדי לא להיעלם על הצוואר.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך לבחור עובי של שרשרת דקה לגבר לפי מבנה גוף
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    העובי הנכון תלוי בפרופורציות. אותה שרשרת תיראה אחרת לגמרי על גבר רזה ועל גבר עם צוואר וכתפיים רחבים.
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>מבנה רזה או צוואר ארוך</strong> - 1-2 מ"מ ייראו טבעיים. שרשרת עבה יותר עלולה להיראות כבדה מדי.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>מבנה בינוני</strong> - 2-3 מ"מ נותנים איזון טוב, עם או בלי תליון.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>מבנה רחב או צוואר עבה</strong> - 3-4 מ"מ. שרשרת של 1 מ"מ עלולה להיראות כמו חוט, אלא אם היא נועדה לשאת תליון.</li>
+  </ul>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כלל עזר נוסף: ככל ששאר התכשיטים שלכם עבים יותר - צמיד חוליות רחב או טבעת בולטת - כך כדאי שהשרשרת תהיה מעט עבה יותר, כדי לשמור על שפה אחת.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איזה אורך מתאים לשרשרת דקה
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    בשרשרת דקה, האורך חשוב אפילו יותר מאשר בשרשרת עבה. שרשרת ארוכה ודקה מדי נבלעת מתחת לבגד, ושרשרת קצרה ועבה מדי לוחצת. ברוב המקרים, אורך שיושב מעט מתחת לעצם הבריח עובד הכי טוב.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הבגד משנה את התמונה. מתחת לחולצת וי השרשרת יכולה להיות ארוכה יותר, ועם צווארון עגול כדאי שתהיה מעט קצרה כדי שתציץ מעליו. את כל ההתאמות האלה פירטנו ב<a href="/blogs/news/necklace-by-neckline-guide-men" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מדריך לבחירת שרשרת לפי סוג הצווארון</a>.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    שרשרת דקה עם תליון או בלי
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    שרשרת דקה היא הבסיס המושלם לתליון קטן. היא נותנת לתליון להיות המוקד, ולא מתחרה בו. תליון קטן ושטוח, עם קווים נקיים, ייראה מאוזן על שרשרת של 1-2 מ"מ.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כך למשל <a href="/products/manta-necklace" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">שרשרת Manta</a> של NERO: עובי של 1 מ"מ, אורך של 52 ס"מ עם תוספת של 6 ס"מ להתאמה, ותליון NERO קטן. זה בדיוק השילוב שעובד ליום-יום - נוכחות שקטה עם פרט אחד שמושך את העין.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    בלי תליון, כדאי לבחור שרשרת מעט עבה יותר - 2-3 מ"מ - כדי שהחוליות עצמן ייצרו את העניין.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    סוגי חוליות שמתאימים לשרשרת דקה
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לא כל סוג חוליה נראה טוב בעובי קטן. חוליות עם מבנה פשוט ואחיד שומרות על מראה נקי גם כשהן דקות מאוד:
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>חוליה רגילה (Cable)</strong> - הקלאסיקה. פשוטה, חזקה יחסית ומתאימה לתליון.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>חוליית בוקס</strong> - חוליות מרובעות שנותנות מראה גאומטרי ומודרני.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>חוליה קובנית דקה</strong> - שומרת על אופי גברי גם בעובי קטן, ונראית מעולה לבד.</li>
+  </ul>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לפירוט מלא של כל סוג חוליה, היתרונות והחסרונות, ראו את <a href="/blogs/news/chain-link-types-guide-men" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">המדריך לסוגי חוליות שרשרת לגבר</a>.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך לשלב שרשרת דקה בשכבות
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    שרשרת דקה היא השכבה הראשונה של כמעט כל layering טוב. השילוב הקלאסי הוא שרשרת דקה קצרה ומעליה שרשרת עבה יותר וארוכה בכמה סנטימטרים. הפרש של 5 ס"מ לפחות ביניהן מונע הסתבכות ונותן לכל שכבה מקום.
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>שתי שרשראות, לא יותר</strong> - בהתחלה. שלוש שכבות דורשות כבר יד בטוחה.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>עובי שונה</strong> - דקה ועבה, לא שתי שרשראות זהות.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>גוון אחד</strong> - כסף עם כסף או זהב עם זהב. ערבוב גוונים בשרשראות דקות נראה פחות מכוון.</li>
+  </ul>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך שומרים על שרשרת דקה
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    שרשרת דקה נוטה להסתבך, וזו התלונה הנפוצה ביותר. הפתרון פשוט: אחסנו אותה כשהיא סגורה, תלויה או מונחת ישר בתא נפרד, ולא זרוקה בקופסה עם שאר התכשיטים.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    בחירת החומר משנה גם כאן. שרשרת דקה מפלדת 316L עמידה במים ובזיעה, לא משחירה ושומרת על החוזק גם בעובי קטן - כך שאפשר לענוד אותה כל יום בלי לחשוש.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    שאלות נפוצות
+  </h2>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">האם שרשרת דקה לגבר נראית נשית?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לא כשהיא נבחרת נכון. שרשרת דקה בגימור מבריק או מט, עם חוליות פשוטות ותליון בקווים נקיים, נראית גברית לגמרי. מה שמשנה את התחושה הוא בעיקר העובי ביחס למבנה הגוף, לא העובדה שהיא עדינה.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">האם שרשרת של 1 מ"מ חזקה מספיק?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    זה תלוי בחומר ובסוג החוליה. בפלדת 316L, שרשרת דקה שומרת על חוזק טוב לענידה יומיומית. עדיין, כדאי להוריד כל שרשרת לפני אימון כוח או ספורט מגע.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">אפשר לענוד שרשרת דקה מתחת לחולצה?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    בהחלט, וזה אחד היתרונות שלה. שרשרת דקה לא יוצרת בליטה מתחת לבגד, ולכן אפשר לענוד אותה גם בימים שבהם הלוק צריך להיות שמרני.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    שרשרת דקה לגבר - השורה התחתונה
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    שרשרת דקה לגבר היא הפריט שמוכיח שסטייל לא צריך להיות רועש. עובי נכון, אורך מדויק ושילוב שקט - וזה מספיק כדי להפוך לוק פשוט ללוק מוקפד.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    התחילו בשרשרת אחת של 1.5 עד 3 מ"מ, עם או בלי תליון קטן. ענדו אותה כל יום במשך שבוע. ברוב המקרים, אחרי השבוע הזה לא תרצו להוריד אותה.
+  </p>
+
+  <div style="background:#f5f5f5; border-radius:8px; padding:28px 32px; margin:40px 0 0; text-align:center;">
+    <p style="font-size:1.05rem; color:#1a1a1a; margin:0 0 16px; font-weight:500; line-height:1.6;">
+      קולקציית MINIMALIST - שרשראות דקות מפלדת 316L לכל יום.
+    </p>
+    <a href="/collections/minimalist" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0d0d0d; color:#fff; font-size:0.95rem; font-weight:600; padding:12px 28px; border-radius:4px; text-decoration:none; letter-spacing:0.03em;">
+      לקולקציית MINIMALIST
+    </a>
+  </div>
+
+</div>
+```
+
+---
+
+## Post 7 of 8 — publish 2026-10-28 (2026-10-28T06:00:00Z)
+
+- **Title (H1, Shopify-rendered):** סוגי צמידים לגברים - המדריך המלא לבחירת הצמיד הנכון
+- **Handle / slug:** bracelet-types-men  (full URL: /blogs/news/bracelet-types-men)
+- **Shopify article:** gid://shopify/Article/694467330366 — status: scheduled
+- **SEO title (meta_title):** סוגי צמידים לגברים: המדריך המלא | NERO STUDIO
+- **SEO description (meta_description):** סוגי צמידים לגברים - חוליות, צמיד קשיח, חרוזים, חוטי שעווה ועור. מה ההבדל, למה כל סוג מתאים ואיך משלבים ביניהם. קרא את המדריך המלא.
+- **Main keyword:** סוגי צמידים לגברים
+- **Secondary keywords:** צמיד חוליות לגבר, צמיד קשיח לגבר, צמיד חרוזים לגבר, צמיד רחב לגבר
+- **Tags:** NERO STUDIO, סוגי צמידים לגברים, צמידים לגברים, צמיד חרוזים, חוטי שעווה, stacking
+- **Word count:** 908
+- **Funnel stage:** mofu
+- **Image alt text:** פרק יד של גבר עם צמידי עור קלועים ושעון - שילוב של סוגי צמידים לגברים
+- **Image source:** Pixabay photo id 448622 (see images/SOURCE.txt)
+- **External sources cited:** https://www.gia.edu/gem-encyclopedia , https://www.aad.org/public/diseases/eczema/insider/nickel-allergy
+
+**Full HTML body:**
+
+```html
+<!-- NERO STUDIO - Blog Post
+     Title (H1 rendered by Shopify): סוגי צמידים לגברים - המדריך המלא לבחירת הצמיד הנכון
+     Slug: /blogs/news/bracelet-types-men
+-->
+
+<div style="max-width:760px; margin:0 auto; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; color:#1a1a1a; line-height:1.7; padding:0 16px;" dir="rtl">
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    צמיד הוא לרוב התכשיט הראשון שגבר קונה, ובצדק. הוא נראה בכל תנועה של היד, משתלב עם שעון ומוסיף אופי כמעט לכל לוק. אבל כשנכנסים לבחור, מגלים שיש עשרות סוגים - ולא כולם מתאימים לכל אחד.
+  </p>
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    המדריך הזה מסדר את סוגי צמידים לגברים לפי מה שחשוב באמת: איך כל סוג נראה, מאיזה חומר הוא עשוי, מתי הוא עובד ואיך לשלב אותו עם צמידים אחרים. בסוף תדעו בדיוק מה לחפש.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    סוגי צמידים לגברים - מבט מהיר
+  </h2>
+
+  <div style="overflow-x:auto; margin:0 0 32px;">
+    <table style="width:100%; border-collapse:collapse; font-size:0.95rem;">
+      <thead>
+        <tr style="background:#0d0d0d; color:#fff;">
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">סוג צמיד</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">המראה</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">מתאים במיוחד ל</th>
+          <th style="padding:10px 14px; text-align:right; font-weight:600;">תחזוקה</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">צמיד חוליות</td>
+          <td style="padding:10px 14px;">גברי, בעל נוכחות</td>
+          <td style="padding:10px 14px;">יום-יום ואירועים</td>
+          <td style="padding:10px 14px;">נמוכה בפלדה</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0; background:#f9f9f9;">
+          <td style="padding:10px 14px;">צמיד מינימליסטי דק</td>
+          <td style="padding:10px 14px;">נקי ושקט</td>
+          <td style="padding:10px 14px;">משרד ושכבות</td>
+          <td style="padding:10px 14px;">נמוכה</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">צמיד קשיח (Cuff / Bangle)</td>
+          <td style="padding:10px 14px;">מובנה וגאומטרי</td>
+          <td style="padding:10px 14px;">לוק מוקפד</td>
+          <td style="padding:10px 14px;">נמוכה</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0; background:#f9f9f9;">
+          <td style="padding:10px 14px;">צמיד חרוזים</td>
+          <td style="padding:10px 14px;">טבעי וחם</td>
+          <td style="padding:10px 14px;">סוף שבוע וחופשה</td>
+          <td style="padding:10px 14px;">בינונית</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e0e0e0;">
+          <td style="padding:10px 14px;">חוטי שעווה</td>
+          <td style="padding:10px 14px;">רגוע ויד-עשוי</td>
+          <td style="padding:10px 14px;">ים, קיץ, שכבות</td>
+          <td style="padding:10px 14px;">נמוכה</td>
+        </tr>
+        <tr style=" background:#f9f9f9;">
+          <td style="padding:10px 14px;">צמיד עור</td>
+          <td style="padding:10px 14px;">קלאסי ומחוספס</td>
+          <td style="padding:10px 14px;">לוק קז'ואל</td>
+          <td style="padding:10px 14px;">גבוהה במים</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    עכשיו בואו נעבור על כל סוג לעומק.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    צמיד חוליות - הבסיס הגברי
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    צמיד חוליות הוא כנראה הסוג הכי מזוהה עם תכשיטי גברים. הוא עשוי מחוליות מתכת מחוברות, והוא מגיע בעשרות סגנונות - חוליה קובנית שטוחה ועבה, חוליית פיגארו שמשלבת חוליות ארוכות וקצרות, חוליית בוקס מרובעת ועוד.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הכוח שלו הוא הנוכחות. צמיד חוליות של 4-6 מ"מ נראה גברי בלי להתאמץ, ומתאים גם לחולצת טי וגם לחולצה מכופתרת. <a href="/products/beluga-bracelet" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">צמיד Beluga</a> של NERO, למשל, בנוי מחוליות שרשרת עבות ומבריקות ברוחב 5 מ"מ - בדיוק העובי שמחזיק את פרק היד לבד.
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>יתרון</strong> - עמיד, מתאים כמעט לכל מצב, עובד לבד או בשכבות.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>לשים לב</strong> - בחוליות עבות, בדקו שהסוגר נוח ושהצמיד לא כבד מדי לענידה יומיומית.</li>
+  </ul>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    צמיד מינימליסטי דק - פחות זה יותר
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    צמיד מתכת דק, לרוב ברוחב של 1-2 מ"מ, עם פרט קטן אחד כמו תליון או חריטה. זה הסוג השקט ביותר ברשימה, והוא הבחירה המושלמת למי שרוצה תכשיט שלא מורגש - עד שמסתכלים.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    צמיד דק מצטיין בשכבות. הוא יושב טוב ליד שעון, ליד צמיד חרוזים או ליד צמיד דק נוסף בגוון אחר. זו גם נקודת כניסה מצוינת למי שרק מתחיל לענוד תכשיטים.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    צמיד קשיח - Cuff ו-Bangle
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    צמיד קשיח הוא צמיד שלא מתקפל. יש שני סוגים עיקריים: <strong>Bangle</strong> הוא טבעת סגורה שמשחילים מעל כף היד, ו-<strong>Cuff</strong> הוא צמיד פתוח בצד אחד שמחליקים על פרק היד מהצד.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לגברים, ה-Cuff נפוץ יותר - הוא קל יותר לענידה ואפשר להתאים אותו מעט לפרק היד. צמיד קשיח רחב הוא הצהרת סטייל, וצמיד קשיח דק נראה מובנה ונקי. בשני המקרים, המידה קריטית: צמיד קשיח לא סולח על טעות כמו צמיד חוליות.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    צמיד חרוזים - אבנים טבעיות
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    צמיד חרוזים מאבנים טבעיות מוסיף צבע, טקסטורה וחום. הוא מתאים במיוחד ללוק של סוף שבוע, לחופשה ולשכבות לצד צמיד מתכת. כל אבן נותנת אופי אחר - אוניקס שחור ושקט, המטיט כהה עם ברק מתכתי, לפיס כחול עמוק, טורקיז בהיר וחי.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    את האבנים עצמן, המשמעויות שמייחסים להן ואיך לבחור לפי צבע, פירטנו ב<a href="/blogs/news/gemstones-mens-jewelry" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מדריך לאבני חן בתכשיטי גברים</a>. למי שרוצה להעמיק במאפיינים הגמולוגיים של כל אבן, <a href="https://www.gia.edu/gem-encyclopedia" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">האנציקלופדיה של GIA</a> היא מקור מקצועי ומקיף.
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>יתרון</strong> - צבע וטבעיות שמתכת לא נותנת.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>לשים לב</strong> - אבנים טבעיות רגישות יותר לכימיקלים ולמכות. כדאי להוריד לפני אימון.</li>
+  </ul>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    צמיד מחוטי שעווה - הסגנון הרגוע
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    צמיד מחוטי שעווה קלוע ביד, לרוב עם סוגר נשלף שמאפשר להתאים את ההיקף. החוטים המצופים בשעווה דוחים מים ושומרים על הצורה, ולכן הוא אחד הצמידים הכי נוחים לקיץ, לים ולענידה רציפה.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הוא משתלב במיוחד טוב ליד שעון או ליד צמיד מתכת - החומר הרך לא שורט ולא נוקש. כל מה שצריך לדעת על הסוג הזה נמצא ב<a href="/blogs/news/wax-cord-bracelet-men" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מדריך לצמיד שעווה לגבר</a>.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    צמיד עור - קלאסיקה מחוספסת
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    צמיד עור, קלוע או שטוח, הוא אחד הצמידים הוותיקים בסגנון הגברי. הוא נראה טבעי ומחוספס, ומתאים מאוד ללוק קז'ואל עם ג'ינס וחולצה פשוטה.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    לעור יש יתרון למי שרגיש למתכות: <a href="https://www.aad.org/public/diseases/eczema/insider/nickel-allergy" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">האקדמיה האמריקאית לדרמטולוגיה</a> ממליצה לאנשים עם אלרגיה לניקל על רצועות שעון מעור, בד או פלסטיק. החיסרון הוא מים - עור נפגע מרטיבות חוזרת, מתקשה ומשנה צבע. הוא לא הבחירה לים או למקלחת.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך בוחרים בין סוגי צמידים לגברים
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    במקום לחפש "הצמיד הכי יפה", שאלו שלוש שאלות פשוטות:
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>איפה אענוד אותו הכי הרבה?</strong> במשרד - צמיד דק או חוליות עדינות. בחוץ ובים - חוטי שעווה או פלדה. בערב - חוליות מבריקות או צמיד קשיח.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>כמה תחזוקה אני מוכן לעשות?</strong> פלדת 316L כמעט לא דורשת תחזוקה. עור ואבנים טבעיות דורשים יותר זהירות.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>מה כבר יש על היד?</strong> עם שעון בולט, צמיד דק או רך. בלי שעון, צמיד חוליות יכול להוביל לבד.</li>
+  </ul>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך לשלב כמה סוגי צמידים
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הכלל הכי חשוב בשילוב צמידים הוא ניגוד. שני צמידים זהים נראים כמו כפילות, ושני צמידים שונים נראים כמו החלטה. שלבו חומר שונה ועובי שונה.
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>מתכת + חרוזים</strong> - צמיד חוליות או דק לצד צמיד אבנים. השילוב הכי קלאסי.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>מתכת + חוטי שעווה</strong> - נקי ורגוע, מתאים לקיץ.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>שני צמידים דקים בגוונים שונים</strong> - כסף וזהב, לוק מודרני ועדין.</li>
+  </ul>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    התחילו בשניים. שלושה צמידים זה כבר stack מלא, ומעבר לכך כדאי לפצל בין שתי הידיים.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    שאלות נפוצות
+  </h2>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">איזה סוג צמיד הכי מתאים לצמיד ראשון?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    צמיד מתכת דק או צמיד חוליות עדין בפלדה. שניהם מתאימים כמעט לכל בגד, לא דורשים תחזוקה, ומשתלבים בהמשך עם כל צמיד נוסף שתבחרו.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">איזה צמיד אפשר לענוד גם במים?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    צמידי פלדת 316L וצמידי חוטי שעווה מתמודדים היטב עם מים, זיעה ומלח. צמידי עור ואבנים רכות עדיף להוריד לפני ים, בריכה ומקלחת.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">מה ההבדל בין צמיד רחב לצמיד דק מבחינת סטייל?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    צמיד רחב מושך את העין ומוביל את הלוק, ולכן עובד הכי טוב לבד. צמיד דק משלים ותומך, ולכן מצטיין בשכבות ולצד שעון.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    סוגי צמידים לגברים - לסיום
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אין צמיד אחד שמתאים לכולם, וזה בדיוק היופי. צמיד חוליות נותן נוכחות, צמיד דק נותן שקט, חרוזים וחוטי שעווה נותנים חום ואופי. כל סוג מספר משהו אחר על מי שעונד אותו.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    בחרו את הסוג שמתאים לאופן שבו אתם חיים, ואז בנו סביבו. צמיד אחד טוב, שנענד כל יום, שווה יותר ממגירה מלאה בצמידים שאף פעם לא יוצאים.
+  </p>
+
+  <div style="background:#f5f5f5; border-radius:8px; padding:28px 32px; margin:40px 0 0; text-align:center;">
+    <p style="font-size:1.05rem; color:#1a1a1a; margin:0 0 16px; font-weight:500; line-height:1.6;">
+      צמידי NERO - חוליות, חרוזים וחוטי שעווה, כולם בעיצוב נקי ומדויק.
+    </p>
+    <a href="/collections/bracelets" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0d0d0d; color:#fff; font-size:0.95rem; font-weight:600; padding:12px 28px; border-radius:4px; text-decoration:none; letter-spacing:0.03em;">
+      לקולקציית הצמידים
+    </a>
+  </div>
+
+</div>
+```
+
+---
+
+## Post 8 of 8 — publish 2026-11-01 (2026-11-01T06:00:00Z)
+
+- **Title (H1, Shopify-rendered):** מתנה יוקרתית לגבר - איך לבחור מתנה שמרגישה יוקרה באמת
+- **Handle / slug:** luxury-gift-men  (full URL: /blogs/news/luxury-gift-men)
+- **Shopify article:** gid://shopify/Article/694467363134 — status: scheduled
+- **SEO title (meta_title):** מתנה יוקרתית לגבר: איך לבחור נכון | NERO STUDIO
+- **SEO description (meta_description):** מתנה יוקרתית לגבר היא לא בהכרח המתנה היקרה ביותר. מה המחקר אומר על מתנות, ואיך בוחרים פריט שהוא ישמח לקבל וגם יענוד. קרא את המדריך.
+- **Main keyword:** מתנה יוקרתית לגבר
+- **Secondary keywords:** מתנה לגבר שיש לו הכל, מתנה ייחודית לגבר, מתנת יוקרה לגבר, תכשיט יוקרתי מתנה לגבר
+- **Tags:** NERO STUDIO, מתנה יוקרתית לגבר, מתנה לגבר, תכשיט מתנה, סטים, סטייל גברי
+- **Word count:** 873
+- **Funnel stage:** bofu
+- **Image alt text:** קופסת מתנה שחורה עטופה בסרט על שולחן עץ כהה - מתנה יוקרתית לגבר
+- **Image source:** Pixabay photo id 1420830 (see images/SOURCE.txt)
+- **External sources cited:** https://www.sciencenews.org/article/when-giving-gifts-price-wrong , https://www.gsb.stanford.edu/news/research/flynn_giving_2011.html
+
+**Full HTML body:**
+
+```html
+<!-- NERO STUDIO - Blog Post
+     Title (H1 rendered by Shopify): מתנה יוקרתית לגבר - איך לבחור מתנה שמרגישה יוקרה באמת
+     Slug: /blogs/news/luxury-gift-men
+-->
+
+<div style="max-width:760px; margin:0 auto; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; color:#1a1a1a; line-height:1.7; padding:0 16px;" dir="rtl">
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    חיפוש של מתנה יוקרתית לגבר מתחיל בדרך כלל בשאלה כמה להוציא. אבל זו כמעט אף פעם לא השאלה הנכונה. מתנה מרגישה יוקרתית בגלל האיכות, ההתאמה והרגע - לא בגלל המספר על התווית.
+  </p>
+
+  <p style="font-size:1.125rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    המדריך הזה מסביר מה באמת הופך מתנה ליוקרתית, מה מחקרים על נתינת מתנות מגלים, ואיך לבחור פריט שהוא לא רק יעריך ביום שהוא פותח אותו, אלא ישתמש בו שנים אחרי.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    מה הופך מתנה יוקרתית לגבר ליוקרתית באמת
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    יוקרה אמיתית היא שילוב של שלושה דברים: חומר איכותי, עבודה מדויקת ותחושה שהפריט נבחר במיוחד. כשאחד מהם חסר, גם מתנה יקרה מרגישה גנרית.
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>איכות שמרגישים</strong> - משקל נכון, גימור חלק, סוגר שנסגר בביטחון. אלה הפרטים שהיד מזהה לפני העין.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>עיצוב על-זמני</strong> - פריט שייראה טוב גם בעוד חמש שנים, לא רק העונה.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>התאמה אישית</strong> - מתנה שמתאימה לסגנון שלו, לא לסגנון של הנותן.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>חוויית קבלה</strong> - אריזה מוקפדת ורגע נכון הופכים פריט טוב לזיכרון.</li>
+  </ul>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    מה המחקר אומר על מתנות - ולמה המחיר פחות חשוב
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    חוקרים בדקו את השאלה הזו לעומק, והתשובות מפתיעות. במחקר של פרנסיס פלין וגבריאל אדמס, שפורסם ב-2009 ב-Journal of Experimental Social Psychology, נמצא שנותני מתנות מניחים שמתנה יקרה יותר תיתפס כמתחשבת יותר - אבל המקבלים <a href="https://www.sciencenews.org/article/when-giving-gifts-price-wrong" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">לא העריכו מתנות יקרות יותר ממתנות במחיר צנוע</a>.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    מחקר נוסף, של פרנצ'סקה ג'ינו ופרנסיס פלין מ-2011, הראה ש<a href="https://www.gsb.stanford.edu/news/research/flynn_giving_2011.html" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מקבלים מעריכים יותר מתנה שביקשו</a> - ואף רואים בה מתנה מתחשבת יותר - בעוד שהנותנים בטוחים שהפתעה תרשים יותר.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    המסקנה לגבי מתנה יוקרתית לגבר פשוטה: אל תנסו "לקנות" רושם במחיר. השקיעו בהתאמה. פריט איכותי שהוא באמת רוצה וישתמש בו מנצח פריט יקר שיישאר בקופסה.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    מתנה לגבר שיש לו הכול
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    זה האתגר הקשה ביותר. מה קונים למי שכבר קנה לעצמו את כל מה שהוא צריך? הטעות הנפוצה היא לחפש משהו "מיוחד" שהוא לא צריך - גאדג'ט, אביזר משרדי או פריט דקורטיבי שנשכח אחרי שבוע.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הגישה הטובה יותר היא לשדרג משהו שהוא כבר משתמש בו כל יום. גבר שיש לו הכול עדיין לובש בגדים, עונד שעון ויוצא מהבית. פריט יומיומי ברמה גבוהה יותר - בדיוק כזה שלא היה קונה לעצמו - הוא מתנה שמורגשת בכל יום.
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>שימו לב למה שהוא כבר עונד</strong> - גוון מתכת, עובי, סגנון. המתנה צריכה להשתלב, לא להתחרות.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>חפשו פער</strong> - יש לו שעון טוב אבל אין צמיד? שרשרת אחת שהוא עונד תמיד? שם נמצאת ההזדמנות.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>אל תפחדו לשאול</strong> - לפי המחקר, שאלה עדינה או רמז מחבר קרוב יובילו למתנה שתוערך יותר.</li>
+  </ul>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    למה תכשיט הוא מתנה יוקרתית לגבר שנשארת
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    תכשיט איכותי עונה כמעט על כל הקריטריונים. הוא אישי, הוא נענד כל יום, והוא מחזיק שנים. בניגוד לבושם שנגמר או לבגד שיוצא מהאופנה, צמיד או שרשרת טובים הופכים לחלק מהסגנון של מי שעונד אותם.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    מה שהופך תכשיט ליוקרתי הוא לא רק החומר, אלא איך הוא נראה ומרגיש. קווים נקיים, גימור מוקפד ופרופורציות נכונות משדרים איכות - הרחבנו על זה ב<a href="/blogs/news/look-expensive-jewelry-men" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">מדריך להיראות יקר עם תכשיטים</a>.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    חשוב גם לבחור חומר שיעמוד בשימוש. תכשיט שמשחיר או מאבד צבע אחרי כמה חודשים מבטל את תחושת היוקרה. פלדת 316L, למשל, שומרת על הברק גם במים ובזיעה, כך שהמתנה תיראה ביום האלף כמו ביום הראשון.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    סט תכשיטים - מתנה יוקרתית בצעד אחד
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כשקשה לבחור פריט אחד, סט הוא פתרון חכם. סט מתואם של צמיד וטבעת, או של כמה צמידים שנבנו לעבוד יחד, נותן מראה שלם ומוקפד מהרגע הראשון. אין צורך לנחש מה ישתלב עם מה - העבודה כבר נעשתה.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    דוגמה טובה היא <a href="/products/manta-orca-set" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">סט Manta + Orca</a> של NERO - שלושה תכשיטים מינימליסטיים מבריקים: צמיד Orca, צמיד Manta דק וטבעת Orca. הוא בנוי כך שאפשר לענוד את כולם יחד, או לבחור פריט אחד ליום רגיל.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    סט גם מרגיש נדיב יותר בפתיחה, בלי להיראות מוגזם. הוא מתאים במיוחד לאירועים משמעותיים - יום הולדת עגול, קידום בעבודה או יום נישואין. לרעיונות נוספים לפי אירוע ותקציב, ראו את <a href="/blogs/news/gift-for-men-jewelry-guide" target="_blank" rel="noopener noreferrer" style="color:#0d0d0d; font-weight:600; text-decoration:underline; text-underline-offset:3px;">המדריך לבחירת תכשיט מתנה לגבר</a>.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    איך להגיש מתנה יוקרתית לגבר
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    ההגשה היא חלק מהמתנה. אותו פריט מרגיש אחרת לגמרי בקופסה מוקפדת עם כרטיס כתוב ביד, לעומת שקית מהחנות.
+  </p>
+
+  <ul style="margin:0 0 32px; padding-right:24px; list-style:disc;">
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>אריזה פשוטה ואיכותית</strong> - קופסה כהה ונקייה עדיפה על נייר עטיפה צבעוני.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>כרטיס אישי</strong> - שורה או שתיים בכתב יד. למה בחרתם דווקא את זה.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>תזמון נכון</strong> - לפעמים מתנה בלי סיבה מיוחדת משאירה רושם חזק יותר ממתנה ביום הולדת.</li>
+    <li style="font-size:1.05rem; color:#333; margin-bottom:10px; line-height:1.7;"><strong>ודאו מידה</strong> - בצמידים ובטבעות, בדקו מראש את המידה או בחרו פריט עם התאמה. מתנה שלא עולה על היד מאבדת מהקסם.</li>
+  </ul>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    טעויות נפוצות בבחירת מתנה יוקרתית
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הטעות הראשונה היא לוגו גדול במקום איכות. יוקרה שקטה - פריט שמזהים את האיכות שלו בלי שם מותג צועק - מתיישנת הרבה פחות.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    הטעות השנייה היא לבחור לפי הטעם שלכם במקום לפי שלו. אם הוא עונד רק כסף, תכשיט זהב בולט יישאר במגירה. והטעות השלישית היא להתמקד במחיר, כשהמחקר מראה שהמקבל בכלל לא מודד את המתנה כך.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    שאלות נפוצות
+  </h2>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">כמה כדאי להוציא על מתנה יוקרתית לגבר?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    אין סכום נכון. לפי המחקרים שהוזכרו, המקבל לא מעריך מתנה לפי המחיר שלה. עדיף פריט איכותי ומתאים בתקציב סביר מאשר פריט יקר שלא מתאים לו.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">מה קונים לגבר שלא עונד תכשיטים בכלל?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    התחילו בפריט אחד שקט - צמיד מתכת דק או שרשרת עדינה. פריט כזה משתלב בלי מאמץ, ולא דורש ממנו לשנות סגנון.
+  </p>
+
+  <h3 style="font-size:1.15rem; font-weight:700; margin:28px 0 12px; color:#0d0d0d;">האם סט תכשיטים מתאים כמתנה ראשונה?</h3>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    כן, במיוחד אם הוא בנוי מפריטים מינימליסטיים. סט נותן לו אפשרות לענוד פריט אחד או לשלב כמה, לפי מה שנוח לו.
+  </p>
+
+  <h2 style="font-size:1.375rem; font-weight:700; margin:12px 0 16px; padding-bottom:10px; border-bottom:2px solid #e0e0e0; color:#0d0d0d; letter-spacing:-0.01em;">
+    מתנה יוקרתית לגבר - השורה התחתונה
+  </h2>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    מתנה יוקרתית לגבר היא מתנה שנבחרה בתשומת לב, עשויה טוב ונכנסת לשגרה שלו. לא המחיר, לא הלוגו - ההתאמה.
+  </p>
+
+  <p style="font-size:1.05rem; color:#333; margin:0 0 20px; line-height:1.8;">
+    חשבו על מה שהוא כבר אוהב, בחרו פריט שמשדרג את היומיום שלו, והגישו אותו נכון. זו המתנה שהוא יענוד גם בעוד שנים, וייזכר בכל פעם ממי קיבל אותה.
+  </p>
+
+  <div style="background:#f5f5f5; border-radius:8px; padding:28px 32px; margin:40px 0 0; text-align:center;">
+    <p style="font-size:1.05rem; color:#1a1a1a; margin:0 0 16px; font-weight:500; line-height:1.6;">
+      סטים של NERO - שילובים מוכנים של תכשיטי פלדת 316L, מתנה שלמה בקופסה אחת.
+    </p>
+    <a href="/collections/sets" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0d0d0d; color:#fff; font-size:0.95rem; font-weight:600; padding:12px 28px; border-radius:4px; text-decoration:none; letter-spacing:0.03em;">
+      לקולקציית הסטים
+    </a>
+  </div>
+
+</div>
+```

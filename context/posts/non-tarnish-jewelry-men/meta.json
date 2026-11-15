@@ -1,0 +1,59 @@
+{
+  "title": "תכשיטים שלא משחירים - המדריך לגבר שלא רוצה להוריד את התכשיט",
+  "slug": "/blogs/news/non-tarnish-jewelry-men",
+  "meta_title": "תכשיטים שלא משחירים: מדריך לגבר | NERO STUDIO",
+  "meta_description": "תכשיטים שלא משחירים: למה תכשיטים משחירים, אילו חומרים שורדים ענידה 24/7, איך לזהות אותם לפני הקנייה ומה השגרה המינימלית. קרא את המדריך.",
+  "url_slug": "non-tarnish-jewelry-men",
+  "main_keyword": "תכשיטים שלא משחירים",
+  "secondary_keywords": [
+    "תכשיט שלא משחיר",
+    "צמיד שלא משחיר",
+    "תכשיטים לגבר שלא משחירים",
+    "למה תכשיטים משחירים"
+  ],
+  "search_intent": "Informational/commercial: men who never remove jewelry want materials that never tarnish; explain causes, rank materials, buying checks and minimal care.",
+  "topics": [
+    "השחרה",
+    "פלדת 316L",
+    "כסף 925",
+    "ציפוי PVD",
+    "תחזוקה",
+    "עור רגיש"
+  ],
+  "summary": "מדריך לתכשיטים שלא משחירים - שלושת המנגנונים של השחרה (גופרית, חמצון, ציפוי שנשחק), דירוג חומרים לענידה 24/7, סימנים לפני קנייה, מה מעמעם גם תכשיט טוב ושגרה מינימלית.",
+  "published_at": "2026-12-02",
+  "publish_at_utc": "2026-12-02T06:00:00Z",
+  "funnel_stage": "mofu",
+  "target_collection": "/collections/waterproof-jewelry",
+  "batch": 6,
+  "brief_topic_number": 2,
+  "tags": [
+    "NERO STUDIO",
+    "תכשיטים שלא משחירים",
+    "השחרה",
+    "פלדת 316L"
+  ],
+  "image_alt": "ידיים משולבות של גבר עם צמיד שרשרת מתכת וטבעות, צילום שחור-לבן - תכשיטים שלא משחירים",
+  "image_prompt": "Black and white close-up of a tattooed man's clasped hands wearing a chunky metal chain bracelet and rings, no text",
+  "image_source": "Pixabay photo id 3016910 (see images/SOURCE.txt)",
+  "status": "scheduled",
+  "word_count": 854,
+  "internal_links": [
+    {
+      "anchor": "תכשיטים עמידים במים לגבר",
+      "slug": "/collections/waterproof-jewelry"
+    },
+    {
+      "anchor": "מדריך האם פלדת אל חלד משחירה",
+      "slug": "/blogs/news/does-stainless-steel-tarnish"
+    },
+    {
+      "anchor": "מדריך לתכשיטים היפואלרגניים לגברים",
+      "slug": "/blogs/news/hypoallergenic-jewelry-men"
+    }
+  ],
+  "external_sources": [
+    "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects/understanding-silver-tarnish.html"
+  ],
+  "shopify_article_id": "gid://shopify/Article/695119642942"
+}

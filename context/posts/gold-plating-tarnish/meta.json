@@ -1,0 +1,121 @@
+{
+  "title": "האם ציפוי זהב משחיר? כמה זמן הוא מחזיק ואיך שומרים עליו",
+  "slug": "/blogs/news/gold-plating-tarnish",
+  "meta_title": "ציפוי זהב משחיר? למה זה קורה ומה עושים | NERO STUDIO",
+  "meta_description": "האם ציפוי זהב משחיר? למה זה קורה, כמה זמן ציפוי מחזיק, איך מזהים ציפוי איכותי ואיך שומרים על גוון הזהב לאורך זמן. קרא את המדריך.",
+  "url_slug": "gold-plating-tarnish",
+  "main_keyword": "ציפוי זהב משחיר",
+  "secondary_keywords": [
+    "האם ציפוי זהב משחיר",
+    "למה ציפוי זהב משחיר",
+    "ציפוי זהב איכותי",
+    "איך לנקות תכשיטי זהב"
+  ],
+  "search_intent": "Informational: buyers/owners of gold-plated jewelry asking whether and why plating tarnishes and how long it lasts.",
+  "topics": [
+    "ציפוי זהב",
+    "השחרה",
+    "תחזוקת תכשיטים",
+    "PVD",
+    "מתכת בסיס"
+  ],
+  "summary": "למה ציפוי זהב משחיר (מתכת בסיס, עובי, שחיקה), כמה זמן הוא מחזיק, איך מזהים ציפוי איכותי (FTC 0.175 מיקרון), טיפול וניקוי, ומה עושים כשכבר השחיר.",
+  "published_at": "2026-12-15",
+  "publish_at_utc": "2026-12-15T06:00:00Z",
+  "funnel_stage": "mofu",
+  "tags": [
+    "NERO STUDIO",
+    "ציפוי זהב משחיר",
+    "ציפוי זהב",
+    "השחרה"
+  ],
+  "image_alt": "צמיד שרשרת זהב דק על פרק יד של גבר - האם ציפוי זהב משחיר עם הזמן",
+  "image_source": "Unsplash photo id go-qFpJBsnQ (see images/SOURCE.txt)",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-09 (last 3 months)",
+    "queries": [
+      {
+        "query": "האם ציפוי זהב משחיר",
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": "0%",
+        "position": 12.77
+      },
+      {
+        "query": "זהב משחיר",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": "0%",
+        "position": 83.18
+      },
+      {
+        "query": "למה ציפוי זהב משחיר אחרי כמה זמן",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 6.5
+      },
+      {
+        "query": "איך יודעים אם ציפוי זהב או כסף בתכשיט הוא איכותי",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": "0%",
+        "position": 3.33
+      },
+      {
+        "query": "שרשראות בציפוי זהב שמחזיקות לאורך זמן, מה מומלץ",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 2.5
+      },
+      {
+        "query": "האם זהב משחיר",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 22
+      },
+      {
+        "query": "איך לנקות תכשיטי זהב",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 24
+      },
+      {
+        "query": "מה זה ציפוי זהב",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": "0%",
+        "position": 27.67
+      }
+    ]
+  },
+  "word_count": 917,
+  "internal_links": [
+    {
+      "anchor": "השוואה בין גולדפילד לציפוי זהב",
+      "slug": "/blogs/news/gold-plated-vs-gold-filled"
+    },
+    {
+      "anchor": "מדריך על ציפוי PVD בתכשיטים",
+      "slug": "/blogs/news/pvd-coating-jewelry-explained"
+    },
+    {
+      "anchor": "תכשיטים עמידים במים לגבר",
+      "slug": "/collections/waterproof-jewelry"
+    },
+    {
+      "anchor": "תכשיטי זהב עמידים במים לגבר",
+      "slug": "/blogs/news/waterproof-gold-jewelry-men"
+    }
+  ],
+  "external_sources": [
+    "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.3"
+  ],
+  "shopify_article_id": "gid://shopify/Article/695538090302",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/gold-plating-tarnish-hero.jpg?v=1796815737",
+  "scheduled_on": "2026-12-09"
+}

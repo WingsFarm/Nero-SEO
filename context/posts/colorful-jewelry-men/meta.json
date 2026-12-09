@@ -1,0 +1,86 @@
+{
+  "title": "תכשיטים צבעוניים לגבר: איך משלבים צבע בלי שזה ייראה עמוס",
+  "slug": "/blogs/news/colorful-jewelry-men",
+  "meta_title": "תכשיטים צבעוניים לגבר: איך לשלב בלי עומס | NERO STUDIO",
+  "meta_description": "תכשיטים צבעוניים לגבר: איך משלבים צבע בלי שזה ייראה עמוס, אילו אבנים וצבעים עובדים, ומינימליזם עם טוויסט שמתאים לכל יום. קרא את המדריך.",
+  "url_slug": "colorful-jewelry-men",
+  "main_keyword": "תכשיטים צבעוניים לגבר",
+  "secondary_keywords": [
+    "איך משלבים תכשיטים צבעוניים",
+    "תכשיטים מינימליסטיים או צבעוניים",
+    "תכשיטים מינימליסטיים עם טוויסט",
+    "צמיד אבנים לגבר"
+  ],
+  "search_intent": "Informational/styling: men who want to add color (stones, beads) without looking cluttered.",
+  "topics": [
+    "אבני חן",
+    "צמידי אבנים",
+    "מינימליזם",
+    "סטיילינג",
+    "צבע"
+  ],
+  "summary": "איך לשלב תכשיטים צבעוניים לגבר: צבע מוביל אחד, פריט צבעוני לכל אזור, מתכת כמסגרת, צבעים לפי אבן/גוון עור/בגדים, התחלה בצמיד, ותחזוקת אבנים רגישות (GIA על טורקיז).",
+  "published_at": "2026-12-24",
+  "publish_at_utc": "2026-12-24T06:00:00Z",
+  "funnel_stage": "tofu",
+  "tags": [
+    "NERO STUDIO",
+    "תכשיטים צבעוניים לגבר",
+    "אבני חן",
+    "צמידי אבנים"
+  ],
+  "image_alt": "צמידי חרוזים צבעוניים מאבנים טבעיות - תכשיטים צבעוניים לגבר",
+  "image_source": "Unsplash photo id ssWBiFkJaug (see images/SOURCE.txt)",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-09 (last 3 months)",
+    "queries": [
+      {
+        "query": "איך משלבים תכשיטים צבעוניים בלי שזה ייראה עמוס",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": "0%",
+        "position": 7.22
+      },
+      {
+        "query": "תכשיטים מינימליסטיים או צבעוניים, מה יותר טרנדי",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": "0%",
+        "position": 7.75
+      },
+      {
+        "query": "תכשיטים מינימליסטיים עם טוויסט, איפה לקנות",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": "0%",
+        "position": 4
+      }
+    ]
+  },
+  "word_count": 852,
+  "internal_links": [
+    {
+      "anchor": "מדריך לתכשיטים מינימליסטיים לגברים",
+      "slug": "/blogs/news/minimalist-jewelry-men-2026"
+    },
+    {
+      "anchor": "מדריך לשילוב צמידים ושרשראות לגברים",
+      "slug": "/blogs/news/how-to-layer-jewelry-men"
+    },
+    {
+      "anchor": "מדריך לאבני חן בתכשיטי גברים",
+      "slug": "/blogs/news/gemstones-mens-jewelry"
+    },
+    {
+      "anchor": "WILD SPIRIT",
+      "slug": "/collections/wild-spirit"
+    }
+  ],
+  "external_sources": [
+    "https://www.gia.edu/turquoise"
+  ],
+  "shopify_article_id": "gid://shopify/Article/695538221374",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/colorful-jewelry-men-hero.jpg?v=1796816531",
+  "scheduled_on": "2026-12-09"
+}

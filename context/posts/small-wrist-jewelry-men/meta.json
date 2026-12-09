@@ -1,0 +1,87 @@
+{
+  "title": "כף יד קטנה לגבר: איך לבחור צמיד, שעון וטבעת שמתאימים",
+  "slug": "/blogs/news/small-wrist-jewelry-men",
+  "meta_title": "כף יד קטנה לגבר: צמיד, שעון וטבעת | NERO STUDIO",
+  "meta_description": "כף יד קטנה לגבר או פרק יד דק? איך לבחור צמיד בעובי ובמידה נכונים, שעון בגודל מאוזן וטבעת שלא מכסה את האצבע. קרא את המדריך.",
+  "url_slug": "small-wrist-jewelry-men",
+  "main_keyword": "כף יד קטנה",
+  "secondary_keywords": [
+    "כף יד קטנה לגבר",
+    "פרק יד דק לגבר",
+    "צמיד לפרק יד דק",
+    "יד של גבר"
+  ],
+  "search_intent": "Commercial investigation: men with small hands/thin wrists looking for proportionate bracelets, watches and rings.",
+  "topics": [
+    "צמידים לגברים",
+    "מידת צמיד",
+    "שעון",
+    "טבעות לגברים",
+    "מבנה גוף"
+  ],
+  "summary": "מדריך לגבר עם כף יד קטנה ופרק יד דק: פרופורציה, עובי ומידת צמיד (צמודה 18 ס\"מ / רגילה 20 ס\"מ), כמה צמידים, בחירת שעון, רוחב טבעת ואצבעות מתאימות.",
+  "published_at": "2026-12-29",
+  "publish_at_utc": "2026-12-29T06:00:00Z",
+  "funnel_stage": "mofu",
+  "tags": [
+    "NERO STUDIO",
+    "כף יד קטנה",
+    "צמידים לגברים",
+    "מידת צמיד"
+  ],
+  "image_alt": "צמיד דק על פרק יד של גבר - תכשיטים לכף יד קטנה",
+  "image_source": "Unsplash photo id M5azcr1jbM0 (see images/SOURCE.txt)",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-09 (last 3 months)",
+    "queries": [
+      {
+        "query": "כף יד קטנה לגבר",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 11
+      },
+      {
+        "query": "כף יד של גבר",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": "0%",
+        "position": 6
+      },
+      {
+        "query": "כפות ידיים קטנות לגבר",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 6
+      },
+      {
+        "query": "יד של גבר",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": "0%",
+        "position": 8.27
+      }
+    ]
+  },
+  "word_count": 839,
+  "internal_links": [
+    {
+      "anchor": "מדריך להתאמת תכשיטים למבנה הגוף",
+      "slug": "/blogs/news/men-jewelry-body-guide"
+    },
+    {
+      "anchor": "צמידים לגברים",
+      "slug": "/collections/bracelets"
+    },
+    {
+      "anchor": "המדריך למדידת מידת צמיד לגבר",
+      "slug": "/blogs/news/how-to-measure-bracelet-size-men"
+    }
+  ],
+  "external_sources": [],
+  "shopify_article_id": "gid://shopify/Article/695538286910",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/small-wrist-jewelry-men-hero.jpg?v=1796816894",
+  "scheduled_on": "2026-12-09"
+}

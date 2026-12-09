@@ -1,0 +1,89 @@
+{
+  "title": "שרשרת שחורה לגבר: אוניקס, המטיט או מתכת שחורה",
+  "slug": "/blogs/news/black-necklace-men",
+  "meta_title": "שרשרת שחורה לגבר: אוניקס, המטיט או PVD | NERO STUDIO",
+  "meta_description": "שרשרת שחורה לגבר: ההבדל בין אוניקס, המטיט ומתכת בציפוי שחור, מה הכי עמיד, מה זה זהב שחור ואיך לשלב טבעת שחורה. קרא את המדריך.",
+  "url_slug": "black-necklace-men",
+  "main_keyword": "שרשרת שחורה לגבר",
+  "secondary_keywords": [
+    "שרשרת שחורה",
+    "טבעת שחורה לגבר",
+    "שרשרת זהב שחור לגבר",
+    "שרשרת חרוזים שחורה"
+  ],
+  "search_intent": "Commercial investigation: men choosing a black necklace/ring and comparing onyx, hematite and black-coated metal.",
+  "topics": [
+    "שרשראות לגברים",
+    "אוניקס",
+    "המטיט",
+    "PVD",
+    "טבעות"
+  ],
+  "summary": "מדריך לשרשרת שחורה לגבר: אוניקס (כלקדון, GIA), המטיט (תחמוצת ברזל), מתכת שחורה (PVD, רודיום שחור), זהב שחור, טבעת שחורה, סטיילינג ושאלות נפוצות.",
+  "published_at": "2027-01-03",
+  "publish_at_utc": "2027-01-03T06:00:00Z",
+  "funnel_stage": "mofu",
+  "tags": [
+    "NERO STUDIO",
+    "שרשרת שחורה לגבר",
+    "שרשראות לגברים",
+    "אוניקס"
+  ],
+  "image_alt": "חרוזים שחורים מאבן טבעית בגימור מט - שרשרת שחורה לגבר",
+  "image_source": "Unsplash photo id Kk-5ZHtmkhg (see images/SOURCE.txt)",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-09 (last 3 months)",
+    "queries": [
+      {
+        "query": "שרשרת שחורה לגבר",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": "0%",
+        "position": 31.67
+      },
+      {
+        "query": "שרשרת שחורה",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": "0%",
+        "position": 28.67
+      },
+      {
+        "query": "טבעת שחורה לגבר",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": "0%",
+        "position": 51.33
+      },
+      {
+        "query": "שרשרת זהב שחור לגבר",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 1
+      }
+    ]
+  },
+  "word_count": 848,
+  "internal_links": [
+    {
+      "anchor": "מדריך לשרשרת אוניקס לגבר",
+      "slug": "/blogs/news/onyx-necklace-men"
+    },
+    {
+      "anchor": "שרשראות חרוזים לגבר",
+      "slug": "/collections/beaded-necklaces"
+    },
+    {
+      "anchor": "מדריך לציפוי PVD בתכשיטים",
+      "slug": "/blogs/news/pvd-coating-jewelry-explained"
+    }
+  ],
+  "external_sources": [
+    "https://www.gia.edu/chalcedony"
+  ],
+  "shopify_article_id": "gid://shopify/Article/695538352446",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/black-necklace-men-hero.jpg?v=1796817263",
+  "scheduled_on": "2026-12-09"
+}

@@ -1,0 +1,84 @@
+{
+  "title": "שרשרת לגבר עם תליון: איך לבחור תליון, שרשרת ואורך",
+  "slug": "/blogs/news/pendant-necklace-men",
+  "meta_title": "שרשרת לגבר עם תליון: איך לבחור נכון | NERO STUDIO",
+  "meta_description": "שרשרת לגבר עם תליון: סוגי תליונים, איך מתאימים תליון לעובי השרשרת, איזה אורך לבחור ואיך לשלב עם שרשראות נוספות. קרא את המדריך.",
+  "url_slug": "pendant-necklace-men",
+  "main_keyword": "שרשרת לגבר עם תליון",
+  "secondary_keywords": [
+    "תליונים לגבר",
+    "תליון לגבר",
+    "שרשרת אות לגבר",
+    "שרשרת עם תליון"
+  ],
+  "search_intent": "Commercial investigation: men choosing a pendant necklace and matching pendant size, chain thickness and length.",
+  "topics": [
+    "שרשראות לגברים",
+    "תליונים",
+    "אורך שרשרת",
+    "משמעות",
+    "שכבות"
+  ],
+  "summary": "מדריך לשרשרת לגבר עם תליון: סוגי תליונים, טבלת התאמת תליון לעובי שרשרת, אורכים 50/55/60, אותה מתכת, תליון עם משמעות ושילוב עם שרשראות נוספות.",
+  "published_at": "2027-01-05",
+  "publish_at_utc": "2027-01-05T06:00:00Z",
+  "funnel_stage": "mofu",
+  "tags": [
+    "NERO STUDIO",
+    "שרשרת לגבר עם תליון",
+    "שרשראות לגברים",
+    "תליונים"
+  ],
+  "image_alt": "תליון זהוב על שרשרת מעל חולצה שחורה - שרשרת לגבר עם תליון",
+  "image_source": "Unsplash photo id tQVE7oMHsXg (see images/SOURCE.txt)",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-09 (last 3 months)",
+    "queries": [
+      {
+        "query": "תליונים לגבר",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 33
+      },
+      {
+        "query": "שרשרת לגבר עם תליון",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 32
+      },
+      {
+        "query": "תליוני זהב לגבר",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 29
+      }
+    ]
+  },
+  "word_count": 835,
+  "internal_links": [
+    {
+      "anchor": "מדריך לשרשרת דקה לגבר",
+      "slug": "/blogs/news/thin-chain-men"
+    },
+    {
+      "anchor": "המדריך לאורך שרשרת לגבר",
+      "slug": "/blogs/news/necklace-length-guide-men"
+    },
+    {
+      "anchor": "שרשראות דקות לגבר",
+      "slug": "/collections/thin-necklaces"
+    },
+    {
+      "anchor": "המדריך לתכשיט עם משמעות לגבר",
+      "slug": "/blogs/news/meaningful-jewelry-men"
+    }
+  ],
+  "external_sources": [],
+  "shopify_article_id": "gid://shopify/Article/695538385214",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/pendant-necklace-men-hero.jpg?v=1796817445",
+  "scheduled_on": "2026-12-09"
+}

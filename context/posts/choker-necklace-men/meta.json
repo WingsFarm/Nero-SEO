@@ -1,0 +1,89 @@
+{
+  "title": "שרשרת צמודה לצוואר לגבר: איך ללבוש צ'וקר בלי להגזים",
+  "slug": "/blogs/news/choker-necklace-men",
+  "meta_title": "שרשרת צמודה לצוואר לגבר: מדריך צ'וקר | NERO STUDIO",
+  "meta_description": "שרשרת צמודה לצוואר לגבר: איזה אורך לבחור, מאיזה חומר, עם אילו חולצות היא עובדת ואיך משלבים אותה בשכבות בלי להגזים. קרא את המדריך.",
+  "url_slug": "choker-necklace-men",
+  "main_keyword": "שרשרת צמודה לצוואר",
+  "secondary_keywords": [
+    "שרשראות צמודות לצוואר",
+    "שרשרת שחורה צמודה לצוואר",
+    "צ'וקר לגבר",
+    "שרשרת קצרה לגבר"
+  ],
+  "search_intent": "Commercial investigation: men considering a short choker-style necklace, unsure about length, material and styling.",
+  "topics": [
+    "שרשראות לגברים",
+    "צ'וקר",
+    "שרשראות חרוזים",
+    "אורך שרשרת",
+    "סטיילינג"
+  ],
+  "summary": "מדריך לשרשרת צמודה לצוואר לגבר: מה זה, איך מודדים אורך (42-45 ס\"מ), חומרים, שחור כנקודת פתיחה, צווארונים מתאימים, שכבות ושאלות נפוצות.",
+  "published_at": "2026-12-20",
+  "publish_at_utc": "2026-12-20T06:00:00Z",
+  "funnel_stage": "mofu",
+  "tags": [
+    "NERO STUDIO",
+    "שרשרת צמודה לצוואר",
+    "שרשראות לגברים",
+    "צ'וקר"
+  ],
+  "image_alt": "שרשרת חרוזים קצרה על צוואר של גבר - שרשרת צמודה לצוואר לגבר",
+  "image_source": "Unsplash photo id ea_PWl3obt4 (see images/SOURCE.txt)",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-09 (last 3 months)",
+    "queries": [
+      {
+        "query": "שרשראות צמודות לצוואר",
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": "0%",
+        "position": 56.91
+      },
+      {
+        "query": "שרשרת שחורה צמודה לצוואר",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": "0%",
+        "position": 56.75
+      },
+      {
+        "query": "תכשיט לצוואר",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 14
+      },
+      {
+        "query": "שרשרת לצוואר",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 8
+      }
+    ]
+  },
+  "word_count": 848,
+  "internal_links": [
+    {
+      "anchor": "מדריך לאורך שרשרת לגבר",
+      "slug": "/blogs/news/necklace-length-guide-men"
+    },
+    {
+      "anchor": "שרשראות חרוזים לגבר",
+      "slug": "/collections/beaded-necklaces"
+    },
+    {
+      "anchor": "המדריך להתאמת שרשרת לסוג הצווארון",
+      "slug": "/blogs/news/necklace-by-neckline-guide-men"
+    }
+  ],
+  "external_sources": [
+    "https://www.scmp.com/magazines/style/luxury/jewellery/article/3357145/mens-chokers-jewellery-trend-timothee-chalamet-and-connor-storrie-are-reviving"
+  ],
+  "shopify_article_id": "gid://shopify/Article/695538155838",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/choker-necklace-men-hero.jpg?v=1796816150",
+  "scheduled_on": "2026-12-09"
+}

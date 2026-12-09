@@ -1,0 +1,80 @@
+{
+  "title": "מתנה לחבר: איך לבחור מתנה לחבר טוב שהוא באמת ישתמש בה",
+  "slug": "/blogs/news/gift-for-friend-men",
+  "meta_title": "מתנה לחבר: רעיונות לחבר טוב שבאמת עובדים | NERO STUDIO",
+  "meta_description": "מתנה לחבר טוב או לחבר הכי טוב: איך לבחור לפי האופי שלו ולפי האירוע, צמידי חברות לגברים, מתנה בתקציב ואיך לתת בלי מבוכה. קרא את המדריך.",
+  "url_slug": "gift-for-friend-men",
+  "main_keyword": "מתנה לחבר",
+  "secondary_keywords": [
+    "מתנה לחבר טוב",
+    "מתנה לחבר הכי טוב",
+    "צמידי חברות לגברים",
+    "מתנה ליום הולדת לחבר"
+  ],
+  "search_intent": "Commercial investigation: someone buying a gift for a male friend, looking for something personal he will use.",
+  "topics": [
+    "מתנות לגבר",
+    "חברות",
+    "צמידים",
+    "יום הולדת",
+    "תקציב"
+  ],
+  "summary": "מתנה לחבר: מה הופך מתנה לזכורה, בחירה לפי אופי ולפי אירוע (יום הולדת, שחרור, חתונה, עבודה), צמידי חברות לגברים, תקציב (עד 150 ₪), איך לתת וטעויות נפוצות.",
+  "published_at": "2026-12-31",
+  "publish_at_utc": "2026-12-31T06:00:00Z",
+  "funnel_stage": "bofu",
+  "tags": [
+    "NERO STUDIO",
+    "מתנה לחבר",
+    "מתנות לגבר",
+    "חברות"
+  ],
+  "image_alt": "קופסת מתנה עטופה בחוט עם גלויה - מתנה לחבר",
+  "image_source": "Unsplash photo id -Pf6078c3Sg (see images/SOURCE.txt)",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-09 (last 3 months)",
+    "queries": [
+      {
+        "query": "מתנה לחבר",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": "0%",
+        "position": 48.33
+      },
+      {
+        "query": "מתנה לחבר טוב",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 39.5
+      },
+      {
+        "query": "מתנה לחבר הכי טוב",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 7
+      }
+    ]
+  },
+  "word_count": 834,
+  "internal_links": [
+    {
+      "anchor": "מדריך לתכשיטים לגבר שלא רגיל לענוד",
+      "slug": "/blogs/news/jewelry-for-non-wearers-men"
+    },
+    {
+      "anchor": "תכשיטים לגבר עד 150 ₪",
+      "slug": "/collections/jewelry-under-150"
+    },
+    {
+      "anchor": "מדריך למתנה לגבר - תכשיט",
+      "slug": "/blogs/news/gift-for-men-jewelry-guide"
+    }
+  ],
+  "external_sources": [],
+  "shopify_article_id": "gid://shopify/Article/695538319678",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/gift-for-friend-men-hero.jpg?v=1796817074",
+  "scheduled_on": "2026-12-09"
+}

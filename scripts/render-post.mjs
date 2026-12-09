@@ -9,6 +9,8 @@
 //   - text                bullet (consecutive lines form one list)
 //   TABLE: a | b | c      header row; following "| x | y | z" lines are rows; ends at blank line
 //   CTA: text | /collections/x | button label
+//   CONTACT: text         lead box with WhatsApp + contact-form buttons (use near top and at end)
+// A "שאלות נפוצות" H2 followed by H3 question + P answer pairs is emitted as FAQPage JSON-LD.
 // Inline: **bold**, [anchor](/internal/path) or [anchor](https://external)
 import { readFile, writeFile } from 'node:fs/promises';
 
@@ -27,8 +29,32 @@ const S = {
   td: 'padding:10px 14px;',
   ctaBox: 'background:#f5f5f5; border-radius:8px; padding:28px 32px; margin:40px 0 0; text-align:center;',
   ctaP: 'font-size:1.05rem; color:#1a1a1a; margin:0 0 16px; font-weight:500; line-height:1.6;',
+  contactBox: 'border:1px solid #e0e0e0; border-radius:8px; padding:20px 24px; margin:8px 0 32px; text-align:center;',
+  contactA: 'display:inline-block; margin:4px 6px; border:1px solid #0d0d0d; color:#0d0d0d; font-size:0.95rem; font-weight:600; padding:10px 22px; border-radius:4px; text-decoration:none;',
   ctaA: 'display:inline-block; background:#0d0d0d; color:#fff; font-size:0.95rem; font-weight:600; padding:12px 28px; border-radius:4px; text-decoration:none; letter-spacing:0.03em;',
 };
+
+const WHATSAPP = 'https://wa.me/972538811791';
+const plain = (s) => s.replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+
+// FAQPage JSON-LD from the "שאלות נפוצות" section: each H3 is a question, following P/bullet lines its answer.
+function faqSchema(md) {
+  const lines = md.replace(/\r/g, '').split('\n').map((l) => l.trim());
+  const start = lines.findIndex((l) => /^H2:.*שאלות נפוצות/.test(l));
+  if (start < 0) return null;
+  const qa = [];
+  for (const l of lines.slice(start + 1)) {
+    if (l.startsWith('H2:') || l.startsWith('CTA:') || l.startsWith('CONTACT:')) break;
+    if (l.startsWith('H3:')) qa.push({ q: plain(l.slice(3).trim()), a: [] });
+    else if (qa.length && (l.startsWith('P:') || l.startsWith('- '))) qa.at(-1).a.push(plain(l.replace(/^(P:|-)\s*/, '')));
+  }
+  if (!qa.length) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: qa.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.join(' ') } })),
+  };
+}
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const inline = (s) =>
@@ -76,6 +102,10 @@ function render(md) {
       out.push(
         `  <div style="${S.ctaBox}">\n    <p style="${S.ctaP}">\n      ${inline(m[1])}\n    </p>\n    <a href="${m[2]}" target="_blank" rel="noopener noreferrer" style="${S.ctaA}">\n      ${inline(m[3])}\n    </a>\n  </div>`,
       );
+    } else if ((m = line.match(/^CONTACT:\s*(.+)$/))) {
+      out.push(
+        `  <div style="${S.contactBox}">\n    <p style="${S.ctaP}">\n      ${inline(m[1])}\n    </p>\n    <a href="${WHATSAPP}" target="_blank" rel="noopener noreferrer" style="${S.contactA}">וואטסאפ 053-8811791</a>\n    <a href="/pages/contact" target="_blank" rel="noopener noreferrer" style="${S.contactA}">טופס יצירת קשר</a>\n  </div>`,
+      );
     } else throw new Error(`unrecognized line ${i + 1}: ${line}`);
   }
   return out.join('\n\n');
@@ -89,6 +119,8 @@ for (const slug of process.argv.slice(2)) {
   const md = await readFile(`${dir}/body.md`, 'utf8');
   const meta = JSON.parse(await readFile(`${dir}/meta.json`, 'utf8'));
   const body = render(md);
+  const faq = faqSchema(md);
+  const faqTag = faq ? `\n<script type="application/ld+json">${JSON.stringify(faq).replace(/</g, '\\u003c')}</script>\n` : '';
   const html = `<!-- NERO STUDIO - Blog Post
      Title (H1 rendered by Shopify): ${meta.title}
      Slug: /blogs/news/${slug}
@@ -99,14 +131,16 @@ for (const slug of process.argv.slice(2)) {
 ${body}
 
 </div>
-`;
+${faqTag}`;
   await writeFile(`${dir}/content.html`, html);
 
   const wc = words(body);
   const text = body.replace(/<[^>]+>/g, ' ');
   const first100 = text.split(/\s+/).filter(Boolean).slice(0, 100).join(' ');
   const h2s = [...body.matchAll(/<h2[^>]*>\s*([\s\S]*?)\s*<\/h2>/g)].map((m) => m[1]);
-  const content = body.split(S.ctaBox)[0]; // in-body links only, CTA button excluded
+  // in-body links only: CTA and contact boxes excluded
+  const reEsc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const content = body.replace(new RegExp(`<div style="(?:${reEsc(S.ctaBox)}|${reEsc(S.contactBox)})">[\\s\\S]*?<\\/div>`, 'g'), '');
   const links = [...content.matchAll(/<a href="([^"]+)"/g)].map((m) => m[1]);
   const internal = links.filter((l) => l.startsWith('/'));
   const external = links.filter((l) => l.startsWith('http'));
@@ -127,6 +161,7 @@ ${body}
     all_links_blank: [null, (body.match(/<a /g) || []).length === (body.match(/target="_blank" rel="noopener noreferrer"/g) || []).length],
     slug_words: [slug.split('-').length, slug.split('-').length <= 5],
     banned: [null, !/(בעולם המהיר של היום|חשוב לציין|לסיכום|בעידן הדיגיטלי|קנה עכשיו|אל תפספס|מבצע|הנחה)/.test(text + meta.meta_description)],
+    faq_schema: [faq ? faq.mainEntity.length : 0, !md.includes('שאלות נפוצות') || !!faq],
     kw_count: [(text.match(new RegExp(kw, 'g')) || []).length, true],
   };
   const fails = Object.entries(checks).filter(([, [, ok]]) => !ok);

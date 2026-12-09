@@ -1,0 +1,68 @@
+{
+  "title": "מתנה לקידום מקצועי: מה לתת לגבר שקיבל קידום",
+  "slug": "/blogs/news/promotion-gift-men",
+  "meta_title": "מתנה לקידום מקצועי: מה לתת לגבר | NERO STUDIO",
+  "meta_description": "מתנה לקידום מקצועי לגבר: איך לבחור לפי מי שנותן, למה תכשיט מתאים לשלב החדש, מה עובד במשרד ואיך מתנה מהצוות נראית נכון. קרא את המדריך.",
+  "url_slug": "promotion-gift-men",
+  "main_keyword": "מתנה לקידום",
+  "secondary_keywords": [
+    "מתנה לקידום מקצועי",
+    "מתנה לקידום בעבודה",
+    "מתנה לעובד שקודם",
+    "מתנה למנהל חדש"
+  ],
+  "search_intent": "Commercial investigation: partner, friend, team or employer choosing a gift for a man who was promoted.",
+  "topics": [
+    "מתנות לגבר",
+    "קידום",
+    "עבודה",
+    "מתנות לעובדים",
+    "תכשיטים לעבודה"
+  ],
+  "summary": "מתנה לקידום מקצועי: ההבדל ממתנת יום הולדת, בחירה לפי הנותן (בן/בת זוג, הורים, חברים, צוות, חברה), תכשיטים שמתאימים למשרד, שאלות לצמצום, מתנה מהחברה (10+ יחידות) ואיך לתת.",
+  "published_at": "2027-01-07",
+  "publish_at_utc": "2027-01-07T06:00:00Z",
+  "funnel_stage": "bofu",
+  "tags": [
+    "NERO STUDIO",
+    "מתנה לקידום",
+    "מתנות לגבר",
+    "קידום"
+  ],
+  "image_alt": "גבר ועמיתה חוגגים הצלחה במשרד - מתנה לקידום מקצועי לגבר",
+  "image_source": "Unsplash photo id 376KN_ISplE (see images/SOURCE.txt)",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-09 (last 3 months)",
+    "queries": [
+      {
+        "query": "מתנה לקידום מקצועי",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 74
+      }
+    ]
+  },
+  "word_count": 826,
+  "internal_links": [
+    {
+      "anchor": "מדריך לתכשיטים לגבר בעבודה",
+      "slug": "/blogs/news/jewelry-at-work-men"
+    },
+    {
+      "anchor": "מתנות לגבר",
+      "slug": "/collections/gifts-for-men"
+    },
+    {
+      "anchor": "המדריך למתנות לעובדים גברים",
+      "slug": "/blogs/news/gifts-for-male-employees"
+    }
+  ],
+  "external_sources": [
+    "https://nerostudio.co.il/pages/corporate-gifts"
+  ],
+  "shopify_article_id": "gid://shopify/Article/695538483518",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/promotion-gift-men-hero.jpg?v=1796817625",
+  "scheduled_on": "2026-12-09"
+}

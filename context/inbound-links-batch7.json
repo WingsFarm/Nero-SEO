@@ -1,0 +1,17 @@
+{
+  "_doc": "Batch 7 inbound links: one link from the existing page that GSC shows ranking for the cluster TO the new post. Apply each ONLY on/after the target's publish date (earlier = 404 link). Insert the paragraph immediately before the closing CTA box (<div style=\"background:#f5f5f5;...) of the source article, via scripts/inbound-link.mjs. Status flips to 'applied' once live on Shopify.",
+  "links": [
+    { "source": "gold-plated-vs-gold-filled", "target": "gold-plating-tarnish", "apply_on": "2026-12-15", "text": "שאלה שחוזרת אחרי כל השוואה כזו היא אם הציפוי ישחיר. ענינו עליה במדריך", "anchor": "האם ציפוי זהב משחיר וכמה זמן הוא מחזיק", "status": "pending" },
+    { "source": "wedding-ring-which-hand-men", "target": "wedding-ring-halacha-men", "apply_on": "2026-12-17", "text": "רוצים להבין גם אם יש חובה לענוד, ולמה לא נותנים לחתן טבעת תחת החופה? קראו את המאמר על", "anchor": "טבעת נישואין לגבר בהלכה", "status": "pending" },
+    { "source": "necklace-length-guide-men", "target": "choker-necklace-men", "apply_on": "2026-12-20", "text": "אם האורך הקצר ביותר בטבלה מעניין אתכם, פירטנו איך ללבוש", "anchor": "שרשרת צמודה לצוואר לגבר", "status": "pending" },
+    { "source": "chain-link-types-guide-men", "target": "thick-chain-men", "apply_on": "2026-12-22", "text": "בחרתם חוליה ואתם שוקלים ללכת על נוכחות בולטת? ראו את המדריך לבחירת", "anchor": "שרשרת עבה לגבר לפי עובי ומבנה גוף", "status": "pending" },
+    { "source": "gemstones-mens-jewelry", "target": "colorful-jewelry-men", "apply_on": "2026-12-24", "text": "בחרתם אבן? הצעד הבא הוא לדעת", "anchor": "איך משלבים תכשיטים צבעוניים בלי שזה ייראה עמוס", "status": "pending" },
+    { "source": "men-jewelry-trends-2026", "target": "timeless-jewelry-men", "apply_on": "2026-12-27", "text": "לפני שקונים טרנד, כדאי לבדוק אם הוא יחזיק. ריכזנו את הסימנים במדריך", "anchor": "איך לזהות טרנד תכשיטים שיחזיק לאורך זמן", "status": "pending" },
+    { "source": "men-jewelry-body-guide", "target": "small-wrist-jewelry-men", "apply_on": "2026-12-29", "text": "לגברים עם פרק יד דק כתבנו מדריך נפרד על", "anchor": "תכשיטים לגבר עם כף יד קטנה", "status": "pending" },
+    { "source": "gift-for-men-jewelry-guide", "target": "gift-for-friend-men", "apply_on": "2026-12-31", "text": "קונים לחבר ולא לבן זוג? יש לנו מדריך נפרד ל", "anchor": "מתנה לחבר טוב שהוא באמת ישתמש בה", "status": "pending" },
+    { "source": "beaded-necklace-guide-men", "target": "black-necklace-men", "apply_on": "2027-01-03", "text": "אם אתם נמשכים לחרוזים כהים, השווינו בין אוניקס, המטיט ומתכת שחורה במדריך ל", "anchor": "שרשרת שחורה לגבר", "status": "pending" },
+    { "source": "thin-chain-men", "target": "pendant-necklace-men", "apply_on": "2027-01-05", "text": "רוב השרשראות הדקות נענדות עם תליון. כך בוחרים", "anchor": "שרשרת לגבר עם תליון בגודל ובאורך הנכונים", "status": "pending" },
+    { "source": "gifts-for-male-employees", "target": "promotion-gift-men", "apply_on": "2027-01-07", "text": "מחפשים מתנה לעובד אחד שקודם? ראו את המדריך ל", "anchor": "מתנה לקידום מקצועי", "status": "pending" },
+    { "source": "perfect-gift-for-him", "target": "valentines-gift-men", "apply_on": "2027-01-10", "text": "מחפשים רעיונות לחג האהבה? ריכזנו אותם במדריך ל", "anchor": "מתנה לולנטיין לגבר", "status": "pending" }
+  ]
+}

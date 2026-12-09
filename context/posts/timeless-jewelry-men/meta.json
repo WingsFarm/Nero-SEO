@@ -1,0 +1,87 @@
+{
+  "title": "טרנד תכשיטים שיחזיק לאורך זמן: איך מזהים לפני שקונים",
+  "slug": "/blogs/news/timeless-jewelry-men",
+  "meta_title": "טרנד תכשיטים שיחזיק לאורך זמן: איך מזהים | NERO STUDIO",
+  "meta_description": "איך לזהות טרנד תכשיטים שיחזיק לאורך זמן? חמישה סימנים לקלאסיקה, סימני אזהרה לטרנד חולף, מבחן 30 הענידות ומה לקנות לחורף. קרא את המדריך.",
+  "url_slug": "timeless-jewelry-men",
+  "main_keyword": "טרנד תכשיטים",
+  "secondary_keywords": [
+    "איך לזהות טרנד תכשיטים שיחזיק לאורך זמן",
+    "טרנדים בתכשיטים לחורף",
+    "שרשראות בעיצוב ייחודי ששווה לקנות",
+    "תכשיטים קלאסיים לגבר"
+  ],
+  "search_intent": "Informational: men deciding whether a trendy piece is worth buying or will date quickly.",
+  "topics": [
+    "טרנדים",
+    "קלאסיקה",
+    "מינימליזם",
+    "קנייה חכמה",
+    "תכשיטים לגברים"
+  ],
+  "summary": "איך להבדיל בין טרנד חולף לקלאסיקה בתכשיטי גברים: 5 סימנים, סימני אזהרה, מבחן 30 הענידות, טבלת מה מחזיק ומה במבחן, מה עובד בחורף, וחומר עמיד.",
+  "published_at": "2026-12-27",
+  "publish_at_utc": "2026-12-27T06:00:00Z",
+  "funnel_stage": "tofu",
+  "tags": [
+    "NERO STUDIO",
+    "טרנד תכשיטים",
+    "טרנדים",
+    "קלאסיקה"
+  ],
+  "image_alt": "גבר בחולצה שחורה עונד שרשרת דקה, טבעת וצמיד - טרנד תכשיטים מול קלאסיקה",
+  "image_source": "Unsplash photo id ugU2ULNaeTw (see images/SOURCE.txt)",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-09 (last 3 months)",
+    "queries": [
+      {
+        "query": "איך לזהות טרנד תכשיטים שיחזיק לאורך זמן",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": "0%",
+        "position": 5.64
+      },
+      {
+        "query": "טרנדים בתכשיטים שכדאי לקנות לחורף 2026",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": "0%",
+        "position": 9
+      },
+      {
+        "query": "שרשראות בעיצוב ייחודי ששווה לקנות ב-2026",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": "0%",
+        "position": 6.42
+      },
+      {
+        "query": "אילו שרשראות באופנה ב-2026 לענידה יומיומית",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 1
+      }
+    ]
+  },
+  "word_count": 834,
+  "internal_links": [
+    {
+      "anchor": "מדריך לטרנדים בתכשיטי גברים 2026",
+      "slug": "/blogs/news/men-jewelry-trends-2026"
+    },
+    {
+      "anchor": "מדריך לפלדת אל חלד 316L",
+      "slug": "/blogs/news/stainless-steel-316l"
+    },
+    {
+      "anchor": "תכשיטים מינימליסטיים לגברים",
+      "slug": "/collections/minimalist"
+    }
+  ],
+  "external_sources": [],
+  "shopify_article_id": "gid://shopify/Article/695538254142",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/timeless-jewelry-men-hero.jpg?v=1796816724",
+  "scheduled_on": "2026-12-09"
+}

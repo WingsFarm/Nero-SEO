@@ -43,6 +43,7 @@ Theme "SEO audit 2026-12-30 - review" (190619517246), a copy of "Nero Club app t
 - F6: alt text on Instagram video thumbnails
 - F7: noindex,follow on blog tag pages and /collections/vendors
 - B6: H1 and intro on /pages/סוגי-תכשיטים
+- Extra (not in the report): `assets/nero-custom.css` makes button text visible inside blog posts. The theme's transparent link fill hid the label on 71 published posts
 - F8: no fix needed. priceValidUntil is calculated as today + 1 day
 
 ### Rewrites and article bodies

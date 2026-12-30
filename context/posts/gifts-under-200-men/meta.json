@@ -1,0 +1,80 @@
+{
+  "title": "מתנות עד 100 שקל לגבר, ומה מקבלים עד 200",
+  "slug": "/blogs/news/gifts-under-200-men",
+  "meta_title": "מתנות עד 100 שקל ועד 200 לגבר | NERO STUDIO",
+  "meta_description": "מתנות עד 100 שקל לגבר שלא נגמרות במגירה, ומה נפתח בתקציב של 200. רעיונות לפי מי שמקבל, טיפים לאריזה וטעויות שכדאי לחסוך.",
+  "url_slug": "gifts-under-200-men",
+  "main_keyword": "מתנות עד 100 שקל",
+  "secondary_keywords": [
+    "מתנה עד 200 שקל",
+    "מה אפשר לקנות ב 200 שקל"
+  ],
+  "topics": [
+    "מתנה לגבר",
+    "מתנות עד 200 שקל",
+    "מתנות לגבר"
+  ],
+  "summary": "רעיונות למתנה לגבר בתקציב של 100 ועד 200 שקל: מה קונים בכל טווח, איך מתאימים למי שמקבל ואיך גורמים לסכום קטן להיראות יותר.",
+  "published_at": "2027-02-02",
+  "publish_at_utc": "2027-02-02T06:00:00Z",
+  "funnel_stage": "bofu",
+  "tags": [
+    "NERO STUDIO",
+    "מתנה לגבר",
+    "מתנות עד 200 שקל",
+    "מתנות לגבר"
+  ],
+  "image_alt": "קופסת מתנה שחורה קטנה עם סרט בהיר - מתנות עד 100 שקל לגבר",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-30 (last 6 months)",
+    "queries": [
+      {
+        "query": "מתנות עד 100 שקל",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": "0%",
+        "position": 21.06
+      },
+      {
+        "query": "מתנה עד 200 שקל",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": "0%",
+        "position": 9.17
+      },
+      {
+        "query": "מה אפשר לקנות ב 200 שקל",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": "0%",
+        "position": 12.25
+      },
+      {
+        "query": "עד 100 שח",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 10.5
+      }
+    ]
+  },
+  "internal_links": [
+    {
+      "anchor": "מדריך לסט תכשיטים לגבר במתנה",
+      "slug": "/blogs/news/jewelry-set-gift-men"
+    },
+    {
+      "anchor": "מתנה לחבר",
+      "slug": "/blogs/news/gift-for-friend-men"
+    }
+  ],
+  "external_sources": [
+    "https://smith.queensu.ca/insight/content/Why-You-Shouldnt-Put-a-Price-on-a-Great-Gift.php"
+  ],
+  "image_source": "Pixabay photo id 264165 (see images/SOURCE.txt)",
+  "word_count": 839,
+  "shopify_article_id": "gid://shopify/Article/696077615422",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/gifts-under-200-men-hero.jpg?v=1798636643",
+  "scheduled_on": "2026-12-30"
+}

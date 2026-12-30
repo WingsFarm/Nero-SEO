@@ -1,0 +1,70 @@
+{
+  "title": "מתנה לחובבי טכנולוגיה: מה לתת למי שיש לו כל גאדג'ט",
+  "slug": "/blogs/news/tech-lover-gift-men",
+  "meta_title": "מתנה לחובבי טכנולוגיה: מה לתת | NERO STUDIO",
+  "meta_description": "מתנה לחובבי טכנולוגיה בלי לטעות בדגם: שלוש שאלות לפני שקונים, אביזרים בטוחים, ומתי עדיף לבחור פריט אישי שלא צריך להטעין בכלל.",
+  "url_slug": "tech-lover-gift-men",
+  "main_keyword": "מתנה לחובבי טכנולוגיה",
+  "secondary_keywords": [
+    "מתנה שמתאימה לחובבי טכנולוגיה בסוף שנה",
+    "מתנות להייטקיסטים"
+  ],
+  "topics": [
+    "מתנה לגבר",
+    "מתנות להייטקיסטים",
+    "מתנות לסוף שנה"
+  ],
+  "summary": "איך בוחרים מתנה לגבר שאוהב טכנולוגיה: שלוש שאלות, גאדג'טים בטוחים, ורעיונות מחוץ לתחום שלו.",
+  "published_at": "2027-01-28",
+  "publish_at_utc": "2027-01-28T06:00:00Z",
+  "funnel_stage": "mofu",
+  "tags": [
+    "NERO STUDIO",
+    "מתנה לגבר",
+    "מתנות להייטקיסטים",
+    "מתנות לסוף שנה"
+  ],
+  "image_alt": "גבר עם שעון חכם וטבעת מקליד במחשב נייד - מתנה לחובבי טכנולוגיה",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-30 (last 6 months)",
+    "queries": [
+      {
+        "query": "איך לבחור מתנה שמתאימה לחובבי טכנולוגיה בסוף שנה?",
+        "clicks": 0,
+        "impressions": 70,
+        "ctr": "0%",
+        "position": 2.94
+      },
+      {
+        "query": "מתנות להייטקיסטים",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 35
+      }
+    ]
+  },
+  "internal_links": [
+    {
+      "anchor": "המדריך לאביזרי אופנה כמתנה לגבר",
+      "slug": "/blogs/news/fashion-accessory-gift-men"
+    },
+    {
+      "anchor": "המדריך לגבר שלא רגיל לענוד תכשיטים",
+      "slug": "/blogs/news/jewelry-for-non-wearers-men"
+    },
+    {
+      "anchor": "המדריך למתנה לצוות פיתוח",
+      "slug": "/blogs/news/gift-for-dev-team"
+    }
+  ],
+  "external_sources": [
+    "https://www.cmu.edu/news/stories/archives/2016/december/gift-study.html"
+  ],
+  "image_source": "Pixabay photo id 4208112 (see images/SOURCE.txt)",
+  "word_count": 843,
+  "shopify_article_id": "gid://shopify/Article/696077549886",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/tech-lover-gift-men-hero.jpg?v=1798636629",
+  "scheduled_on": "2026-12-30"
+}

@@ -1,0 +1,85 @@
+{
+  "title": "צמיד קשיח לגבר: איך עונדים, איזה רוחב ומה המידה",
+  "slug": "/blogs/news/cuff-bracelet-men",
+  "meta_title": "צמיד קשיח לגבר: מידה, רוחב וענידה | NERO STUDIO",
+  "meta_description": "צמיד קשיח לגבר: ההבדל בינו לבין צמיד עדין, Cuff מול Bangle, איך עונדים בלי לעוות את המתכת, ואיזו מידה ורוחב מתאימים ליד שלכם.",
+  "url_slug": "cuff-bracelet-men",
+  "main_keyword": "צמיד קשיח",
+  "secondary_keywords": [
+    "ההבדל בין צמיד עדין לצמיד קשיח",
+    "צמיד רחב",
+    "צמיד זהב קשיח לגבר"
+  ],
+  "topics": [
+    "צמיד קשיח",
+    "צמידים לגבר",
+    "צמיד לגבר"
+  ],
+  "summary": "מדריך לצמיד קשיח לגבר: קאף מול בנגל, הבדל מצמיד עדין, ענידה נכונה, טבלת רוחב ושילוב עם שעון.",
+  "published_at": "2027-02-07",
+  "publish_at_utc": "2027-02-07T06:00:00Z",
+  "funnel_stage": "mofu",
+  "tags": [
+    "NERO STUDIO",
+    "צמיד קשיח",
+    "צמידים לגבר",
+    "צמיד לגבר"
+  ],
+  "image_alt": "צמיד מתכת פתוח בגוון כסף על אבן מחוספסת - צמיד קשיח לגבר",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-30 (last 6 months)",
+    "queries": [
+      {
+        "query": "מה ההבדל בין צמיד עדין לצמיד קשיח?",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": "0%",
+        "position": 6
+      },
+      {
+        "query": "צמיד רחב",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": "0%",
+        "position": 37.8
+      },
+      {
+        "query": "צמיד זהב קשיח לגבר",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 3
+      },
+      {
+        "query": "צמיד קשיח",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 3
+      }
+    ]
+  },
+  "internal_links": [
+    {
+      "anchor": "המדריך לסוגי צמידים לגברים",
+      "slug": "/blogs/news/bracelet-types-men"
+    },
+    {
+      "anchor": "מדריך מידות הצמידים לגבר",
+      "slug": "/blogs/news/bracelet-size-guide-men"
+    },
+    {
+      "anchor": "Orca",
+      "slug": "/products/orca-bracelet"
+    }
+  ],
+  "external_sources": [
+    "https://en.wikipedia.org/wiki/Bangle"
+  ],
+  "image_source": "Pixabay photo id 2936196 (see images/SOURCE.txt)",
+  "word_count": 817,
+  "shopify_article_id": "gid://shopify/Article/696077680958",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/cuff-bracelet-men-hero.jpg?v=1798636658",
+  "scheduled_on": "2026-12-30"
+}

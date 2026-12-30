@@ -24,7 +24,10 @@ if (!res.ok) throw new Error(`lookup failed: ${res.status} ${await res.text()}`)
 const photo = (await res.json()).hits?.[0];
 if (!photo) throw new Error(`pixabay id ${id} not found`);
 
-const buf = Buffer.from(await (await fetch(photo.largeImageURL)).arrayBuffer());
+const imgRes = await fetch(photo.largeImageURL);
+const buf = Buffer.from(await imgRes.arrayBuffer());
+// Throttled downloads return a short text body, not an image: refuse anything that is not a JPEG.
+if (!imgRes.ok || buf[0] !== 0xff || buf[1] !== 0xd8) throw new Error(`not a JPEG (HTTP ${imgRes.status}, ${buf.length} bytes) - wait and retry`);
 const md5 = createHash('md5').update(buf).digest('hex');
 
 // Guard against the same file arriving under another source/ID. Registry md5 is of the

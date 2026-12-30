@@ -1,0 +1,70 @@
+{
+  "title": "תכשיטים בעיצוב נקי לגבר: איך מזהים ואיך לובשים",
+  "slug": "/blogs/news/clean-design-jewelry-men",
+  "meta_title": "תכשיטים בעיצוב נקי לגבר: המדריך | NERO STUDIO",
+  "meta_description": "תכשיטים בעיצוב נקי לגבר: חמישה סימנים לעיצוב מדויק, מה לבדוק בתמונות לפני קנייה, איזה פריט לבחור ראשון ואיך משלבים בלי להעמיס.",
+  "url_slug": "clean-design-jewelry-men",
+  "main_keyword": "תכשיטים בעיצוב נקי",
+  "secondary_keywords": [
+    "תכשיטים מינימליסטיים לגברים",
+    "איך גבר יכול לענוד תכשיטים בלי שזה ייראה מוגזם"
+  ],
+  "topics": [
+    "תכשיטים בעיצוב נקי",
+    "תכשיטים מינימליסטיים",
+    "סטייל לגבר"
+  ],
+  "summary": "מה הופך תכשיט לעיצוב נקי, איך מבדילים בינו לבין פריט סתמי, איזה פריט לבחור ראשון ואיך לובשים ביום-יום.",
+  "published_at": "2027-01-21",
+  "publish_at_utc": "2027-01-21T06:00:00Z",
+  "funnel_stage": "mofu",
+  "tags": [
+    "NERO STUDIO",
+    "תכשיטים בעיצוב נקי",
+    "תכשיטים מינימליסטיים",
+    "סטייל לגבר"
+  ],
+  "image_alt": "יד עם טבעת כסופה אחת על רקע שחור - תכשיטים בעיצוב נקי",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-30 (last 6 months)",
+    "queries": [
+      {
+        "query": "תכשיטים בעיצוב נקי",
+        "clicks": 0,
+        "impressions": 167,
+        "ctr": "0%",
+        "position": 9.17
+      },
+      {
+        "query": "איך גבר יכול לענוד תכשיטים בלי שזה ייראה מוגזם",
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": "0%",
+        "position": 2.86
+      }
+    ]
+  },
+  "internal_links": [
+    {
+      "anchor": "תכשיטים מינימליסטיים לגברים",
+      "slug": "/collections/minimalist"
+    },
+    {
+      "anchor": "המדריך לתכשיט ראשון לגבר",
+      "slug": "/blogs/news/first-jewelry-men"
+    },
+    {
+      "anchor": "כמה תכשיטים גבר צריך לענוד",
+      "slug": "/blogs/news/how-many-jewelry-pieces-men"
+    }
+  ],
+  "external_sources": [
+    "https://www.vitsoe.com/us/about/good-design"
+  ],
+  "image_source": "Pixabay photo id 2112091 (see images/SOURCE.txt)",
+  "word_count": 849,
+  "shopify_article_id": "gid://shopify/Article/696077451582",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/clean-design-jewelry-men-hero.jpg?v=1798636607",
+  "scheduled_on": "2026-12-30"
+}

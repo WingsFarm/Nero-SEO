@@ -1,0 +1,89 @@
+{
+  "title": "925 זהב או כסף? מה באמת אומר המספר על התכשיט",
+  "slug": "/blogs/news/925-gold-or-silver",
+  "meta_title": "925 זהב או כסף? מה אומר המספר | NERO STUDIO",
+  "meta_description": "925 זהב או כסף? המספר מסמן כסף, גם כשהתכשיט זהוב. מה זה ורמיי, איך מזהים זהב אמיתי ומה ההבדל בינו לבין זהב 585. הסבר קצר וברור.",
+  "url_slug": "925-gold-or-silver",
+  "main_keyword": "925 זהב או כסף",
+  "secondary_keywords": [
+    "925 זהב",
+    "זהב 925",
+    "s925 זהב"
+  ],
+  "topics": [
+    "כסף 925",
+    "זהב 585",
+    "חותמות על תכשיטים"
+  ],
+  "summary": "925 הוא סימון של כסף. מה המשמעות שלו על תכשיט זהוב, מה זה ורמיי, איך מזהים זהב אמיתי ואיך שומרים על ציפוי.",
+  "published_at": "2027-01-31",
+  "publish_at_utc": "2027-01-31T06:00:00Z",
+  "funnel_stage": "info",
+  "tags": [
+    "NERO STUDIO",
+    "כסף 925",
+    "זהב 585",
+    "חותמות על תכשיטים"
+  ],
+  "image_alt": "צמידי חוליות בגוון זהב ובגוון כסף זה לצד זה - 925 זהב או כסף",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-30 (last 6 months)",
+    "queries": [
+      {
+        "query": "925 זהב או כסף",
+        "clicks": 0,
+        "impressions": 31,
+        "ctr": "0%",
+        "position": 28.61
+      },
+      {
+        "query": "925 זהב",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": "0%",
+        "position": 10.62
+      },
+      {
+        "query": "זהב 925",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": "0%",
+        "position": 6.67
+      },
+      {
+        "query": "s925 זהב",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": "0%",
+        "position": 10.5
+      },
+      {
+        "query": "925 זהב לבן",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 4
+      }
+    ]
+  },
+  "internal_links": [
+    {
+      "anchor": "איך לזהות כסף אמיתי",
+      "slug": "/blogs/news/real-silver-925-test"
+    },
+    {
+      "anchor": "מה זה כסף 925",
+      "slug": "/blogs/news/what-is-silver-925"
+    }
+  ],
+  "external_sources": [
+    "https://www.sii.org.il/he/jewelry/",
+    "https://www.law.cornell.edu/cfr/text/16/23.4"
+  ],
+  "image_source": "Pixabay photo id 878314 (see images/SOURCE.txt)",
+  "word_count": 818,
+  "shopify_article_id": "gid://shopify/Article/696077582654",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/925-gold-or-silver-hero.jpg?v=1798636636",
+  "scheduled_on": "2026-12-30"
+}

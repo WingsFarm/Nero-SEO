@@ -1,0 +1,131 @@
+{
+  "title": "חוק חותמת זהב בישראל: אילו סימונים חייבים להופיע",
+  "slug": "/blogs/news/gold-hallmark-law-israel",
+  "meta_title": "חוק חותמת זהב בישראל: מה לבדוק | NERO STUDIO",
+  "meta_description": "חוק חותמת זהב בישראל בשפה פשוטה: שלושת הסימונים שמחפשים על התכשיט, מה אומר 585, מה דורשים בחשבונית ומה עושים כשחסרה חותמת.",
+  "url_slug": "gold-hallmark-law-israel",
+  "main_keyword": "חוק חותמת זהב",
+  "secondary_keywords": [
+    "חותמת 585",
+    "מה המספר של זהב",
+    "חותמות זהב"
+  ],
+  "topics": [
+    "חותמת זהב",
+    "זהב 585",
+    "מתכות לתכשיטים"
+  ],
+  "summary": "הסבר פשוט על כללי הסימון של תכשיטי זהב בישראל לפי מכון התקנים: סימן יצרן, סימן טוהר, סימן אימות, ומה בודקים לפני קנייה.",
+  "published_at": "2027-01-24",
+  "publish_at_utc": "2027-01-24T06:00:00Z",
+  "funnel_stage": "info",
+  "tags": [
+    "NERO STUDIO",
+    "חותמת זהב",
+    "זהב 585",
+    "מתכות לתכשיטים"
+  ],
+  "image_alt": "מגש טבעות זהב בחנות תכשיטים בזמן בחירה - חוק חותמת זהב",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-30 (last 6 months)",
+    "queries": [
+      {
+        "query": "חוק חותמת זהב",
+        "clicks": 0,
+        "impressions": 64,
+        "ctr": "0%",
+        "position": 16.06
+      },
+      {
+        "query": "חותמת 585",
+        "clicks": 0,
+        "impressions": 29,
+        "ctr": "0%",
+        "position": 9.62
+      },
+      {
+        "query": "מה המספר של זהב",
+        "clicks": 0,
+        "impressions": 19,
+        "ctr": "0%",
+        "position": 8.95
+      },
+      {
+        "query": "חותמות זהב",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": "0%",
+        "position": 8.11
+      },
+      {
+        "query": "חותמת זהב",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": "0%",
+        "position": 8.75
+      },
+      {
+        "query": "מה זה 585 בזהב",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": "0%",
+        "position": 14.33
+      },
+      {
+        "query": "זהב 585 מה זה",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 8.5
+      },
+      {
+        "query": "מה זה 585",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 9
+      },
+      {
+        "query": "מה זה זהב 585",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 12
+      },
+      {
+        "query": "חותמת זהב 585",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 19
+      },
+      {
+        "query": "585+50",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 6
+      }
+    ]
+  },
+  "internal_links": [
+    {
+      "anchor": "מדריך נפרד לחותמות על תכשיטים",
+      "slug": "/blogs/news/jewelry-stamps-meaning"
+    },
+    {
+      "anchor": "גולדפילד מול ציפוי זהב",
+      "slug": "/blogs/news/gold-plated-vs-gold-filled"
+    }
+  ],
+  "external_sources": [
+    "https://www.sii.org.il/he/jewelry/",
+    "https://hallmarkingconvention.org/en/country-profile/israel"
+  ],
+  "image_source": "Pixabay photo id 1803808 (see images/SOURCE.txt)",
+  "word_count": 827,
+  "shopify_article_id": "gid://shopify/Article/696077484350",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/gold-hallmark-law-israel-hero.jpg?v=1798636614",
+  "scheduled_on": "2026-12-30"
+}

@@ -1,0 +1,90 @@
+{
+  "title": "באיזה יד שמים שעון? המדריך לגבר ימני ושמאלי",
+  "slug": "/blogs/news/watch-which-hand-men",
+  "meta_title": "באיזה יד שמים שעון? המדריך לגבר | NERO STUDIO",
+  "meta_description": "באיזה יד שמים שעון, למה רוב האנשים בוחרים בשמאל, מה עושים שמאליים ואיך משלבים שעון עם צמיד. כולל בדיקת התאמה של עשר שניות.",
+  "url_slug": "watch-which-hand-men",
+  "main_keyword": "באיזה יד שמים שעון",
+  "secondary_keywords": [
+    "על איזה יד שמים שעון",
+    "באיזה צד שמים שעון",
+    "איזה יד שמים שעון"
+  ],
+  "topics": [
+    "שעון לגבר",
+    "צמידים לגבר",
+    "סטייל לגבר"
+  ],
+  "summary": "על איזו יד עונדים שעון ולמה: ימניים, שמאליים, שעון חכם, מיקום נכון על פרק היד ושילוב עם צמיד.",
+  "published_at": "2027-01-26",
+  "publish_at_utc": "2027-01-26T06:00:00Z",
+  "funnel_stage": "info",
+  "tags": [
+    "NERO STUDIO",
+    "שעון לגבר",
+    "צמידים לגבר",
+    "סטייל לגבר"
+  ],
+  "image_alt": "ידיים של גבר עם שעון ורצועת עור חומה - באיזה יד שמים שעון",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-30 (last 6 months)",
+    "queries": [
+      {
+        "query": "באיזה יד שמים שעון",
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": "0%",
+        "position": 10.63
+      },
+      {
+        "query": "על איזה יד שמים שעון",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": "0%",
+        "position": 10.04
+      },
+      {
+        "query": "איזה יד שמים שעון",
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": "0%",
+        "position": 11.31
+      },
+      {
+        "query": "באיזה צד שמים שעון",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": "0%",
+        "position": 11
+      },
+      {
+        "query": "באיזה יד עונדים שעון",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 7.5
+      }
+    ]
+  },
+  "internal_links": [
+    {
+      "anchor": "מדריך לכף יד קטנה",
+      "slug": "/blogs/news/small-wrist-jewelry-men"
+    },
+    {
+      "anchor": "באיזו יד שמים צמיד",
+      "slug": "/blogs/news/which-wrist-bracelet-men"
+    }
+  ],
+  "external_sources": [
+    "https://www.ynet.co.il/economy/article/r1ho4rkmr",
+    "https://en.uoa.gr/announcements_and_events/worlds_biggest_study_of_left_handedness",
+    "https://support.apple.com/guide/watch/change-language-orientation-apd0bf18d5f0/watchos"
+  ],
+  "image_source": "Pixabay photo id 1866619 (see images/SOURCE.txt)",
+  "word_count": 815,
+  "shopify_article_id": "gid://shopify/Article/696077517118",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/watch-which-hand-men-hero.jpg?v=1798636621",
+  "scheduled_on": "2026-12-30"
+}

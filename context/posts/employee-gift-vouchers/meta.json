@@ -1,0 +1,103 @@
+{
+  "title": "שוברים לעובדים: מתי זה נכון ואיך לתת בלי שיישכח",
+  "slug": "/blogs/news/employee-gift-vouchers",
+  "meta_title": "שוברים לעובדים: רעיונות ובדיקות | NERO STUDIO",
+  "meta_description": "שוברים לעובדים או מתנה פיזית? השוואה, רעיונות לצוות היברידי, מה החוק אומר על תוקף של תו קנייה ומה לשאול את הספק לפני שמזמינים.",
+  "url_slug": "employee-gift-vouchers",
+  "main_keyword": "שוברים לעובדים",
+  "secondary_keywords": [
+    "תווי קנייה לעובדים",
+    "שוברי מתנה לעובדים",
+    "שובר לצוות היברידי"
+  ],
+  "topics": [
+    "מתנות לעובדים",
+    "שוברים לעובדים",
+    "מתנות לחברות"
+  ],
+  "summary": "מתי שובר לעובדים עדיף על מתנה פיזית, אילו שאלות לשאול את הספק, רעיונות לצוות היברידי ואיך להפוך שובר למתנה אישית.",
+  "published_at": "2027-02-04",
+  "publish_at_utc": "2027-02-04T06:00:00Z",
+  "funnel_stage": "bofu",
+  "tags": [
+    "NERO STUDIO",
+    "מתנות לעובדים",
+    "שוברים לעובדים",
+    "מתנות לחברות"
+  ],
+  "image_alt": "מעטפה לבנה קשורה בסרט בורדו על רקע שחור - שוברים לעובדים",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-30 (last 6 months)",
+    "queries": [
+      {
+        "query": "מחפש רעיונות לשוברים לעובדים שמתאימים גם לצוותים היברידיים",
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": "0%",
+        "position": 5.91
+      },
+      {
+        "query": "תמליץ לי על מתנות לעובדים מתוך ביימי בתקציב של 200-300 שח",
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": "0%",
+        "position": 7.1
+      },
+      {
+        "query": "אני צריך הצעת מחיר לשוברי מתנה ל200 עובדים עם אפשרות מיתוג חברה על השובר",
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": "0%",
+        "position": 7.8
+      },
+      {
+        "query": "מתנות לעובדים עם אפשרות בחירה לעובד עצמו כמו שובר פתוח איפה קונים",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": "0%",
+        "position": 8.67
+      },
+      {
+        "query": "רעיונות לשוברים לעובדים הייטק עם דגש על חוויות וסדנאות מי מוכר שוברים כאלה",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": "0%",
+        "position": 7
+      },
+      {
+        "query": "רעיונות לשוברי חג לעובדים בתקציב מוגבל אבל שירגישו מושקעים",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 8.5
+      },
+      {
+        "query": "מה הספקים הכי טובים בישראל לשוברי מתנה לעובדים כולל דוחות חיוב ומעקב שימוש",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": "0%",
+        "position": 10
+      }
+    ]
+  },
+  "internal_links": [
+    {
+      "anchor": "מדריך נפרד למתנת ותק",
+      "slug": "/blogs/news/gift-for-veteran-employee"
+    },
+    {
+      "anchor": "איך לבחור מתנה לעובדים",
+      "slug": "/blogs/news/how-to-choose-employee-gifts"
+    }
+  ],
+  "external_sources": [
+    "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+    "https://nerostudio.co.il/pages/corporate-gifts"
+  ],
+  "image_source": "Pixabay photo id 755126 (see images/SOURCE.txt)",
+  "word_count": 801,
+  "shopify_article_id": "gid://shopify/Article/696077648190",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/employee-gift-vouchers-hero.jpg?v=1798636650",
+  "scheduled_on": "2026-12-30"
+}

@@ -1,0 +1,67 @@
+{
+  "title": "איפה שמים טבעת אירוסין ונישואין? הסדר הנכון על האצבע",
+  "slug": "/blogs/news/engagement-wedding-rings-together",
+  "meta_title": "איפה שמים טבעת אירוסין ונישואין | NERO STUDIO",
+  "meta_description": "איפה שמים טבעת אירוסין ונישואין יחד: סדר הטבעות על הקמיצה, מה עושים ביום החתונה, ומתי עדיף לחלק בין שתי הידיים. כולל טבעות לגבר.",
+  "url_slug": "engagement-wedding-rings-together",
+  "main_keyword": "איפה שמים טבעת אירוסין ונישואין",
+  "secondary_keywords": [
+    "טבעת אירוסין ונישואין על אותה אצבע",
+    "סדר טבעות אירוסין ונישואין"
+  ],
+  "topics": [
+    "טבעת אירוסין",
+    "טבעת נישואין",
+    "טבעות לגבר"
+  ],
+  "summary": "איך עונדים טבעת אירוסין וטבעת נישואין יחד: ארבעה סידורים, הסדר על הקמיצה, יום החתונה ואיך גורמים לשתי טבעות לשבת טוב.",
+  "published_at": "2027-01-19",
+  "publish_at_utc": "2027-01-19T06:00:00Z",
+  "funnel_stage": "info",
+  "tags": [
+    "NERO STUDIO",
+    "טבעת אירוסין",
+    "טבעת נישואין",
+    "טבעות לגבר"
+  ],
+  "image_alt": "ידיים של חתן וכלה עם טבעות על זר פרחים - טבעת אירוסין ונישואין",
+  "status": "scheduled",
+  "gsc_cluster": {
+    "export": "gsc_tmp/2026-12-30 (last 6 months)",
+    "queries": [
+      {
+        "query": "איפה שמים טבעת אירוסין ונישואין",
+        "clicks": 0,
+        "impressions": 194,
+        "ctr": "0%",
+        "position": 10.59
+      },
+      {
+        "query": "טבעת אירוסין ונישואין על אותה אצבע",
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": "0%",
+        "position": 12.85
+      }
+    ]
+  },
+  "internal_links": [
+    {
+      "anchor": "המדריך לטבעת אירוסין באיזו יד",
+      "slug": "/blogs/news/engagement-ring-which-hand"
+    },
+    {
+      "anchor": "מדריך לטבעת אירוסין מול טבעת נישואין לגבר",
+      "slug": "/blogs/news/wedding-vs-engagement-ring-men"
+    }
+  ],
+  "external_sources": [
+    "https://4cs.gia.edu/en-us/blog/how-to-wear-engagement-ring-wedding-band/",
+    "https://etzion.org.il/he/node/48859"
+  ],
+  "image_source": "Pixabay photo id 1837148 (see images/SOURCE.txt)",
+  "word_count": 845,
+  "shopify_article_id": "gid://shopify/Article/696077418814",
+  "shopify_image_url": "https://cdn.shopify.com/s/files/1/0771/3210/3998/articles/engagement-wedding-rings-together-hero.jpg?v=1798636600",
+  "scheduled_on": "2026-12-30"
+}

@@ -1,0 +1,17 @@
+{
+  "_doc": "Batch 8 inbound links: one link from the closest existing page (the GSC export does not join queries to pages, so the source is chosen by topic) TO the new post. Apply each ONLY on/after the publish date (earlier = 404). Run: node scripts/apply-inbound-links.mjs (dry run) then --write.",
+  "links": [
+    {"source": "wedding-ring-which-hand-men", "target": "wedding-ring-finger", "apply_on": "2027-01-12", "text": "היד כבר ברורה, ונשארה האצבע. פירטנו", "anchor": "על איזה אצבע שמים טבעת נישואין", "status": "pending"},
+    {"source": "jewelry-with-tattoos-men", "target": "bracelet-tattoo-men", "apply_on": "2027-01-14", "text": "חושבים על פס דיו שמקיף את היד? יש לנו מדריך ל", "anchor": "קעקוע צמיד לגבר", "status": "pending"},
+    {"source": "gold-rhodium-waterproof", "target": "rhodium-plating-white-gold", "apply_on": "2027-01-17", "text": "רוצים להבין איך התהליך עובד, כמה זמן הוא מחזיק ומתי מחדשים? המשיכו למדריך", "anchor": "ציפוי רודיום על זהב לבן", "status": "pending"},
+    {"source": "engagement-ring-which-hand", "target": "engagement-wedding-rings-together", "apply_on": "2027-01-19", "text": "כבר יש לכם שתי טבעות? ראו", "anchor": "איפה שמים טבעת אירוסין ונישואין יחד", "status": "pending"},
+    {"source": "how-many-jewelry-pieces-men", "target": "clean-design-jewelry-men", "apply_on": "2027-01-21", "text": "מינון נכון קל יותר כשכל פריט שקט. קראו על", "anchor": "תכשיטים בעיצוב נקי", "status": "pending"},
+    {"source": "jewelry-stamps-meaning", "target": "gold-hallmark-law-israel", "apply_on": "2027-01-24", "text": "קונים זהב בישראל? כדאי להכיר גם את", "anchor": "חוק חותמת זהב והסימונים שחייבים להופיע", "status": "pending"},
+    {"source": "which-wrist-bracelet-men", "target": "watch-which-hand-men", "apply_on": "2027-01-26", "text": "עוד לא החלטתם לגבי השעון עצמו? התחילו מהמדריך", "anchor": "באיזה יד שמים שעון", "status": "pending"},
+    {"source": "year-end-gifts-tech-employees", "target": "tech-lover-gift-men", "apply_on": "2027-01-28", "text": "מחפשים מתנה לאדם אחד ולא לצוות? ראו את המדריך ל", "anchor": "מתנה לחובבי טכנולוגיה", "status": "pending"},
+    {"source": "what-is-silver-925", "target": "925-gold-or-silver", "apply_on": "2027-01-31", "text": "התכשיט שלכם זהוב ומוטבע עליו 925? הסברנו", "anchor": "925 זהב או כסף", "status": "pending"},
+    {"source": "gift-for-men-jewelry-guide", "target": "gifts-under-200-men", "apply_on": "2027-02-02", "text": "יש לכם תקציב מוגדר? ריכזנו רעיונות ל", "anchor": "מתנות עד 100 שקל ועד 200 שקל לגבר", "status": "pending"},
+    {"source": "how-to-choose-employee-gifts", "target": "employee-gift-vouchers", "apply_on": "2027-02-04", "text": "מתלבטים בין מתנה לתו קנייה? השווינו ביניהם במדריך ל", "anchor": "שוברים לעובדים", "status": "pending"},
+    {"source": "bracelet-types-men", "target": "cuff-bracelet-men", "apply_on": "2027-02-07", "text": "הצמיד הקשיח תפס אתכם? מידה, רוחב וענידה נכונה במדריך ל", "anchor": "צמיד קשיח לגבר", "status": "pending"}
+  ]
+}

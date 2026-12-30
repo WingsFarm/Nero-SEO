@@ -10,7 +10,7 @@
 //   1. text               numbered step (consecutive lines form one list)
 //   TABLE: a | b | c      header row; following "| x | y | z" lines are rows; ends at blank line
 //   CTA: text | /collections/x | button label
-//   CONTACT: text         lead box with WhatsApp + contact-form buttons (use near top and at end)
+//   CONTACT: text         lead box with WhatsApp + contact-form buttons (use once, near the top; the post ends with the CTA box)
 // A "שאלות נפוצות" H2 followed by H3 question + P answer pairs is emitted as FAQPage JSON-LD.
 // Inline: **bold**, [anchor](/internal/path) or [anchor](https://external)
 import { readFile, writeFile } from 'node:fs/promises';

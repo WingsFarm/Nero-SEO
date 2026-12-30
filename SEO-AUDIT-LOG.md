@@ -56,6 +56,8 @@ Bodies pushed on 2026-12-30 with `scripts/push-article-bodies.mjs` (source: `con
 
 - /blogs/news/waterproof-jewelry-men showed the text of what-is-stainless-steel. Restored the original text on 2026-12-30 (approved separately) and added links to waterproof-rings-men and jewelry-gym-workout-men.
 
+- Contact box (not in the report): removed the second WhatsApp/contact box at the end of the 12 batch 7 posts (7 published, 5 scheduled); the one near the top stays. Previous bodies: `context/backups/2026-12-30/articles-before-contact-box.json`.
+
 ### Verification
 
 - 59 edited articles: live body matches, one H1 each. 132 internal links in them all return 200. 7 rewrites: live body matches, one H1, valid JSON-LD.

@@ -7,6 +7,7 @@
 //   P: text               paragraph
 //   H2: text / H3: text   headings (no H1 - Shopify renders the title as H1)
 //   - text                bullet (consecutive lines form one list)
+//   1. text               numbered step (consecutive lines form one list)
 //   TABLE: a | b | c      header row; following "| x | y | z" lines are rows; ends at blank line
 //   CTA: text | /collections/x | button label
 //   CONTACT: text         lead box with WhatsApp + contact-form buttons (use near top and at end)
@@ -82,6 +83,13 @@ function render(md) {
       i--;
       out.push(
         `  <ul style="${S.ul}">\n${items.map((t) => `    <li style="${S.li}">${inline(t)}</li>`).join('\n')}\n  </ul>`,
+      );
+    } else if (/^\d+\. /.test(line)) {
+      const items = [];
+      while (i < lines.length && /^\d+\. /.test(lines[i].trim())) items.push(lines[i++].trim().replace(/^\d+\. /, ''));
+      i--;
+      out.push(
+        `  <ol style="${S.ul.replace('disc', 'decimal')}">\n${items.map((t) => `    <li style="${S.li}">${inline(t)}</li>`).join('\n')}\n  </ol>`,
       );
     } else if ((m = line.match(/^TABLE:\s*(.+)$/))) {
       const head = m[1].split('|').map((c) => c.trim());

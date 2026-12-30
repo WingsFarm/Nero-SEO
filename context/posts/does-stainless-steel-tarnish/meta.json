@@ -26,21 +26,30 @@
   ],
   "summary": "תשובה ישירה ומדויקת לשאלה הנפוצה - האם פלדת אל-חלד משחירה. ההסבר הכימי, ארבע הסיבות האמיתיות לכהות שאנשים רואים, התנהגות החומר במים ובמלח, ובדיקות לזיהוי 316L אמיתית",
   "published_at": "2026-05-01",
-  "word_count": 800,
+  "word_count": 469,
   "funnel_stage": "tofu",
   "internal_links": [
     {
-      "anchor": "המדריך לפלדת אל-חלד",
+      "anchor": "מה זה פלדת אל חלד",
       "slug": "/blogs/news/what-is-stainless-steel"
     },
     {
-      "anchor": "מדריך עמידות התכשיטים למים",
-      "slug": "/blogs/news/waterproof-jewelry-men"
+      "anchor": "האם ציפוי זהב משחיר",
+      "slug": "/blogs/news/gold-plating-tarnish"
     },
     {
-      "anchor": "פלדת אל-חלד מול כסף 925",
-      "slug": "/blogs/news/stainless-steel-vs-silver"
+      "anchor": "תכשיטים עמידים במים לגבר",
+      "slug": "/collections/waterproof-jewelry"
+    },
+    {
+      "anchor": "תכשיטים שלא משחירים",
+      "slug": "/blogs/news/non-tarnish-jewelry-men"
+    },
+    {
+      "anchor": "קולקציית הפלדה",
+      "slug": "/collections/stainless-steel-jewelry"
     }
   ],
-  "image_alt": "האם פלדת אל-חלד משחירה - תכשיט גברי מינימליסטי מפלדת 316L אחרי שנה של שימוש"
+  "image_alt": "האם פלדת אל-חלד משחירה - תכשיט גברי מינימליסטי מפלדת 316L אחרי שנה של שימוש",
+  "external_sources": []
 }

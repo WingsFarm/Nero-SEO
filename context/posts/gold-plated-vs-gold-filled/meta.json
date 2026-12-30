@@ -27,20 +27,16 @@
   ],
   "summary": "מדריך שמסביר את ההבדל בין ציפוי זהב, גולדפילד וזהב מלא - עובי השכבה, כמה כל אחד מחזיק, למה גימור זהב PVD על בסיס פלדת 316L הוא האיזון הנכון לתכשיט יומיומי ומה לקנות לפי תקציב",
   "published_at": "2026-06-30",
-  "word_count": 1020,
+  "word_count": 415,
   "funnel_stage": "tofu",
   "internal_links": [
     {
-      "anchor": "תכשיט עמיד למים",
-      "slug": "/blogs/news/waterproof-jewelry-explained"
+      "anchor": "האם ציפוי זהב משחיר וכמה זמן הוא מחזיק",
+      "slug": "/blogs/news/gold-plating-tarnish"
     },
     {
-      "anchor": "מה זה פלדת אל-חלד",
-      "slug": "/blogs/news/what-is-stainless-steel"
-    },
-    {
-      "anchor": "סט Meduza זהב",
-      "slug": "/products/meduza-gold-set"
+      "anchor": "מה זה ציפוי PVD",
+      "slug": "/blogs/news/pvd-coating-jewelry-explained"
     },
     {
       "anchor": "קולקציית ESSENCE OF GOD",
@@ -48,5 +44,6 @@
     }
   ],
   "image_alt": "ההבדל בין גולדפילד לציפוי זהב - תכשיט גברי בגימור זהב על פלדת אל-חלד על משטח כהה",
-  "image_prompt": "Close-up of a men's gold-finished stainless steel bracelet on a dark matte surface, warm gold reflections, luxurious editorial mood, soft directional lighting, clean monochromatic gold-and-black tones, no text, no hands, no logos"
+  "image_prompt": "Close-up of a men's gold-finished stainless steel bracelet on a dark matte surface, warm gold reflections, luxurious editorial mood, soft directional lighting, clean monochromatic gold-and-black tones, no text, no hands, no logos",
+  "external_sources": []
 }

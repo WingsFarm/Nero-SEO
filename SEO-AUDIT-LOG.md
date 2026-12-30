@@ -45,12 +45,16 @@ Theme "SEO audit 2026-12-30 - review" (190619517246), a copy of "Nero Club app t
 - B6: H1 and intro on /pages/סוגי-תכשיטים
 - F8: no fix needed. priceValidUntil is calculated as today + 1 day
 
-### Prepared, not on the store yet
+### Rewrites and article bodies
 
-- E1-E7 rewrites: drafts in `context/drafts/2026-12-30/`, waiting for approval. The `body.md` sources were not regenerated.
+- E1-E7 rewrites: approved and published 2026-12-30. Articles: stainless-steel-vs-silver, gold-plated-vs-gold-filled, engagement-ring-which-hand, gold-rhodium-waterproof, men-ring-which-finger, does-stainless-steel-tarnish, meaningful-jewelry-men. Text is identical to the drafts; FAQPage schema added. Previous bodies: `context/backups/2026-12-30/articles-before-rewrites.json`. Titles and meta descriptions unchanged.
 
 Bodies pushed on 2026-12-30 with `scripts/push-article-bodies.mjs` (source: `context/pending/2026-12-30/article-bodies.jsonl`): wedding-ring-which-hand-men, ring-finger-meanings-men, men-ring-which-finger, how-to-measure-bracelet-size-men, bracelet-size-guide-men, what-is-silver-925, silver-925-tarnish-care, what-is-stainless-steel, stainless-steel-316l, does-stainless-steel-tarnish, gold-rhodium-waterproof, necklace-length-guide-men, beaded-necklace-guide-men, gemstones-mens-jewelry, sea-pool-shower-jewelry-men, chain-link-types-guide-men, gold-chain-men-guide, wax-cord-bracelet-men, how-to-layer-jewelry-men, gift-for-men-jewelry-guide, perfect-gift-for-him, meaningful-jewelry-men, formal-event-jewelry-men, minimalist-wedding-ring-men, jewelry-first-date-men, ocean-inspired-jewelry-men, men-jewelry-2026-guide, first-jewelry-men, men-jewelry-myths, look-expensive-jewelry-men, how-to-choose-employee-gifts, year-end-gifts-tech-employees, employee-gifts-under-200, business-to-bar-jewelry, anniversary-gift-men-jewelry, mens-jewelry-by-age, colorful-jewelry-men, how-to-measure-ring-size-men, men-jewelry-body-guide, men-jewelry-trends-2026, how-to-layer-beaded-necklaces-men, stainless-steel-vs-nirosta, jewelry-face-shape-men, signet-ring-men-guide, chain-vs-beaded-necklace-men, thumb-ring-men-guide, how-to-choose-ring-men, wedding-vs-engagement-ring-men, index-finger-ring-men-guide, pinky-ring-men-guide, silver-ring-men, waterproof-rings-men, hypoallergenic-jewelry-men, 316l-vs-304-stainless-steel, pvd-coating-jewelry-explained, jewelry-gym-workout-men, groom-jewelry-guide-men, jewelry-with-tattoos-men, waterproof-gold-jewelry-men
 
 ### Found during the work
 
 - /blogs/news/waterproof-jewelry-men showed the text of what-is-stainless-steel. Restored the original text on 2026-12-30 (approved separately) and added links to waterproof-rings-men and jewelry-gym-workout-men.
+
+### Verification
+
+- 59 edited articles: live body matches, one H1 each. 132 internal links in them all return 200. 7 rewrites: live body matches, one H1, valid JSON-LD.

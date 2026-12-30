@@ -4,18 +4,79 @@
   "meta_description": "איזו אצבע מתאימה לטבעת גברית - אגודל, מורה, קמיצה או זרת? ימין או שמאל? המדריך המלא למינון ומיקום נכון של טבעת לגבר.",
   "slug": "/blogs/news/men-ring-which-finger",
   "main_keyword": "טבעת לגבר אצבע",
-  "secondary_keywords": ["באיזו אצבע לענוד טבעת גבר", "טבעת גבר יד ימין", "טבעת גבר יד שמאל", "אצבע לטבעת גברית", "טבעת לגבר איפה לענוד"],
-  "topics": ["טבעות לגברים", "אצבע", "יד ימין", "יד שמאל", "אגודל", "מורה", "קמיצה", "זרת", "מינימליזם", "סטייל גברי"],
+  "secondary_keywords": [
+    "באיזו אצבע לענוד טבעת גבר",
+    "טבעת גבר יד ימין",
+    "טבעת גבר יד שמאל",
+    "אצבע לטבעת גברית",
+    "טבעת לגבר איפה לענוד"
+  ],
+  "topics": [
+    "טבעות לגברים",
+    "אצבע",
+    "יד ימין",
+    "יד שמאל",
+    "אגודל",
+    "מורה",
+    "קמיצה",
+    "זרת",
+    "מינימליזם",
+    "סטייל גברי"
+  ],
   "summary": "מדריך מלא לטבעת גברית - איזו אצבע מתאימה לאיזו כוונה, ימין מול שמאל, כמה טבעות ביד אחת ואיך לבחור רוחב מתאים",
   "published_at": "2026-03-08",
-  "word_count": 610,
+  "word_count": 492,
   "funnel_stage": "tofu",
   "internal_links": [
-    { "anchor": "המינון הכולל", "slug": "/blogs/news/how-many-jewelry-pieces-men" },
-    { "anchor": "מדריך ההתאמה למבנה גוף", "slug": "/blogs/news/men-jewelry-body-guide" },
-    { "anchor": "Orca", "slug": "/products/orca-ring" },
-    { "anchor": "Meduza", "slug": "/products/meduza-ring" },
-    { "anchor": "Polar", "slug": "/products/polar-ring" }
+    {
+      "anchor": "טבעת לאגודל לגבר",
+      "slug": "/blogs/news/thumb-ring-men-guide"
+    },
+    {
+      "anchor": "טבעת לאצבע המורה לגבר",
+      "slug": "/blogs/news/index-finger-ring-men-guide"
+    },
+    {
+      "anchor": "באיזו יד שמים טבעת נישואין לגבר",
+      "slug": "/blogs/news/wedding-ring-which-hand-men"
+    },
+    {
+      "anchor": "באיזה יד שמים טבעת אירוסין",
+      "slug": "/blogs/news/engagement-ring-which-hand"
+    },
+    {
+      "anchor": "טבעת לזרת לגבר",
+      "slug": "/blogs/news/pinky-ring-men-guide"
+    },
+    {
+      "anchor": "כמה תכשיטים גבר צריך לענוד",
+      "slug": "/blogs/news/how-many-jewelry-pieces-men"
+    },
+    {
+      "anchor": "טבעת Orca",
+      "slug": "/products/orca-ring"
+    },
+    {
+      "anchor": "טבעת Meduza",
+      "slug": "/products/meduza-ring"
+    },
+    {
+      "anchor": "טבעת Polar",
+      "slug": "/products/polar-ring"
+    },
+    {
+      "anchor": "איך למדוד מידת טבעת",
+      "slug": "/blogs/news/how-to-measure-ring-size-men"
+    },
+    {
+      "anchor": "משמעות טבעות על אצבעות שונות",
+      "slug": "/blogs/news/ring-finger-meanings-men"
+    },
+    {
+      "anchor": "קולקציית הטבעות לגבר",
+      "slug": "/collections/rings"
+    }
   ],
-  "image_alt": "גבר עונד טבעת מינימליסטית על האצבע המורה - טבעת גברית מפלדת 316L"
+  "image_alt": "גבר עונד טבעת מינימליסטית על האצבע המורה - טבעת גברית מפלדת 316L",
+  "external_sources": []
 }

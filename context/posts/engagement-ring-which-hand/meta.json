@@ -27,7 +27,7 @@
   ],
   "summary": "מדריך מלא לטבעת אירוסין - באיזו יד ואיזו אצבע עונדים, ההבדל בין המנהג המערבי למסורת היהודית, איך עונדים טבעת אירוסין ונישואין יחד, ושיקולים פרקטיים לבחירת יד וחומר",
   "published_at": "2026-06-30",
-  "word_count": 950,
+  "word_count": 420,
   "funnel_stage": "tofu",
   "internal_links": [
     {
@@ -35,14 +35,19 @@
       "slug": "/blogs/news/wedding-ring-which-hand-men"
     },
     {
-      "anchor": "משמעות שמאחורי כל אצבע",
-      "slug": "/blogs/news/ring-finger-meanings-men"
+      "anchor": "טבעת נישואין מול טבעת אירוסין לגבר",
+      "slug": "/blogs/news/wedding-vs-engagement-ring-men"
     },
     {
-      "anchor": "טבעות הגברים של NERO",
+      "anchor": "איך למדוד מידת טבעת",
+      "slug": "/blogs/news/how-to-measure-ring-size-men"
+    },
+    {
+      "anchor": "קולקציית הטבעות",
       "slug": "/collections/rings"
     }
   ],
   "image_alt": "טבעת אירוסין על הקמיצה של יד שמאל לצד טבעת נישואין מינימליסטית מפלדת אל-חלד",
-  "image_prompt": "Elegant close-up of a hand wearing a slim engagement ring on the left ring finger beside a plain minimalist wedding band, soft warm light, neutral blurred background, refined editorial composition, monochromatic tones, no text, no logos"
+  "image_prompt": "Elegant close-up of a hand wearing a slim engagement ring on the left ring finger beside a plain minimalist wedding band, soft warm light, neutral blurred background, refined editorial composition, monochromatic tones, no text, no logos",
+  "external_sources": []
 }

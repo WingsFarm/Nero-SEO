@@ -28,11 +28,25 @@
   "word_count": 909,
   "funnel_stage": "mofu",
   "internal_links": [
-    { "anchor": "מדידה לצמיד גברי", "slug": "/blogs/news/bracelet-size-guide-men" },
-    { "anchor": "באיזו אצבע ויד לענוד טבעת גברית", "slug": "/blogs/news/men-ring-which-finger" },
-    { "anchor": "Meduza", "slug": "/products/meduza-ring" },
-    { "anchor": "קולקציית הטבעות של NERO", "slug": "/collections/rings" }
+    {
+      "anchor": "מדידה לצמיד גברי",
+      "slug": "/blogs/news/bracelet-size-guide-men"
+    },
+    {
+      "anchor": "באיזו אצבע ויד לענוד טבעת גברית",
+      "slug": "/blogs/news/men-ring-which-finger"
+    },
+    {
+      "anchor": "Meduza",
+      "slug": "/products/meduza-ring"
+    },
+    {
+      "anchor": "קולקציית הטבעות של NERO",
+      "slug": "/collections/rings"
+    }
   ],
   "image_alt": "איך מודדים מידת טבעת לגבר - רצועת נייר סביב בסיס האצבע לצד סרגל מדידה",
-  "image_prompt": "Close-up of a man's hand with a thin strip of paper being measured around the base of the ring finger next to a small millimeter ruler on a dark matte surface, soft directional lighting, clean editorial still life, monochromatic dark tones, no text, no logos, no visible face"
+  "image_prompt": "Close-up of a man's hand with a thin strip of paper being measured around the base of the ring finger next to a small millimeter ruler on a dark matte surface, soft directional lighting, clean editorial still life, monochromatic dark tones, no text, no logos, no visible face",
+  "status": "merged",
+  "redirect_to": "/blogs/news/how-to-measure-ring-size-men"
 }

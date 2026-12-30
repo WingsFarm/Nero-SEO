@@ -1,0 +1,801 @@
+{
+ "pages": {
+  "nodes": [
+   {
+    "id": "gid://shopify/Page/119446470974",
+    "handle": "contact",
+    "title": "שירות לקוחות - יצירת קשר",
+    "templateSuffix": "contact",
+    "isPublished": true,
+    "body": "<div dir=\"rtl\" style=\"text-align: center; max-width: 600px; margin: 0 auto; font-family: 'Assistant', sans-serif; line-height: 1.6; color: #262631; padding: 10px;\">\n<h1 style=\"font-size: 28px; color: #000; margin-bottom: 20px; font-weight: 800;\">שירות לקוחות ויצירת קשר</h1>\n<!-- מענה מהיר בוואטסאפ -->\n<div style=\"margin-bottom: 25px;\">\n<p style=\"font-size: 18px; font-weight: bold; color: #25d366; margin-bottom: 10px;\">למענה המהיר ביותר - פנו אלינו בוואטסאפ:</p>\n<a href=\"https://api.whatsapp.com/send?phone=972538811791&amp;text=%D7%94%D7%99%D7%99%20%D7%9C%D7%A6%D7%95%D7%95%D7%AA%20NERO,%20%D7%90%D7%A0%D7%99%20%D7%A4%D7%95%D7%A0%D7%94%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8_\" style=\"display: inline-block; font-size: 22px; font-weight: bold; color: #fff; background-color: #25d366; padding: 12px 35px; border-radius: 50px; text-decoration: none; box-shadow: 0 4px 8px rgba(37, 211, 102, 0.2);\" target=\"_blank\"> 053-8811791 📱 </a>\n</div>\n<!-- מייל -->\n<div style=\"margin-bottom: 5px; border-top: 1px solid #eee; padding-top: 14px;\">\n<p style=\"font-size: 16px; margin-bottom: 5px;\">דואר אלקטרוני:</p>\n<a href=\"mailto:support@nerostudio.co.il\" style=\"font-size: 18px; color: #000; font-weight: bold;\"> <span>Support@NeroStudio.co.il</span></a>\n</div>\n<div style=\"margin-bottom: 25px; border-top: 1px solid #eee; padding-top: 20px; font-size: 17px;\">⏰ <strong>שעות פעילות:</strong> ימים א׳-ה׳, בין השעות 09:00-17:00.</div>\n<!-- איסוף עצמי -->\n<div style=\"background-color: #f9f9f9; padding: 22px; border-radius: 8px; margin-bottom: 25px;\">\n<p style=\"font-size: 18px; font-weight: bold; margin-bottom: 6px; margin-top: 0;\">📍 איסוף עצמי - <strong>בתיאום מראש</strong>.</p>\n<p style=\"font-size: 18px; margin-bottom: 25px;\">🗺️ דרך המכבים 58, ראשון לציון.<br><span><strong>מחסן eHouse</strong><br></span>קומה 2 במעלית <span style=\"font-size: 14px;\">(ליד רהיטי הסיטי)</span>.<br></p>\n<a href=\"https://waze.com/ul/hsv8vbnkhq\" style=\"display: inline-block;\" target=\"_blank\"> <img src=\"https://cdn.shopify.com/s/files/1/0771/3210/3998/files/MyWaze_240x240.png?v=1770065332\" alt=\"נווט עם Waze ל-Nero Studio\" style=\"width: 164px; height: 34px; display: block; margin: 0px auto;\"> </a>\n</div>\n<!-- שעות פעילות -->\n<div style=\"color: #666; border-top: 1px solid #eee; padding-top: 16px;\">\n<p style=\"margin: 0; font-size: 18px;\"><span style=\"color: rgb(19, 19, 88);\"><strong>💬 כל פנייה תקבל מענה בהקדם האפשרי!</strong></span></p>\n</div>\n</div>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/185273137267006",
+       "namespace": "global",
+       "key": "title_tag",
+       "type": "string",
+       "value": "צור קשר | NERO STUDIO - תכשיטי גברים פרימיום"
+      },
+      {
+       "id": "gid://shopify/Metafield/185273137299774",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "string",
+       "value": "זקוקים לעזרה? צרו קשר עם NERO Studio - מותג תכשיטי הגברים הפרימיום. ניתן ליצור קשר בוואטסאפ 053-8811791 או להגיע לכתובת דרך המכבים 58, ראשון לציון. שירות מהיר ואישי."
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/119528522046",
+    "handle": "our-story",
+    "title": "הסיפור שלנו",
+    "templateSuffix": "",
+    "isPublished": true,
+    "body": "<div style=\"direction: rtl; text-align: right; max-width: 850px; margin: 0 auto; font-family: 'Assistant', sans-serif; line-height: 1.9; color: #262631; padding: 0 15px;\">\n<!-- כותרות -->\n<h2 style=\"font-family: 'Assistant', sans-serif; text-align: center; color: #000; font-size: 30px; margin-bottom: 10px; font-weight: 800; letter-spacing: -0.5px;\"><span style=\"color: rgb(44, 31, 112);\">הסיפור שמאחורי נרו - <strong>NERO</strong></span></h2>\n<h1 style=\"font-family: 'Assistant', sans-serif; text-align: center; color: #000; font-size: 24px; margin-bottom: 35px; font-weight: bold; letter-spacing: -0.5px;\"><span style=\"color: rgb(110, 117, 77);\">זה יותר מתכשיט לגבר - זו אמירה אישית</span></h1>\n<!-- פסקאות חלק א -->\n<div style=\"margin-bottom: 25px; font-size: 18px; font-family: 'Assistant', sans-serif;\">\n<p style=\"margin-bottom: 15px;\">אנחנו ב-<strong>NERO</strong> מאמינים שכל גבר הוא מיוחד במינו, ושלכל אחד יש סיפור משלו.</p>\n<p style=\"margin-bottom: 15px;\">אצלנו תמצא תכשיט שייתן לך את החופש להרגיש, לבלוט ולשלוט.</p>\n<p style=\"margin-bottom: 15px;\">העיצוב הייחודי של תכשיטי <strong>NERO</strong> יעשה את ההבדל. בוא להראות להם את הביטחון העצמי, הסטייל והאינדיבידואליות שלך.</p>\n</div>\n<!-- סלוגן אמצע -->\n<p style=\"font-family: 'Assistant', sans-serif; text-align: center; font-size: 24px; font-weight: 900; letter-spacing: 2px; margin: 25px 0; color: #000; text-transform: uppercase;\"><span style=\"color: rgb(255, 128, 0);\">LET YOUR STYLE SPEAK</span></p>\n<!-- פסקאות חלק ב -->\n<div style=\"margin-bottom: 35px; font-size: 18px; font-family: 'Assistant', sans-serif;\">\n<p style=\"margin-bottom: 15px;\">לא משנה אם אתה בחור קלאסי או מודרני, יזם הייטק או איש עסקים – אצלנו תמצא בדיוק את התכשיט שמתאים לך.</p>\n<p style=\"margin-bottom: 15px;\"><strong>תכשיט שיגרום לך להרגיש נינוח ואלגנטי</strong> – בין אם סגנון הלבוש שלך הוא קז'ואל, ובין אם אתה בפגישה עסקית, במסיבה, בחתונה או בים.</p>\n<p style=\"margin-bottom: 15px;\">להיות חלק ממשפחת <strong>NERO</strong> זה להעריך עיצוב ייחודי, <strong>איכות ללא פשרות</strong> ושירות יוצא דופן.</p>\n</div>\n<!-- תמונה מותאמת למובייל ודסקטופ -->\n<div style=\"text-align: center; margin-top: 20px;\"><img src=\"https://cdn.shopify.com/s/files/1/0771/3210/3998/files/DSC07684_600x600.jpg?v=1724013509\" alt=\"NERO Jewelry Brand Story\" style=\"width: 100%; max-width: 400px; height: auto; border-radius: 2px; filter: contrast(1.05);\"></div>\n</div>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/185273160401214",
+       "namespace": "global",
+       "key": "title_tag",
+       "type": "string",
+       "value": "הסיפור שלנו | NERO STUDIO - תכשיטי גברים בעיצוב ייחודי"
+      },
+      {
+       "id": "gid://shopify/Metafield/185273160433982",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "string",
+       "value": "גלה את הסיפור של NERO Studio - מותג תכשיטי גברים שמאמין בייחודיות, סטייל וביטחון עצמי. עיצוב נקי ומודרני שמתאים לכל רגע: יומיום, עסקים או אירועים מיוחדים."
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/121016287550",
+    "handle": "returns-exchanges",
+    "title": "החלפות וביטולים",
+    "templateSuffix": "",
+    "isPublished": true,
+    "body": "<div style=\"direction: rtl; text-align: right; max-width: 800px; padding: 26px; margin: 0 auto; font-family: 'Assistant', sans-serif; line-height: 1.9; color: #262631; background-color: #f5f5f5;\">\n<div style=\"margin-bottom: 40px; border-bottom: 1px solid #eee; padding-bottom: 20px;\"></div>\n<div style=\"margin-bottom: 40px;\">\n<h2 style=\"font-size: 20px; color: #000; font-weight: bold; margin-bottom: 15px;\">🔄 החלפות, ביטולים והחזר כספי</h2>\n<span>💰ביטול עסקה, החזרת מוצר או החלפתו יכולים להיעשות תוך תקופה של עד 14 יום ממועד קבלת ההזמנה, בכפוף <a title=\"תנאי השימוש באתר\" href=\"https://nerostudio.co.il/policies/terms-of-service\" target=\"_blank\">להוראות תנאי השימוש באתר</a>.</span>\n</div>\n<div style=\"text-align: center; margin-top: 50px; background-color: #f9f9f9; padding: 30px; border-radius: 8px;\">\n<p style=\"font-size: 18px; font-weight: bold; margin-bottom: 15px;\">זקוקים לעזרה ?</p>\n<a style=\"display: inline-block; padding: 12px 35px; background-color: #25d366; color: #fff; text-decoration: none; font-weight: bold; border-radius: 50px;\" href=\"https://api.whatsapp.com/send?phone=972538811791\" target=\"_blank\">פנייה בוואטסאפ לשירות הלקוחות</a>\n</div>\n</div>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/186186289250622",
+       "namespace": "global",
+       "key": "title_tag",
+       "type": "string",
+       "value": "החלפות, ביטולים ומדיניות החזרים | NERO STUDIO"
+      },
+      {
+       "id": "gid://shopify/Metafield/186186289283390",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "string",
+       "value": "צריכים להחליף מידה או לבטל הזמנה? ב-NERO Studio תוכלו לבצע החלפה או ביטול בקלות תוך 14 ימי עסקים. קראו את המדיניות המלאה שלנו לגבי החזרים כספיים ושינויים בהזמנה."
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/129372750142",
+    "handle": "reviews",
+    "title": "לקוחות מרוצים",
+    "templateSuffix": "reviews",
+    "isPublished": true,
+    "body": "<p style=\"direction: rtl; text-align: center;\"><span style=\"color: rgb(72, 97, 75);\"><strong>אין מחמאה גדולה יותר עבורנו מאשר לראות את היצירות שלנו הופכות לחלק מהחיים שלכם.</strong></span> <br><span style=\"color: rgb(51, 90, 148);\"><strong>תודה שנתתם לנו להיות חלק מהסיפור שלכם.</strong></span><br></p>\n<p style=\"direction: ltr; text-align: center;\"><strong><span style=\"font-size: 0.875rem;\"> Nero Studio ריכזנו עבורכם חוויות של קהילת</span></strong></p>\n<p> </p>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/186186247340350",
+       "namespace": "global",
+       "key": "title_tag",
+       "type": "string",
+       "value": "חוות דעת לקוחות | NERO STUDIO"
+      },
+      {
+       "id": "gid://shopify/Metafield/186186247373118",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "string",
+       "value": "בואו לראות מה הקהילה שלנו אומרת. גלו ביקורות אמיתיות ותמונות של לקוחות Nero Studio. איכות ללא פשרות ועיצוב על-זמני."
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/133680693566",
+    "handle": "bracelet-size-guide",
+    "title": "מדריך מידות - צמידים",
+    "templateSuffix": "",
+    "isPublished": true,
+    "body": "<style>\n  .responsive-bracelet-table {\n    direction: rtl; \n    width: 100%; \n    border-collapse: collapse; \n    background-color: #edfaf1; \n    text-align: right; \n    font-family: system-ui, -apple-system, sans-serif; \n    font-size: 13px;\n    font-weight: bold;\n  }\n\n  .responsive-bracelet-table tbody tr:nth-of-type(1) {\n    background-color: #FCFCFC;\n  }\n  .responsive-bracelet-table tbody tr:nth-of-type(2) {\n    background-color: #FFFFED;\n  }\n\n  @media screen and (max-width: 600px) {\n    .responsive-bracelet-table, \n    .responsive-bracelet-table thead, \n    .responsive-bracelet-table tbody, \n    .responsive-bracelet-table th, \n    .responsive-bracelet-table td, \n    .responsive-bracelet-table tr { \n      display: block; \n      width: 100% !important;\n    }\n    .responsive-bracelet-table thead {\n      display: none; \n    }\n    .responsive-bracelet-table tr {\n      margin-bottom: 15px;\n      border: 1px solid #c2ebd0;\n      border-radius: 6px;\n      padding: 10px;\n    }\n    .responsive-bracelet-table tbody tr:nth-of-type(1) {\n      background-color: #FCFCFC !important;\n    }\n    .responsive-bracelet-table tbody tr:nth-of-type(2) {\n      background-color: #FFFFED !important;\n    }\n    .responsive-bracelet-table td {\n      text-align: right;\n      padding: 6px 8px !important;\n      border: none !important;\n    }\n    .responsive-bracelet-table td:nth-of-type(1):before { content: \"מידת הצמיד: \"; color: #134F16; }\n    .responsive-bracelet-table td:nth-of-type(2):before { content: \"התאמה למבנה גוף: \"; color: #134F16; }\n    .responsive-bracelet-table td:nth-of-type(3):before { content: \"סגנון לבישה: \"; color: #134F16; }\n  }\n</style>\n\n<div style=\"direction: rtl; text-align: right; max-width: 850px; margin: 0 auto; font-family: 'Assistant', sans-serif; line-height: 1.9; color: #262631; border-right: 3px solid #666; padding-right: 20px;\">\n  \n  <h1 style=\"text-align: center; font-size: 26px; color: #000; margin-bottom: 30px; font-weight: 800;\">מדריך מידות: צמידי NERO</h1>\n  \n  <div style=\"margin-bottom: 35px; font-size: 18px; background-color: #f9f9f9; padding: 25px;\">\n    <p style=\"margin: 0;\"><strong>איך תמצאו את המידה המושלמת?</strong><br>מומלץ למדוד את היקף פרק כף היד בעזרת סרט מדידה (או חוט). <br><span style=\"color: #691717; font-weight: bold;\">טיפ חשוב:</span> הוסיפו <strong>1 ס\"מ</strong> להיקף שמדדתם כדי להבטיח שהצמיד יהיה נוח על היד ולא צמוד מדי.</p>\n  </div>\n\n  <div style=\"text-align: center; margin: 40px 0;\">\n    <p style=\"font-size: 18px; font-weight: bold; margin-bottom: 15px;\">ראה תמונה להמחשה:</p>\n    <img style=\"width: 100%; max-width: 500px; height: auto; border-radius: 4px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);\" alt=\"מדריך מידות צמידים לגברים NERO\" src=\"https://cdn.shopify.com/s/files/1/0771/3210/3998/files/Tiger_Eye_Bracelet_6mm_600x600.webp?v=1709126238\">\n  </div>\n\n  <div style=\"margin-top: 40px; border-top: 1px solid #eee; padding-top: 20px; margin-bottom: 25px;\">\n    <div style=\"margin-bottom: 20px;\">\n      <span style=\"font-size: 20px;\">💡</span> <strong style=\"font-size: 18px;\">שיטה נוספת:</strong> <span style=\"font-size: 17px;\">במידה ויש לכם צמיד אחר שיושב עליכם טוב, פשוט מדדו את האורך שלו מקצה לקצה.</span>\n    </div>\n  </div>\n\n  <div style=\"width: 100%; margin-bottom: 2rem;\">\n    <table class=\"responsive-bracelet-table\">\n      <thead>\n        <tr style=\"background-color: #d4f3dd; border-bottom: 2px solid #c2ebd0;\">\n          <th style=\"padding: 12px 10px; width: 25%; text-align: right;\">מידת הצמיד</th>\n          <th style=\"padding: 12px 10px; width: 40%; text-align: right;\">התאמה למבנה גוף</th>\n          <th style=\"padding: 12px 10px; width: 35%; text-align: right;\">סגנון לבישה</th>\n        </tr>\n      </thead>\n      <tbody>\n        <tr style=\"border-bottom: 1px solid #e0f5e8;\">\n          <td style=\"padding: 12px 10px;\">18 ס\"מ</td>\n          <td style=\"padding: 12px 10px;\">פרק יד דק / נערים</td>\n          <td style=\"padding: 12px 10px;\">התאמה צמודה ומדויקת</td>\n        </tr>\n        <tr style=\"border-bottom: 1px solid #e0f5e8;\">\n          <td style=\"padding: 12px 10px;\">20 ס\"מ</td>\n          <td style=\"padding: 12px 10px;\">מבנה גוף ממוצע עד רחב</td>\n          <td style=\"padding: 12px 10px;\">המידה הסטנדרטית והפופולרית</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n  \n  <div style=\"background-color: #DFF7F6; padding: 15px; border-radius: 4px; text-align: center; font-size: 18px; margin-bottom: 25px;\">\n    ✨ <strong>המידה שמתאימה לרוב הגברים היא 20 ס״מ.</strong>\n  </div>\n\n  <div style=\"text-align: center; margin-top: 21px;\">\n    <span style=\"color: rgb(73, 67, 107); background-color: rgb(207, 216, 237); padding: 5px 10px; border-radius: 3px; text-decoration: underline;\">\n      <a href=\"https://nerostudio.co.il/blogs/news/how-to-measure-bracelet-size-men\" title=\"מדריך מידות צמיד לגבר\" rel=\"noopener\" style=\"color: rgb(73, 67, 107); background-color: rgb(207, 216, 237); text-decoration: none;\" target=\"_blank\"><b>איך למדוד מידת צמיד לגבר? המדריך המדויק </b></a>\n    </span>\n  </div>\n\n  <div style=\"text-align: center; margin-top: 22px;\">\n    מתלבטים בין המידות? אנחנו תמיד זמינים לייעוץ בווטסאפ או במייל.\n  </div>\n\n</div>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/185273139396926",
+       "namespace": "global",
+       "key": "title_tag",
+       "type": "string",
+       "value": "מדריך מידות לצמידים | איך לבחור מידה נכונה | NERO STUDIO"
+      },
+      {
+       "id": "gid://shopify/Metafield/185273139429694",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "string",
+       "value": "מדריך מידות לצמידים של NERO Studio - למדוד בצורה נכונה את היקף פרק כף היד, להבין איזו מידה מתאימה לך ולקבל טיפים לבחירת הצמיד המושלם. רוב הלקוחות בוחרים מידה 20 ס״מ."
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/133681479998",
+    "handle": "necklace-size-guide",
+    "title": "מדריך מידות - שרשראות",
+    "templateSuffix": "",
+    "isPublished": true,
+    "body": "<style>\n  .responsive-chain-table {\n    direction: rtl; \n    width: 100%; \n    border-collapse: collapse; \n    background-color: #edfaf1; \n    text-align: right; \n    font-family: system-ui, -apple-system, sans-serif; \n    font-size: 13px;\n    font-weight: bold;\n  }\n\n  .responsive-chain-table tbody tr:nth-of-type(1) {\n    background-color: #FFFFED;\n  }\n  .responsive-chain-table tbody tr:nth-of-type(2) {\n    background-color: #FCFCFC;\n  }\n\n  @media screen and (max-width: 600px) {\n    .responsive-chain-table, \n    .responsive-chain-table thead, \n    .responsive-chain-table tbody, \n    .responsive-chain-table th, \n    .responsive-chain-table td, \n    .responsive-chain-table tr { \n      display: block; \n      width: 100% !important;\n    }\n    .responsive-chain-table thead {\n      display: none; \n    }\n    .responsive-chain-table tr {\n      margin-bottom: 15px;\n      border: 1px solid #c2ebd0;\n      border-radius: 6px;\n      padding: 10px;\n    }\n    .responsive-chain-table tbody tr:nth-of-type(1) {\n      background-color: #FFFFED !important;\n    }\n    .responsive-chain-table tbody tr:nth-of-type(2) {\n      background-color: #FCFCFC !important;\n    }\n    .responsive-chain-table td {\n      text-align: right;\n      padding: 6px 8px !important;\n      border: none !important;\n    }\n    .responsive-chain-table td:nth-of-type(1):before { content: \"אורך השרשרת: \"; color: #134F16; }\n    .responsive-chain-table td:nth-of-type(2):before { content: \"מיקום על הגוף: \"; color: #134F16; }\n    .responsive-chain-table td:nth-of-type(3):before { content: \"למי זה מתאים? \"; color: #134F16; }\n  }\n</style>\n<div style=\"direction: rtl; text-align: right; max-width: 850px; margin: 0 auto; font-family: 'Assistant', sans-serif; line-height: 1.9; color: #262631; border-right: 3px solid #666; padding-right: 20px;\">\n<h1 style=\"text-align: center; font-size: 26px; color: #000; margin-bottom: 30px; font-weight: 800;\">מדריך מידות: שרשראות</h1>\n<div style=\"margin-bottom: 35px; font-size: 18px; background-color: #f9f9f9; padding: 20px;\">\n<p style=\"margin: 0;\"><strong>איך תדעו מה המידה שלכם?</strong><br>אנו ממליצים לדמות את אורך השרשרת בעזרת סרט מדידה או חוט מסביב לצוואר והחזה, כדי שתוכלו לבחור את המידה המתאימה והנוחה ביותר עבורכם.</p>\n</div>\n<div style=\"text-align: center; margin-bottom: 25px;\">\n<p style=\"font-size: 18px; font-weight: bold; margin-bottom: 15px;\">תמונה להמחשת המידות:</p>\n<img src=\"https://cdn.shopify.com/s/files/1/0771/3210/3998/files/necklace_guide.jpg?v=1751968997\" alt=\"מדריך מידות שרשראות לגברים NERO\" style=\"width: 399px; max-width: 700px; height: 399px; border-radius: 4px; box-shadow: rgba(0, 0, 0, 0.08) 0px 4px 12px;\">\n</div>\n<div style=\"text-align: center; margin-bottom: 20px;\">\n<p style=\"font-size: 18px; font-weight: bold; margin-bottom: 15px;\">מצאת את המידה הנכונה?</p>\n</div>\n<div style=\"width: 100%; margin-bottom: 2rem;\">\n<table class=\"responsive-chain-table\">\n<thead>\n<tr style=\"background-color: #d4f3dd; border-bottom: 2px solid #c2ebd0;\">\n<th style=\"padding: 12px 10px; width: 25%; text-align: right;\">אורך השרשרת</th>\n<th style=\"padding: 12px 10px; width: 35%; text-align: right;\">מיקום על הגוף</th>\n<th style=\"padding: 12px 10px; width: 40%; text-align: right;\">למי זה מתאים?</th>\n</tr>\n</thead>\n<tbody>\n<tr style=\"border-bottom: 1px solid #e0f5e8;\">\n<td style=\"padding: 12px 10px;\">55 ס\"מ</td>\n<td style=\"padding: 12px 10px;\">מעט מתחת לעצם הבריח</td>\n<td style=\"padding: 12px 10px;\">המידה הקלאסית. מתאימה לכל יום, עם או בלי תליון.</td>\n</tr>\n<tr style=\"border-bottom: 1px solid #e0f5e8;\">\n<td style=\"padding: 12px 10px;\">60 ס\"מ</td>\n<td style=\"padding: 12px 10px;\">מרכז החזה</td>\n<td style=\"padding: 12px 10px;\">מראה דומיננטי. מעולה לתליונים גדולים או למבנה גוף רחב.</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div style=\"background-color: #e3faf9; padding: 15px; border-radius: 4px; text-align: center; font-size: 18px; margin-bottom: 25px;\">✨ <strong>המידה שמתאימה לרוב הגברים היא 55 ס״מ.</strong>\n</div>\n<div style=\"text-align: center; margin-top: 25px;\"><span style=\"background-color: rgb(207, 216, 237); padding: 5px 10px; border-radius: 3px; text-decoration: underline;\"> <a rel=\"noopener\" style=\"color: #000; text-decoration: none; font-weight: bold;\" title=\"קולקציית שרשראות\" href=\"https://nerostudio.co.il/collections/necklaces\" target=\"_blank\">מעבר לקולקציית השרשראות</a> </span></div>\n<div style=\"text-align: center; margin-top: 30px; font-size: 16px; color: #666; border-top: 1px solid #eee; padding-top: 20px;\">\n<p style=\"margin: 0;\">מתלבטים בין שתי מידות? אנחנו תמיד זמינים לייעוץ בווטסאפ או במייל.</p>\n</div>\n</div>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/185273155617086",
+       "namespace": "global",
+       "key": "title_tag",
+       "type": "string",
+       "value": "מדריך מידות לשרשראות | איך לבחור את אורך השרשרת | NERO STUDIO"
+      },
+      {
+       "id": "gid://shopify/Metafield/185273155649854",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "string",
+       "value": "מדריך מידות לשרשראות של NERO Studio - למדוד בעזרת סרט מדידה או חוט, להבין איך לבחור את אורך השרשרת המושלם, ולראות המחשה חזותית של המידות."
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/147815301438",
+    "handle": "faq",
+    "title": "שאלות ותשובות - תכשיטים",
+    "templateSuffix": "page",
+    "isPublished": true,
+    "body": "<style>\n  .nero-faq-container {\n    direction: rtl;\n    text-align: right;\n    max-width: 800px;\n    margin: 0 auto;\n    font-family: sans-serif;\n    color: #333;\n    padding: 26px;\n    background-color: #FEFEFE;\n  }\n  .nero-header {\n    text-align: center;\n    margin-bottom: 40px;\n  }\n  .nero-header h1 {\n    color: #262631;\n    font-size: 28px;\n  }\n  .nero-faq-container .benefit-grid {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 15px;\n    margin-bottom: 40px;\n  }\n  .nero-faq-container .benefit-item {\n    background: #f9f9f9;\n    padding: 15px;\n    border-radius: 8px;\n    border-right: 4px solid #262631;\n  }\n  .nero-faq-container details {\n    background: #fff;\n    margin-bottom: 10px;\n    border: 1px solid #eee;\n    border-radius: 5px;\n    overflow: hidden;\n  }\n  .nero-faq-container summary {\n    padding: 15px;\n    font-weight: bold;\n    cursor: pointer;\n    list-style: none;\n    background: #fdfdfd;\n    transition: background 0.3s;\n  }\n  .nero-faq-container summary:hover {\n    background: #f5f5f5;\n  }\n  .nero-faq-container .faq-content {\n    padding: 15px;\n    border-top: 1px solid #eee;\n    line-height: 1.8;\n  }\n  .nero-faq-container .highlight-box {\n    background: #fff4f4;\n    padding: 15px;\n    border-radius: 8px;\n    margin: 20px 0;\n    border: 1px dashed #691717;\n  }\n  @media (max-width: 600px) {\n    .nero-faq-container .benefit-grid { grid-template-columns: 1fr; }\n    .nero-faq-container { max-width: 100%; }\n  }\n</style>\n<div class=\"nero-faq-container\">\n<div class=\"nero-header\">\n<h1>ברוכים הבאים למשפחת NERO 👑</h1>\n<p>כל מה שצריך לדעת על הרכישה והשירות שלנו במקום אחד</p>\n</div>\n<div class=\"benefit-grid\">\n<div class=\"benefit-item\">✅ <b>עיצוב פרימיום:</b> מינימליזם מושלם לכל לוק.</div>\n<div class=\"benefit-item\">✅ <b>איכות ללא פשרות:</b> תכשיטים שמלווים אותך לאורך זמן.</div>\n<div class=\"benefit-item\">✅ <b>חווית קנייה:</b> משלוחים מהירים ושירות אישי.</div>\n<div class=\"benefit-item\">✅ <b>אחריות:</b> שנתיים על עמידות במים, ציפוי וגוון התכשיט.</div>\n</div>\n<details>\n<summary>✨ הטבת הצטרפות למועדון הלקוחות (10% הנחה)</summary>\n<div class=\"faq-content\">\n<p>מצטרפים לקהילה שלנו ונהנים מ-10% הנחה לרכישה הראשונה!<br><b>איך זה עובד?</b> נרשמים עם מייל וטלפון &gt;<img src=\"https://cdn.shopify.com/s/files/1/0771/3210/3998/files/qr-code.png?v=1779267516\" alt=\"הצטרפות למשפחת נרו\" width=\"84\" height=\"84\" style=\"float: left;\"> <br>מקבלים קופון אישי למייל &gt; מממשים בקופה.<br><a rel=\"noopener\" href=\"https://hub.flashy.app/lp.html?hash=Nzg5NTo2MzYyMg==\" title=\"הצטרפות למועדון לקוחות\" target=\"_blank\">להרשמה לחצו כאן</a> או סירקו את הקוד.</p>\n</div>\n</details>\n<details>\n<summary>🛒 כיצד מבצעים הזמנה?</summary>\n<div class=\"faq-content\">\n<p>בוחרים את התכשיט, לוחצים על \"<strong>הוסף להזמנה</strong>\"</p>\n<p>וממשיכים לקנייה באתר או לתשלום המאובטח.</p>\n</div>\n</details>\n<details>\n<summary>📐 לא בטוחים לגבי המידה?</summary>\n<div class=\"faq-content\">\n<p><b>👋 מומלץ להיעזר במדריכים שלנו:</b></p>\n<ul>\n<li><a href=\"/pages/necklace-size-guide\" rel=\"noopener\" target=\"_blank\">מדריך מידות שרשראות</a></li>\n<li><a href=\"/pages/bracelet-size-guide\" target=\"_blank\">מדריך מידות צמידים</a></li>\n<li><a href=\"/pages/rings-size-guide\" target=\"_blank\">מדריך מידות טבעות</a></li>\n</ul>\n</div>\n</details>\n<details>\n<summary>🚚 משלוחים: זמני אספקה ואפשרויות</summary>\n<div class=\"faq-content\">\n<p><b>🛵שליח עד הבית:</b> 1-3 ימי עסקים (למעט אזורים מרוחקים: 2-6 ימי עסקים).</p>\n<p>⚡ <b>משלוח פרימיום:</b> במידה וזמין - הזמנה עד 10:00 בבוקר? המשלוח יגיע אליכם עוד היום! <br></p>\n<div style=\"margin-top: 1px;\">🔗 ניתן לצפות <a href=\"https://nerostudio.co.il/pages/%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%99%D7%99%D7%A9%D7%95%D7%91%D7%99%D7%9D-%D7%A0%D7%AA%D7%9E%D7%9B%D7%99%D7%9D-%D7%91%D7%9E%D7%A9%D7%9C%D7%95%D7%97%D7%99-%D7%A4%D7%A8%D7%99%D7%9E%D7%99%D7%95%D7%9D\" title=\"רשימת יישובים נתמכים במשלוחי פרימיום\" rel=\"noopener\" target=\"_blank\">ברשימת היישובים המלאה כאן</a>.</div>\n<br>\n<p>📍 <strong>איסוף עצמי:</strong> <span style=\"text-decoration: underline;\">בתיאום מראש</span> – ללא עלות.</p>\n<p>⏰ <strong>שעות פעילות:</strong> ימים א׳-ה׳, בין השעות 09:00-17:00.<br><br>🗺️ <strong>כתובת:</strong> דרך המכבים 58, ראשון לציון.<br>מחסן eHouse - קומה 2 במעלית, מצד שמאל של הבניין.</p>\n<br>🌐 למידע נוסף יש לעיין <span style=\"text-decoration: underline;\"><a href=\"https://nerostudio.co.il/policies/shipping-policy\" rel=\"noopener\" target=\"_blank\">במדיניות המשלוחים</a></span>.</div>\n</details>\n<details>\n<summary>🎫 בדיקת סטטוס הזמנה ומעקב משלוח</summary>\n<div class=\"faq-content\">\n<p>📦 למעקב אחר משלוח עד הבית, ניתן להתעדכן ישירות מול <a title=\"מעקב משלוחים\" href=\"https://www.zig-zag.co.il/tracking\" target=\"_blank\">חברת השליחויות</a><br></p>\n</div>\n</details>\n<details>\n<summary>💰 מדיניות החלפות, ביטולים והחזר כספי</summary>\n<div class=\"faq-content\">\n<p><span>ביטול עסקה, החזרת מוצר או החלפתו יכולים להיעשות תוך תקופה של <br>עד 14 יום ממועד קבלת ההזמנה בכפוף להוראות חוק הגנת הצרכן.<br><br>🔄 יש לעיין <a title=\"תנאי השימוש באתר\" href=\"https://nerostudio.co.il/policies/terms-of-service\" target=\"_blank\">בתנאי השימוש באתר</a>.</span><br></p>\n</div>\n</details>\n<details>\n<summary>🛡️ מה כוללת האחריות?</summary>\n<div class=\"faq-content\">\n<p><strong>אחריות לשנתיים כוללת:</strong></p>\n<ul>\n<li>\n<strong style=\"font-size: 0.875rem;\">עמידות במים</strong><span style=\"font-size: 0.875rem;\">: הגנה מלאה בתנאי שימוש סבירים ויומיומיים.</span>\n</li>\n<li>\n<strong>עמידות הציפוי:<span> </span></strong>הגנה מפני התקלפות או פגמים בציפוי.</li>\n<li>\n<strong>שמירה על גוון התכשיט</strong>: הגנה מפני דהייה, השחרה או החלדה.</li>\n</ul>\n<p><strong>אחריות טיב המוצר ל-3 חודשים:<br></strong>אחריות ממוקדת לתקופת השימוש הראשונה, המכסה פגמים שמקורם בתהליך הייצור:</p>\n<ul>\n<li>פגמים בחיבורי התכשיט (סוגרים, לולאות, חוליות).</li>\n<li>פגמים בשיבוץ חרוזים, אבנים או אלמנטים עיצוביים.</li>\n<li>כל פגם פנימי אחר בייצור שהתגלה עם תחילת הענידה.<br>\n</li>\n</ul>\n<div>\n<span>🛈 בכפוף ל</span>תנאים והגבלות המופיעים <a href=\"https://nerostudio.co.il/pages/warranty-policy\" rel=\"noopener\" target=\"_blank\">במדיניות האחריות באתר</a>.</div>\n<strong> </strong>\n</div>\n<strong> </strong></details>\n<details>\n<summary>📝 איך ממשים את האחריות?</summary>\n<div class=\"faq-content\">\n<p>יש לשלוח מס' הזמנה ותמונה של התכשיט לצוות שירות הלקוחות. <br><span>🏷️ אנו בוחנים כל פנייה לגופה. לפרטים נוספים עיינו <a href=\"https://nerostudio.co.il/pages/warranty-policy\" rel=\"noopener\" target=\"_blank\">במדיניות האחריות</a>.</span><br></p>\n</div>\n</details>\n<details>\n<summary>🔒 תשלום מאובטח ופרטיות</summary>\n<div class=\"faq-content\">\n<p>הרכישה באתר עומדת בתקני האבטחה המחמירים ביותר (PCI ו-HTTPS). <br>💳 פרטי האשראי שלכם אינם נשמרים באתר ועוברים ישירות לסליקה מאובטחת.</p>\n</div>\n</details>\n<div style=\"text-align: center; margin-top: 40px; padding: 20px; border-top: 1px solid #eee;\">\n<p>צריכים עזרה נוספת? 📱 <a href=\"/pages/contact\">צרו איתנו קשר כאן</a></p>\n</div>\n</div>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/185973338374462",
+       "namespace": "global",
+       "key": "title_tag",
+       "type": "string",
+       "value": "שירות לקוחות, משלוחים ואחריות | NERO STUDIO"
+      },
+      {
+       "id": "gid://shopify/Metafield/186186255466814",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "string",
+       "value": "כל מה שצריך לדעת על הרכישה ב-Nero Studio: מדריך מידות, מדיניות משלוחים מהירים (מהיום להיום!), אחריות לשנתיים ואפשרויות החלפה. אנחנו כאן לכל שאלה."
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/152954831166",
+    "handle": "premium-delivery-areas",
+    "title": "רשימת יישובים נתמכים במשלוחי פרימיום",
+    "templateSuffix": "page",
+    "isPublished": true,
+    "body": "<div style=\"direction: rtl; text-align: right; max-width: 850px; margin: 0 auto; font-family: 'Assistant', sans-serif; line-height: 1.9; color: #262631;\">\n<h1 style=\"text-align: center; font-size: 26px; color: #000; margin-bottom: 20px; font-weight: 800;\">משלוחי פרימיום: מהיום להיום ⚡</h1>\n<div style=\"margin-bottom: 35px; font-size: 18px; background-color: #f0f4f1; padding: 25px; border-right: 4px solid #355f38; border-radius: 4px;\">\n<p style=\"margin: 0;\"><strong>רוצים את התכשיט אצלכם עוד היום?</strong><br>שירות הפרימיום שלנו מאפשר לכם לקבל את ההזמנה ביום העסקים הנוכחי! <br><br>📅 <strong>איך זה עובד?</strong> מזמינים בימים א'-ה' <strong>עד השעה 10:00 בבוקר</strong>, והשליח בדרך אליכם. <br>📍 השירות זמין ביישובים המפורטים מטה בלבד.</p>\n</div>\n<div style=\"border: 1px solid #eee; padding: 30px; border-radius: 8px; background-color: #fff;\">\n<h2 style=\"font-size: 20px; text-align: center; margin-bottom: 25px; color: #000; border-bottom: 1px solid #eee; padding-bottom: 15px;\">רשימת היישובים הנתמכים:</h2>\n<div style=\"font-size: 16px; text-align: justify; color: #444; column-count: 1; line-height: 2.2;\">אביחיל <span style=\"color: #cdbb60;\">♦</span> אבן יהודה <span style=\"color: #cdbb60;\">♦</span> אודים <span style=\"color: #cdbb60;\">♦</span> אופקים <span style=\"color: #cdbb60;\">♦</span> אור יהודה <span style=\"color: #cdbb60;\">♦</span> אור עקיבא <span style=\"color: #cdbb60;\">♦</span> אזור <span style=\"color: #cdbb60;\">♦</span> אחיסמך <span style=\"color: #cdbb60;\">♦</span> אירוס <span style=\"color: #cdbb60;\">♦</span> אלעד <span style=\"color: #cdbb60;\">♦</span> אלפי מנשה <span style=\"color: #cdbb60;\">♦</span> אלישמע <span style=\"color: #cdbb60;\">♦</span> אמונים <span style=\"color: #cdbb60;\">♦</span> ארסוף <span style=\"color: #cdbb60;\">♦</span> אשדוד <span style=\"color: #cdbb60;\">♦</span> אשקלון <span style=\"color: #cdbb60;\">♦</span> באר גנים <span style=\"color: #cdbb60;\">♦</span> באר יעקב <span style=\"color: #cdbb60;\">♦</span> באר שבע <span style=\"color: #cdbb60;\">♦</span> בארות יצחק <span style=\"color: #cdbb60;\">♦</span> בית אלעזרי <span style=\"color: #cdbb60;\">♦</span> בית דגן <span style=\"color: #cdbb60;\">♦</span> בית חנן <span style=\"color: #cdbb60;\">♦</span> בית חנניה <span style=\"color: #cdbb60;\">♦</span> בית יהושע <span style=\"color: #cdbb60;\">♦</span> בית יצחק <span style=\"color: #cdbb60;\">♦</span> בית יצחק שער חפר <span style=\"color: #cdbb60;\">♦</span> בית נחמיה <span style=\"color: #cdbb60;\">♦</span> בית עובד <span style=\"color: #cdbb60;\">♦</span> בית עזרא <span style=\"color: #cdbb60;\">♦</span> בית עריף <span style=\"color: #cdbb60;\">♦</span> בית שאן <span style=\"color: #cdbb60;\">♦</span> בית שמש <span style=\"color: #cdbb60;\">♦</span> בן זכאי <span style=\"color: #cdbb60;\">♦</span> בני ברק <span style=\"color: #cdbb60;\">♦</span> בני דרור <span style=\"color: #cdbb60;\">♦</span> בני עייש <span style=\"color: #cdbb60;\">♦</span> בני עטרות <span style=\"color: #cdbb60;\">♦</span> בנימינה <span style=\"color: #cdbb60;\">♦</span> בצרה <span style=\"color: #cdbb60;\">♦</span> בת ים <span style=\"color: #cdbb60;\">♦</span> גאולים <span style=\"color: #cdbb60;\">♦</span> גאליה <span style=\"color: #cdbb60;\">♦</span> גבעות בר <span style=\"color: #cdbb60;\">♦</span> גבעת ברנר <span style=\"color: #cdbb60;\">♦</span> גבעת חן <span style=\"color: #cdbb60;\">♦</span> גבעת השלושה <span style=\"color: #cdbb60;\">♦</span> גבעת שמואל <span style=\"color: #cdbb60;\">♦</span> גבעתיים <span style=\"color: #cdbb60;\">♦</span> גדרה <span style=\"color: #cdbb60;\">♦</span> גיבתון <span style=\"color: #cdbb60;\">♦</span> גינתון <span style=\"color: #cdbb60;\">♦</span> גליל ים <span style=\"color: #cdbb60;\">♦</span> גלילות <span style=\"color: #cdbb60;\">♦</span> גן חיים <span style=\"color: #cdbb60;\">♦</span> גן יבנה <span style=\"color: #cdbb60;\">♦</span> גני יוחנן <span style=\"color: #cdbb60;\">♦</span> גני עם <span style=\"color: #cdbb60;\">♦</span> גני תקווה <span style=\"color: #cdbb60;\">♦</span> גנות <span style=\"color: #cdbb60;\">♦</span> גנות הדר <span style=\"color: #cdbb60;\">♦</span> געש <span style=\"color: #cdbb60;\">♦</span> גת רימון <span style=\"color: #cdbb60;\">♦</span> דלית אל כרמל <span style=\"color: #cdbb60;\">♦</span> הוד השרון <span style=\"color: #cdbb60;\">♦</span> הרצליה <span style=\"color: #cdbb60;\">♦</span> זיתן <span style=\"color: #cdbb60;\">♦</span> זכרון יעקב <span style=\"color: #cdbb60;\">♦</span> חגור <span style=\"color: #cdbb60;\">♦</span> חדרה <span style=\"color: #cdbb60;\">♦</span> חולון <span style=\"color: #cdbb60;\">♦</span> חורשים <span style=\"color: #cdbb60;\">♦</span> חצור הגלילית <span style=\"color: #cdbb60;\">♦</span> חריש <span style=\"color: #cdbb60;\">♦</span> חיפה <span style=\"color: #cdbb60;\">♦</span> חמד <span style=\"color: #cdbb60;\">♦</span> חצרים <span style=\"color: #cdbb60;\">♦</span> חרות <span style=\"color: #cdbb60;\">♦</span> טבריה <span style=\"color: #cdbb60;\">♦</span> טירה <span style=\"color: #cdbb60;\">♦</span> טירת הכרמל <span style=\"color: #cdbb60;\">♦</span> יבנה <span style=\"color: #cdbb60;\">♦</span> יגור <span style=\"color: #cdbb60;\">♦</span> יהוד <span style=\"color: #cdbb60;\">♦</span> ינוב <span style=\"color: #cdbb60;\">♦</span> יפו <span style=\"color: #cdbb60;\">♦</span> ירושלים <span style=\"color: #cdbb60;\">♦</span> ירקונה <span style=\"color: #cdbb60;\">♦</span> כוכב יאיר <span style=\"color: #cdbb60;\">♦</span> כפר ביל\"ו <span style=\"color: #cdbb60;\">♦</span> כפר הנגיד <span style=\"color: #cdbb60;\">♦</span> כפר חסידים <span style=\"color: #cdbb60;\">♦</span> כפר טרומן <span style=\"color: #cdbb60;\">♦</span> כפר יונה <span style=\"color: #cdbb60;\">♦</span> כפר מל\"ל <span style=\"color: #cdbb60;\">♦</span> כפר מעש <span style=\"color: #cdbb60;\">♦</span> כפר נטר <span style=\"color: #cdbb60;\">♦</span> כפר סבא <span style=\"color: #cdbb60;\">♦</span> כפר סירקין <span style=\"color: #cdbb60;\">♦</span> כפר שמריהו <span style=\"color: #cdbb60;\">♦</span> כרמיאל <span style=\"color: #cdbb60;\">♦</span> כרכור <span style=\"color: #cdbb60;\">♦</span> להבים <span style=\"color: #cdbb60;\">♦</span> לוד <span style=\"color: #cdbb60;\">♦</span> מגשימים <span style=\"color: #cdbb60;\">♦</span> מגדל העמק <span style=\"color: #cdbb60;\">♦</span> מודיעין <span style=\"color: #cdbb60;\">♦</span> מזור <span style=\"color: #cdbb60;\">♦</span> מזכרת בתיה <span style=\"color: #cdbb60;\">♦</span> מיתר <span style=\"color: #cdbb60;\">♦</span> מכבים רעות <span style=\"color: #cdbb60;\">♦</span> מעגן מיכאל <span style=\"color: #cdbb60;\">♦</span> מעלות תרשיחא <span style=\"color: #cdbb60;\">♦</span> מקווה ישראל <span style=\"color: #cdbb60;\">♦</span> משמר השבעה <span style=\"color: #cdbb60;\">♦</span> מתן <span style=\"color: #cdbb60;\">♦</span> נהריה <span style=\"color: #cdbb60;\">♦</span> נווה ימין <span style=\"color: #cdbb60;\">♦</span> נווה ירק <span style=\"color: #cdbb60;\">♦</span> נוף הגליל <span style=\"color: #cdbb60;\">♦</span> נופך <span style=\"color: #cdbb60;\">♦</span> נורדיה <span style=\"color: #cdbb60;\">♦</span> נחלים <span style=\"color: #cdbb60;\">♦</span> נטעים <span style=\"color: #cdbb60;\">♦</span> ניצן <span style=\"color: #cdbb60;\">♦</span> ניצן ב <span style=\"color: #cdbb60;\">♦</span> ניצנים <span style=\"color: #cdbb60;\">♦</span> ניר צבי <span style=\"color: #cdbb60;\">♦</span> נירית <span style=\"color: #cdbb60;\">♦</span> נס ציונה <span style=\"color: #cdbb60;\">♦</span> נצרת <span style=\"color: #cdbb60;\">♦</span> נתיבות <span style=\"color: #cdbb60;\">♦</span> נשר <span style=\"color: #cdbb60;\">♦</span> נתניה <span style=\"color: #cdbb60;\">♦</span> סביון <span style=\"color: #cdbb60;\">♦</span> עדנים <span style=\"color: #cdbb60;\">♦</span> עוספיא <span style=\"color: #cdbb60;\">♦</span> עכו <span style=\"color: #cdbb60;\">♦</span> עומר <span style=\"color: #cdbb60;\">♦</span> עין ורד <span style=\"color: #cdbb60;\">♦</span> עין שריד <span style=\"color: #cdbb60;\">♦</span> עינת <span style=\"color: #cdbb60;\">♦</span> עיינות <span style=\"color: #cdbb60;\">♦</span> עפולה <span style=\"color: #cdbb60;\">♦</span> עתלית <span style=\"color: #cdbb60;\">♦</span> פרדס חנה <span style=\"color: #cdbb60;\">♦</span> פרדסיה <span style=\"color: #cdbb60;\">♦</span> פתח תקווה <span style=\"color: #cdbb60;\">♦</span> צופית <span style=\"color: #cdbb60;\">♦</span> צור משה <span style=\"color: #cdbb60;\">♦</span> צורן <span style=\"color: #cdbb60;\">♦</span> צור יצחק <span style=\"color: #cdbb60;\">♦</span> צפת <span style=\"color: #cdbb60;\">♦</span> קדימה <span style=\"color: #cdbb60;\">♦</span> קדרון <span style=\"color: #cdbb60;\">♦</span> קיסריה <span style=\"color: #cdbb60;\">♦</span> קרית אונו <span style=\"color: #cdbb60;\">♦</span> קרית אתא <span style=\"color: #cdbb60;\">♦</span> קרית ביאליק <span style=\"color: #cdbb60;\">♦</span> קרית גת <span style=\"color: #cdbb60;\">♦</span> קרית טבעון <span style=\"color: #cdbb60;\">♦</span> קרית ים <span style=\"color: #cdbb60;\">♦</span> קרית מוצקין <span style=\"color: #cdbb60;\">♦</span> קרית מלאכי <span style=\"color: #cdbb60;\">♦</span> קרית עקרון <span style=\"color: #cdbb60;\">♦</span> ראש העין <span style=\"color: #cdbb60;\">♦</span> ראש פינה <span style=\"color: #cdbb60;\">♦</span> ראשון לציון <span style=\"color: #cdbb60;\">♦</span> רחובות <span style=\"color: #cdbb60;\">♦</span> רינתיה <span style=\"color: #cdbb60;\">♦</span> רכסים <span style=\"color: #cdbb60;\">♦</span> רמלה <span style=\"color: #cdbb60;\">♦</span> רמת אפעל <span style=\"color: #cdbb60;\">♦</span> רמת גן <span style=\"color: #cdbb60;\">♦</span> רמת השרון <span style=\"color: #cdbb60;\">♦</span> רמת ישי <span style=\"color: #cdbb60;\">♦</span> רמות השבים <span style=\"color: #cdbb60;\">♦</span> רעננה <span style=\"color: #cdbb60;\">♦</span> רשפון <span style=\"color: #cdbb60;\">♦</span> שדה עוזיהו <span style=\"color: #cdbb60;\">♦</span> שדות ים <span style=\"color: #cdbb60;\">♦</span> שדרות <span style=\"color: #cdbb60;\">♦</span> שוהם <span style=\"color: #cdbb60;\">♦</span> שלומי <span style=\"color: #cdbb60;\">♦</span> שפיים <span style=\"color: #cdbb60;\">♦</span> שתולים <span style=\"color: #cdbb60;\">♦</span> תל אביב <span style=\"color: #cdbb60;\">♦</span> תל יצחק <span style=\"color: #cdbb60;\">♦</span> תל מונד</div>\n</div>\n<div style=\"text-align: center; margin-top: 40px; font-size: 16px; color: #666;\">\n<p>היישוב שלכם לא ברשימה? אל דאגה, משלוח רגיל מגיע לכל חלקי הארץ תוך 1-3 ימי עסקים בלבד! 🚚</p>\n</div>\n</div>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/185273154371902",
+       "namespace": "global",
+       "key": "title_tag",
+       "type": "string",
+       "value": "משלוחי פרימיום - רשימת יישובים נתמכים | NERO STUDIO"
+      },
+      {
+       "id": "gid://shopify/Metafield/185273154404670",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "string",
+       "value": "משלוחי פרימיום של NERO Studio זמינים בעשרות יישובים ברחבי הארץ, כולל תל אביב, ראשון לציון, רמת גן, נתניה, מודיעין, אשדוד ועוד. בדקו האם היישוב שלכם נתמך ומשלוח מהיר יגיע עד הדלת."
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/157724148030",
+    "handle": "sitemap",
+    "title": "מפתר האתר",
+    "templateSuffix": "html-sitemap",
+    "isPublished": true,
+    "body": "",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/185971208782142",
+       "namespace": "global",
+       "key": "title_tag",
+       "type": "string",
+       "value": "מפת האתר"
+      },
+      {
+       "id": "gid://shopify/Metafield/185976416960830",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "string",
+       "value": "מפת האתר Nero Studio"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/158707810622",
+    "handle": "סוגי-תכשיטים",
+    "title": "סוגי תכשיטים",
+    "templateSuffix": "jewelry-types",
+    "isPublished": true,
+    "body": "<h2 style=\"text-align: center;\"><br></h2>\n<h2 style=\"text-align: center;\">סוגי תכשיטים</h2>\n<table style=\"width: 100%; height: 19.5972px;\" width=\"100%\">\n<tbody>\n<tr style=\"height: 19.5972px;\">\n<td style=\"width: 32.8647%; text-align: center; height: 19.5972px;\"><a href=\"https://nerostudio.co.il/collections/rings\"><strong>טבעות</strong></a></td>\n<td style=\"width: 32.8647%; text-align: center; height: 19.5972px;\"><a href=\"https://nerostudio.co.il/collections/bracelets\"><strong>צמידים</strong></a></td>\n<td style=\"width: 33.5677%; text-align: center; height: 19.5972px;\"><a href=\"https://nerostudio.co.il/collections/necklaces\"><strong>שרשראות</strong></a></td>\n</tr>\n</tbody>\n</table>",
+    "metafields": {
+     "nodes": []
+    }
+   },
+   {
+    "id": "gid://shopify/Page/159336333630",
+    "handle": "family",
+    "title": "הצטרפות למשפחה",
+    "templateSuffix": "Default page",
+    "isPublished": false,
+    "body": "<style>\n  .nero-club { direction: rtl; font-family: inherit; color: #0a0a0a; max-width: 1100px; margin: 0 auto; padding: 40px 24px 80px; }\n  .nero-club * { box-sizing: border-box; }\n\n  /* Hide radio inputs */\n  .nero-tab-input { position: absolute; opacity: 0; pointer-events: none; }\n\n  /* Tabs */\n  .nero-tabs { display: flex; justify-content: center; gap: 56px; padding: 0 0 20px; margin-bottom: 80px; border-bottom: 1px solid #ececec; flex-wrap: wrap; }\n  .nero-tabs label { position: relative; color: #777; font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; padding-bottom: 22px; margin-bottom: -21px; cursor: pointer; font-family: inherit; transition: color 0.3s; }\n  .nero-tabs label::after { content: ''; position: absolute; right: 0; left: 0; bottom: 0; height: 1px; background: #0a0a0a; transform: scaleX(0); transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1); }\n  .nero-tabs label:hover { color: #0a0a0a; }\n\n  /* Active tab styles (driven by radio :checked) */\n  #nero-tab-join:checked ~ .nero-tabs label[for=\"nero-tab-join\"],\n  #nero-tab-faq:checked ~ .nero-tabs label[for=\"nero-tab-faq\"] { color: #0a0a0a; }\n  #nero-tab-join:checked ~ .nero-tabs label[for=\"nero-tab-join\"]::after,\n  #nero-tab-faq:checked ~ .nero-tabs label[for=\"nero-tab-faq\"]::after { transform: scaleX(1); }\n\n  /* Panels - hidden by default */\n  .nero-panel { display: none; }\n  #nero-tab-join:checked ~ .nero-panel-join { display: block; }\n  #nero-tab-faq:checked ~ .nero-panel-faq { display: block !important; }\n\n  /* Hero */\n  .nero-hero { text-align: center; padding: 32px 0 88px; }\n  .nero-eyebrow { display: inline-block; font-size: 11px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #777; margin-bottom: 24px; }\n  .nero-hero h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 600; margin: 0 0 24px; letter-spacing: -0.015em; line-height: 1.15; }\n  .nero-hero p { font-size: 15px; color: #555; max-width: 580px; margin: 0 auto 44px; line-height: 1.75; }\n\n  .nero-buttons { display: flex; flex-direction: column; gap: 12px; max-width: 380px; margin: 0 auto; }\n  .nero-btn { display: block; width: 100%; padding: 16px 32px; font-size: 15px; font-weight: 500; text-decoration: none; border: 1px solid #0a0a0a; border-radius: 6px; cursor: pointer; font-family: inherit; text-align: center; }\n  .nero-btn-primary { background: #0a0a0a; color: #fff; }\n  .nero-btn-outline { background: transparent; color: #0a0a0a; }\n\n  /* How it works */\n  .nero-how { border-top: 1px solid #ececec; padding-top: 80px; }\n  .nero-how-head { text-align: center; margin-bottom: 72px; }\n  .nero-how-head h2 { font-size: clamp(26px, 3.8vw, 36px); font-weight: 600; margin: 0; letter-spacing: -0.01em; }\n\n  .nero-steps { max-width: 720px; margin: 0 auto; }\n  .nero-step { display: flex; align-items: flex-start; gap: 32px; padding: 32px 0; border-bottom: 1px solid #ececec; transition: background 0.3s; }\n  .nero-step:last-child { border-bottom: none; }\n  .nero-step:hover { background: #fafafa; }\n  .nero-step-num { flex-shrink: 0; font-size: 56px; font-weight: 300; line-height: 1; color: #0a0a0a; min-width: 60px; font-family: Georgia, 'Times New Roman', serif; font-style: italic; }\n  .nero-step-body { flex: 1; padding-top: 8px; }\n  .nero-step h3 { font-size: 18px; font-weight: 600; margin: 0 0 8px; letter-spacing: -0.005em; }\n  .nero-step p { font-size: 14px; color: #555; line-height: 1.7; margin: 0; }\n\n  /* FAQ */\n  .nero-faq { max-width: 720px; margin: 0 auto; padding-top: 24px; display: block !important; width: 100% !important; }\n  .nero-faq-head { text-align: center; margin-bottom: 48px; }\n  .nero-faq-head h2 { font-size: clamp(26px, 3.8vw, 36px); font-weight: 600; margin: 0; letter-spacing: -0.01em; }\n  .nero-faq-item { border-bottom: 1px solid #ececec; display: block !important; width: 100% !important; clear: both; }\n  .nero-faq-item:first-child { border-top: 1px solid #ececec; }\n  .nero-faq-item summary { list-style: none; cursor: pointer; padding: 24px 0; display: flex !important; justify-content: space-between !important; align-items: center !important; gap: 20px; font-size: 16px; font-weight: 500; width: 100% !important; }\n  .nero-faq-item summary::-webkit-details-marker { display: none; }\n  .nero-faq-item summary::after { content: '+'; font-size: 22px; font-weight: 300; transition: transform 0.3s; flex-shrink: 0; }\n  .nero-faq-item[open] summary::after { transform: rotate(45deg); }\n  .nero-faq-answer { padding: 0 0 24px; font-size: 14px; color: #555; line-height: 1.8; width: 100% !important; display: block !important; }\n\n  @media (max-width: 640px) {\n    .nero-tabs { gap: 28px; }\n    .nero-tabs label { font-size: 11px; letter-spacing: 0.14em; }\n    .nero-step { gap: 20px; padding: 24px 0; }\n    .nero-step-num { font-size: 42px; min-width: 44px; }\n    .nero-buttons { flex-direction: column; width: 100%; }\n    .nero-btn { width: 100%; }\n  }\n</style>\n<div class=\"nero-club\">\n<input type=\"radio\" name=\"nero-tab\" id=\"nero-tab-join\" class=\"nero-tab-input\" checked> <input type=\"radio\" name=\"nero-tab\" id=\"nero-tab-faq\" class=\"nero-tab-input\"><nav class=\"nero-tabs\"><label for=\"nero-tab-join\">התחברות</label> <label for=\"nero-tab-faq\">שאלות ותשובות</label></nav>\n<div class=\"nero-panel nero-panel-join\">\n<section class=\"nero-hero\"><span class=\"nero-eyebrow\">Members Only</span>\n<h1>המועדון של Nero</h1>\n<p>כל קנייה צוברת לך נקודות. כל נקודה שווה ₪0.10 חזרה לחשבון שלך. פשוט, שקוף, בלי תנאים נסתרים.</p>\n<div class=\"nero-buttons\">\n<a href=\"/account/login\" class=\"nero-btn nero-btn-primary\">אני כבר חבר</a> <a href=\"/account/register\" class=\"nero-btn nero-btn-outline\">הצטרפות למועדון</a>\n</div>\n</section>\n<section class=\"nero-how\">\n<div class=\"nero-how-head\">\n<h2>איך עובד המועדון שלנו?</h2>\n</div>\n<div class=\"nero-steps\">\n<div class=\"nero-step\">\n<div class=\"nero-step-num\">01</div>\n<div class=\"nero-step-body\">\n<h3>צור חשבון</h3>\n<p>הרשמה מהירה עם מספר טלפון. תקבל 100 נקודות מתנה ברגע ההצטרפות.</p>\n</div>\n</div>\n<div class=\"nero-step\">\n<div class=\"nero-step-num\">02</div>\n<div class=\"nero-step-body\">\n<h3>צבור נקודות</h3>\n<p>1 נקודה על כל ₪1 שאתה מוציא. בנוסף — 250 נקודות מתנה ביום ההולדת שלך, ועוד 50 נקודות על כל שיתוף של Nero בסטורי.</p>\n</div>\n</div>\n<div class=\"nero-step\">\n<div class=\"nero-step-num\">03</div>\n<div class=\"nero-step-body\">\n<h3>תהנה מההטבות</h3>\n<p>כל 100 נקודות = ₪10 הנחה בקנייה הבאה. הנקודות מתעדכנות אוטומטית בחשבון שלך — בלי קודים, בלי טפסים.</p>\n</div>\n</div>\n</div>\n</section>\n</div>\n<div class=\"nero-panel nero-panel-faq\">\n<section class=\"nero-faq\">\n<div class=\"nero-faq-head\">\n<h2>שאלות ותשובות</h2>\n</div>\n<details class=\"nero-faq-item\">\n<summary>איך מצטרפים למועדון?</summary>\n<div class=\"nero-faq-answer\">פשוט יוצרים חשבון באתר עם מספר טלפון. ההצטרפות חינמית, ואתם מקבלים 100 נקודות מתנה ברגע ההרשמה.</div>\n</details>\n<details class=\"nero-faq-item\">\n<summary>כמה שווה כל נקודה?</summary>\n<div class=\"nero-faq-answer\">כל נקודה שווה ₪0.10. כלומר 100 נקודות = ₪10 הנחה, 500 נקודות = ₪50 הנחה, וכן הלאה.</div>\n</details>\n<details class=\"nero-faq-item\">\n<summary>איך צוברים נקודות?</summary>\n<div class=\"nero-faq-answer\">1 נקודה על כל ₪1 שאתם מוציאים באתר. בנוסף: 100 נקודות מתנה בהצטרפות, 250 נקודות ביום ההולדת, ו-50 נקודות על כל שיתוף של Nero בסטורי.</div>\n</details>\n<details class=\"nero-faq-item\">\n<summary>איך ממשים את הנקודות?</summary>\n<div class=\"nero-faq-answer\">הנקודות מתעדכנות אוטומטית בחשבון שלכם, ואפשר להמיר אותן להנחה בעמוד התשלום. בלי קודים, בלי טפסים.</div>\n</details>\n<details class=\"nero-faq-item\">\n<summary>האם הנקודות פגות?</summary>\n<div class=\"nero-faq-answer\">הנקודות תקפות כל עוד החשבון שלכם פעיל. חשבון נחשב פעיל כל עוד הייתה פעילות — קנייה, ביקורת, או כל אינטראקציה אחרת — ב-18 החודשים האחרונים.</div>\n</details>\n<details class=\"nero-faq-item\">\n<summary>מה קורה אם החזרתי מוצר?</summary>\n<div class=\"nero-faq-answer\">הנקודות שנצברו מאותה הזמנה יוסרו מהיתרה. אם השתמשתם בנקודות בקנייה שהוחזרה, הן יחזרו לחשבון שלכם במלואן.</div>\n</details>\n</section>\n</div>\n</div>",
+    "metafields": {
+     "nodes": []
+    }
+   },
+   {
+    "id": "gid://shopify/Page/160250954046",
+    "handle": "rings-size-guide",
+    "title": "מדריך מידות - טבעות",
+    "templateSuffix": "",
+    "isPublished": true,
+    "body": "<style>\n  .responsive-ring-table {\n    direction: rtl; \n    width: 100%; \n    border-collapse: collapse; \n    background-color: #edfaf1; \n    text-align: right; \n    font-family: system-ui, -apple-system, sans-serif; \n    font-size: 13px;\n    font-weight: bold;\n  }\n\n  .responsive-ring-table tbody tr:nth-of-type(1) {\n    background-color: #FCFCFC;\n  }\n  .responsive-ring-table tbody tr:nth-of-type(2) {\n    background-color: #FFFFED;\n  }\n  .responsive-ring-table tbody tr:nth-of-type(3) {\n    background-color: #FCFCFC;\n  }\n\n  @media screen and (max-width: 600px) {\n    .responsive-ring-table, \n    .responsive-ring-table thead, \n    .responsive-ring-table tbody, \n    .responsive-ring-table th, \n    .responsive-ring-table td, \n    .responsive-ring-table tr { \n      display: block; \n      width: 100% !important;\n    }\n    .responsive-ring-table thead {\n      display: none; \n    }\n    .responsive-ring-table tr {\n      margin-bottom: 15px;\n      border: 1px solid #c2ebd0;\n      border-radius: 6px;\n      padding: 10px;\n    }\n    .responsive-ring-table tbody tr:nth-of-type(1) {\n      background-color: #FCFCFC !important;\n    }\n    .responsive-ring-table tbody tr:nth-of-type(2) {\n      background-color: #FFFFED !important;\n    }\n    .responsive-ring-table tbody tr:nth-of-type(3) {\n      background-color: #FCFCFC !important;\n    }\n    .responsive-ring-table td {\n      text-align: right;\n      padding: 6px 8px !important;\n      border: none !important;\n    }\n    .responsive-ring-table td:nth-of-type(1):before { content: \"מידה (US): \"; color: #134F16; }\n    .responsive-ring-table td:nth-of-type(2):before { content: \"קוטר פנימי: \"; color: #134F16; }\n    .responsive-ring-table td:nth-of-type(3):before { content: \"היקף האצבע: \"; color: #134F16; }\n    .responsive-ring-table td:nth-of-type(4):before { content: \"פרופיל: \"; color: #134F16; }\n  }\n</style>\n<div style=\"direction: rtl; text-align: right; max-width: 850px; margin: 0 auto; font-family: 'Assistant', sans-serif; line-height: 1.9; color: #262631; border-right: 3px solid #666; padding-right: 20px;\">\n<h1 style=\"text-align: center; font-size: 26px; color: #000; margin-bottom: 30px; font-weight: 800;\">מדריך מידות: טבעות</h1>\n<div style=\"margin-bottom: 35px; font-size: 18px; background-color: #f9f9f9; padding: 20px;\">\n<p style=\"margin: 0;\"><strong>איך תדעו מה המידה שלכם?</strong><br>קניית טבעת אונליין היא פשוטה ונוחה, אבל כדי שהטבעת תשב עליך בול – חשוב לבחור את המידה הנכונה. </p>\n<br>\n<h5>\n<strong>טבלת מידות: 9, 10, 11 (מידות US)</strong>\n</h5>\n<p style=\"text-align: right;\">נהוג להשתמש במידות אמריקאיות (US). הטבלה הבאה מציגה את ההתאמה בין מספר המידה לבין הקוטר הפנימי וההיקף של האצבע במילימטרים (מ\"מ).<img width=\"404\" alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0771/3210/3998/files/Ring-Size.jpg?v=1780939602\" height=\"90%\" style=\"display: block; margin-left: auto; margin-right: auto;\"><strong>מצאת את המידה הנכונה?</strong></p>\n<div style=\"width: 100%; margin-bottom: 2rem;\">\n<table class=\"responsive-ring-table\">\n<thead>\n<tr style=\"background-color: #d4f3dd; border-bottom: 2px solid #c2ebd0;\">\n<th style=\"padding: 12px 10px; width: 15%; text-align: right;\">מידה (US)</th>\n<th style=\"padding: 12px 10px; width: 20%; text-align: right;\">קוטר פנימי</th>\n<th style=\"padding: 12px 10px; width: 20%; text-align: right;\">היקף האצבע</th>\n<th style=\"padding: 12px 10px; width: 45%; text-align: right;\">פרופיל נפוץ לגברים</th>\n</tr>\n</thead>\n<tbody>\n<tr style=\"border-bottom: 1px solid #e0f5e8;\">\n<td style=\"padding: 12px 10px;\">9</td>\n<td style=\"padding: 12px 10px;\">19.0 מ\"מ</td>\n<td style=\"padding: 12px 10px;\">59.5 מ\"מ</td>\n<td style=\"padding: 12px 10px;\">מתאים לרוב לאצבע קמיצה (האצבע של הטבעת) או לידיים רזות/ממוצעות.</td>\n</tr>\n<tr style=\"border-bottom: 1px solid #e0f5e8;\">\n<td style=\"padding: 12px 10px;\">10</td>\n<td style=\"padding: 12px 10px;\">19.8 מ\"מ</td>\n<td style=\"padding: 12px 10px;\">62.1 מ\"מ</td>\n<td style=\"padding: 12px 10px;\">המידה הגברית הנפוצה ביותר. מתאימה לרוב לקמיצה או לאמה בידיים ממוצעות.</td>\n</tr>\n<tr style=\"border-bottom: 1px solid #e0f5e8;\">\n<td style=\"padding: 12px 10px;\">11</td>\n<td style=\"padding: 12px 10px;\">20.6 מ\"מ</td>\n<td style=\"padding: 12px 10px;\">64.6 מ\"מ</td>\n<td style=\"padding: 12px 10px;\">מידה גדולה יותר. מתאימה לגברים בעלי מבנה גוף רחב, או לענידה על האצבע המורה/אמה.</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div style=\"background-color: #f0faf9; padding: 15px; border-radius: 4px; text-align: center; font-size: 16px; margin-bottom: 25px;\">\n<p style=\"text-align: right;\"><span>💡 <strong>טיפים חשובים למדידה מנצחת:</strong></span></p>\n<ul>\n<li style=\"text-align: right; margin-top: 15px;\">\n<b>מדידת טבעת קיימת:</b> הדרך הבטוחה ביותר היא לקחת טבעת שיושבת לך טוב ולמדוד את הקוטר הפנימי שלה (מקצה לקצה מבפנים) בעזרת סרגל או קליבר. לדוגמה: אם הקוטר הפנימי שיצא לך הוא כמעט 2 ס\"מ (מדויק: 19.8 מ\"מ) – המידה שלך לאותה אצבע היא <strong>10</strong>.</li>\n<li style=\"text-align: right; margin-top: 15px;\">\n<b>מדידת האצבע:</b> אין טבעת בבית? כרכו חוט או רצועת נייר סביב בסיס האצבע, סמנו את נקודת המפגש ומדדו את האורך בסרגל – זה היקף האצבע. השוו את התוצאה לעמודת \"היקף האצבע\" בטבלה.</li>\n<li style=\"text-align: right; margin-top: 15px;\">\n<b>מתי למדוד?</b> אצבעות נוטות להתרחב בחום ולהתכווץ בקור. לכן, מומלץ למדוד את האצבע בשעות הערב, כשהגוף חם, לא בבוקר מיד כשמתעוררים או בחדר קר.</li>\n<li style=\"text-align: right; margin-top: 15px;\">\n<b>מתלבט בין מידות?</b> אם מדדת והתוצאה יצאה בדיוק באמצע (לדוגמה: היקף של 61 מ\"מ, שזה בין מידה 9 למידה 10), ההמלצה היא <b>לעגל כלפי מעלה</b> למידה הבאה (במקרה זה – מידה <strong>10</strong>) כדי להבטיח נוחות מקסימלית ביומיום.</li>\n<li style=\"text-align: right; margin-top: 15px;\">\n<b>טבעת רחבה?</b> בטבעות ברוחב 6 מ\"מ ומעלה מומלץ לעלות חצי מידה עד מידה, כי טבעת רחבה יושבת צמוד יותר על האצבע.</li>\n</ul>\n</div>\n<div style=\"margin-top: 20px; text-align: center;\"><span style=\"text-decoration: underline; background-color: rgb(207, 216, 237); padding: 5px 10px; border-radius: 3px;\"><a href=\"https://nerostudio.co.il/blogs/news/how-to-measure-ring-size-men\" title=\"מדריך מדידת טבעת לגבר\" style=\"background-color: rgb(207, 216, 237); color: #000; text-decoration: none;\" rel=\"noopener\" target=\"_blank\">איך למדוד מידת טבעת לגבר? המדריך המדויק</a> </span></div>\n<div style=\"text-align: center; margin-top: 30px; font-size: 16px; color: #666; border-top: 1px solid #eee; padding-top: 20px;\">\n<p style=\"margin: 0;\">מתלבטים בין המידות? אנחנו תמיד זמינים לייעוץ בווטסאפ או במייל.</p>\n</div>\n</div>\n</div>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/188892272820542",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "string",
+       "value": "מדריך מידות לשרשראות של NERO Studio - למדוד בעזרת סרט מדידה או חוט, להבין איך לבחור את אורך השרשרת המושלם, ולראות המחשה חזותית של המידות."
+      },
+      {
+       "id": "gid://shopify/Metafield/188892272853310",
+       "namespace": "global",
+       "key": "title_tag",
+       "type": "string",
+       "value": "מדריך מידות לשרשראות | איך לבחור את אורך השרשרת | NERO STUDIO"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/160613794110",
+    "handle": "sale-terms",
+    "title": "תקנון מבצעים באתר",
+    "templateSuffix": "page",
+    "isPublished": true,
+    "body": "<div dir=\"rtl\" style=\"font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #ffffff; color: #222222; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; font-size: 14.5px; box-sizing: border-box; text-align: right;\">\n<!-- כותרת ראשית -->\n<div style=\"border-bottom: 2px solid #111111; padding-bottom: 15px; margin-bottom: 25px; text-align: center; box-sizing: border-box;\">\n<h1 style=\"font-size: 26px; color: #111111; margin: 0 0 5px 0; font-weight: bold; box-sizing: border-box;\"><br></h1>\n<h1 style=\"font-size: 26px; color: #111111; margin: 0 0 5px 0; font-weight: bold; box-sizing: border-box;\">תקנון מבצעים באתר Nero Studio</h1>\n</div>\n<!-- סעיף 1 -->\n<div style=\"margin-bottom: 20px; box-sizing: border-box;\">\n<h2 style=\"font-size: 16px; color: #111111; margin: 0 0 10px 0; font-weight: bold; box-sizing: border-box;\">1. עורכת המבצע</h2>\n<p style=\"margin: 0; box-sizing: border-box;\">עורכת המבצע הינה חברת באז טיים בע\"מ (להלן: \"החברה\").</p>\n</div>\n<!-- סעיף 2 -->\n<div style=\"margin-bottom: 20px; box-sizing: border-box;\">\n<h2 style=\"font-size: 16px; color: #111111; margin: 0 0 10px 0; font-weight: bold; box-sizing: border-box;\">2. תקופת המבצע</h2>\n<p style=\"margin: 0 0 5px 0; box-sizing: border-box;\">2.1. המבצע יתקיים החל מיום 01.12.2026 בשעה 12:00 ועד לסיום המבצע ביום 31.12.2026, ובמהלכה יתקיימו מבצעים מתחלפים בהתאם לפרסומי החברה באתר..</p>\n<p style=\"margin: 0; box-sizing: border-box;\">2.2. המבצע חל על רכישות באתר האינטרנט של Nero Studio בלבד: www.NeroStudio.co.il.</p>\n</div>\n<!-- סעיף 3 -->\n<div style=\"margin-bottom: 20px; box-sizing: border-box;\">\n<h2 style=\"font-size: 16px; color: #111111; margin: 0 0 10px 0; font-weight: bold; box-sizing: border-box;\">3. תנאי המבצע ומלאי</h2>\n<p style=\"margin: 0 0 5px 0; box-sizing: border-box;\">3.1. המבצע חל על כל התכשיטים המוצעים למכירה באתר.</p>\n<p style=\"margin: 0 0 5px 0; box-sizing: border-box;\">3.2. מבצע נוכחי:  סוף שנה - קונים 2 תכשיטים, השלישי מתנה (הזול מבין השלושה).</p>\n<p style=\"margin: 0 0 5px 0; box-sizing: border-box;\">3.3. מבצעים שהסתיימו:</p>\n<ul>\n<li style=\"box-sizing: border-box;\">מבצע חנוכה - פריט שני ב-60% הנחה (הזול מבין השניים).</li>\n<li style=\"box-sizing: border-box;\">מבצע תכשיט מתנה לבחירה ממגוון תכשיטים בקניית 2 פריטים ומעלה.</li>\n<li style=\"box-sizing: border-box;\">Black Friday  (בלאק פרידיי)  35% הנחה על כל האתר. </li>\n<li style=\"box-sizing: border-box;\">ברכישת 3 תכשיטים ומעלה באותה הזמנה, יקבל הלקוח הנחה של 50% על התכשיט השלישי.</li>\n<li style=\"box-sizing: border-box;\">שופינג IL - מבצע 2+1 הזול מבניהם על כל האתר.</li>\n</ul>\n<p style=\"margin: 0 0 5px 0; box-sizing: border-box;\">3.4. מלאי המבצע: החברה מתחייבת להקצות למבצע מלאי כולל של לפחות 100 פריטי תכשיטים.</p>\n<p style=\"margin: 0 0 5px 0; box-sizing: border-box;\">3.5. סיום המבצע: המבצע בתוקף עד לתאריך הסיום הנקוב, עד לגמר המלאי שהוקצה למבצע או עד להחלפתו במבצע אחר על ידי החברה – המוקדם מביניהם.</p>\n<p style=\"margin: 0; box-sizing: border-box;\">3.6. זמינות הפריטים: המבצע כפוף למלאי הקיים בפועל בכל רגע נתון, ואין התחייבות לזמינות מלאי של דגם ספציפי כלשהו באתר.</p>\n<p style=\"margin: 0; box-sizing: border-box;\">3.7. כפל מבצעים: אין כפל מבצעים והנחות. במקרה בו ללקוח עומדת הזכות להנחת המבצע וכן להנחת קופון (לדוגמה הצטרפות למועדון קופון 10% הנחה), תוענק ללקוח ההנחה הגבוהה מבין השתיים.</p>\n</div>\n<!-- סעיף 4 -->\n<div style=\"margin-bottom: 20px; box-sizing: border-box;\">\n<h2 style=\"font-size: 16px; color: #111111; margin: 0 0 10px 0; font-weight: bold; box-sizing: border-box;\">4. הטבת משלוח חינם עד הבית</h2>\n<p style=\"margin: 0 0 5px 0; box-sizing: border-box;\">4.1. במהלך תקופת המבצע, הזמנות באתר בסכום של 250 ₪ ומעלה יזכו את הלקוח בשירות משלוח באמצעות שליח עד הבית – בחינם.</p>\n<p style=\"margin: 0 0 5px 0; box-sizing: border-box;\">4.2. הטבה זו כפופה למדיניות המשלוחים של החברה כפי שמתפרסמת באתר: <a href=\"https://nerostudio.co.il/policies/shipping-policy\" title=\"מדיניות המשלוחים באתר\">מדיניות משלוחים</a>.</p>\n<p style=\"margin: 0 0 5px 0; box-sizing: border-box;\">4.3. השירות זמין לרוב הערים והיישובים בישראל, בהתאם לאזורי החלוקה.</p>\n<p style=\"margin: 0 0 5px 0; box-sizing: border-box;\">4.4. חישוב סכום הזכאות: סכום המינימום יחושב מהמחיר הסופי של העגלה, לאחר החלת כל ההנחות והקופונים.</p>\n<p style=\"margin: 0; box-sizing: border-box;\">4.5. הבהרה: במידה ולאחר הזנת קופון הנחה כלשהו, סכום העגלה הסופי ירד אל מתחת לסכום הזכאות - לא תינתן הטבת משלוח חינם.</p>\n</div>\n<!-- סעיף 5 --><!-- סעיף 6 --><!-- סעיף 7 -->\n<div style=\"margin-bottom: 20px; box-sizing: border-box;\">\n<h2 style=\"font-size: 16px; color: #111111; margin: 0 0 10px 0; font-weight: bold; box-sizing: border-box;\">5. כללי</h2>\n<p style=\"margin: 0 0 5px 0; box-sizing: border-box;\">5.1. כל המחירים כוללים מע\"מ.</p>\n<p style=\"margin: 0 0 5px 0; box-sizing: border-box;\">5.2. החברה רשאית לעדכן את תנאי המבצע בכפוף להוראות הדין ובלבד שהשינוי לא יפגע ברכישות שכבר בוצעו לפני השינוי.</p>\n<p style=\"margin: 0; box-sizing: border-box;\">5.3. על תקנון זה יחולו דיני מדינת ישראל. סמכות השיפוט הבלעדית תהיה לבתי המשפט המוסמכים בעיר תל-אביב-יפו.</p>\n</div>\n</div>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/189576785494334",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "string",
+       "value": "גלו את הקולקציה החדשה של Nero Studio, תכשיטים בעיצוב ייחודי במחירים שווים. משלוחים מהירים עד הבית, המבצע תקף לזמן מוגבל בלבד, הכנסו עכשיו"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/160662880574",
+    "handle": "warranty-policy",
+    "title": "מדיניות אחריות וטיב המוצרים",
+    "templateSuffix": "page",
+    "isPublished": true,
+    "body": "<div dir=\"rtl\" style=\"font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f7f7f7; color: #222222; max-width: 800px; margin: 0 auto; padding: 26px; line-height: 1.6; font-size: 14.5px; box-sizing: border-box; text-align: right;\">\n<!-- כותרת ראשית של המותג -->\n<div style=\"border-bottom: 2px solid #333; padding-bottom: 15px; margin-bottom: 25px; text-align: center; box-sizing: border-box;\">\n<h1 style=\"font-size: 22px; color: #111111; margin: 0; box-sizing: border-box;\"><strong>NERO STUDIO<br></strong></h1>\n<h1 style=\"font-size: 26px; color: #111111; margin-top: 25px; margin: 0; box-sizing: border-box;\"><strong>מדיניות אחריות וטיב המוצרים</strong></h1>\n</div>\n<!-- חלק 1: מסלולי אחריות (פריסה לאורך) -->\n<h2 style=\"font-size: 18px; color: #111111; margin: 25px 0 15px 0; padding-bottom: 6px; border-bottom: 1px solid #eaeaea; font-weight: bold; box-sizing: border-box; text-align: right;\">1. מסלולי האחריות</h2>\n<!-- מסלול 1 -->\n<div style=\"background: #FFFEFE; padding: 16px; border-radius: 4px; border: 1px solid #eeeeee; margin-bottom: 15px; box-sizing: border-box; text-align: right;\">\n<h3 style=\"margin: 0 0 10px 0; font-size: 17px; color: #111111; font-weight: bold; box-sizing: border-box;\">\n<span style=\"color: rgb(214, 197, 102);\">✦</span> אחריות מורחבת לשנתיים</h3>\n<ul style=\"margin: 0; padding-right: 20px; box-sizing: border-box; text-align: right;\">\n<li style=\"margin-bottom: 6px; box-sizing: border-box;\">\n<strong>עמידות במים:</strong> הגנה מלאה בתנאי שימוש סבירים ויומיומיים.</li>\n<li style=\"margin-bottom: 6px; box-sizing: border-box;\">\n<strong>עמידות הציפוי:</strong> הגנה מפני התקלפות או פגמים בציפוי התכשיט.</li>\n<li style=\"margin-bottom: 6px; box-sizing: border-box;\">\n<strong>שמירה על הגוון:</strong> הגנה מפני דהייה, השחרה או החלדה.</li>\n</ul>\n</div>\n<!-- מסלול 2 -->\n<div style=\"background: #FFFEFE; padding: 16px; border-radius: 4px; border: 1px solid #eeeeee; margin-bottom: 15px; box-sizing: border-box; text-align: right;\">\n<h3 style=\"margin: 0 0 10px 0; font-size: 17px; color: #111111; font-weight: bold; box-sizing: border-box;\">\n<span style=\"color: rgb(214, 197, 102);\">✦ </span>אחריות טיב המוצר ל-3 חודשים</h3>\n<ul style=\"margin: 0; padding-right: 20px; box-sizing: border-box; text-align: right;\">\n<li style=\"margin-bottom: 6px; box-sizing: border-box;\">\n<strong>פגמי ייצור:</strong> מכסה פגמים שהתגלו עם תחילת הענידה ומקורם בייצור.</li>\n<li style=\"margin-bottom: 6px; box-sizing: border-box;\">\n<strong>חיבורים:</strong> פגמים בסוגרים, לולאות וחוליות התכשיט.</li>\n<li style=\"margin-bottom: 6px; box-sizing: border-box;\">\n<strong>אלמנטים:</strong> פגמים בשיבוץ או בהדבקה של חרוזים ואבנים.</li>\n</ul>\n</div>\n<!-- תיבת חשוב לדעת - רקע כתום עדין -->\n<div style=\"background-color: #fcfaf2; border-right: 4px solid #f2994a; padding: 12px 16px; margin-top: 10px; font-size: 13.5px; margin-bottom: 25px; border-radius: 0 4px 4px 0; box-sizing: border-box; text-align: right; color: #333333;\">\n<strong>💡 חשוב לדעת:</strong> <strong>אנו בוחנים כל פנייה לגופה. שימוש שאינו סביר או בלאי טבעי אינם מכוסים במסגרת האחריות.</strong>\n</div>\n<!-- חלק 2: החרגות - מעודכן לרקע סגול עדין -->\n<h2 style=\"font-size: 18px; color: #111111; margin: 25px 0 15px 0; padding-bottom: 6px; border-bottom: 1px solid #eaeaea; font-weight: bold; box-sizing: border-box; text-align: right;\">2. מה האחריות אינה מכסה?</h2>\n<div style=\"background-color: #fffcff; padding: 16px; border-radius: 0 4px 4px 0; margin: 25px 0; box-sizing: border-box; text-align: right;\">\n<p><strong>האחריות אינה מכסה נזקים שנגרמו כתוצאה משימוש שאינו סביר בתכשיט או כתוצאה מחשיפה לגורמים סביבתיים מזיקים. האחריות לא תחול במקרים הבאים:</strong></p>\n<ul style=\"margin: 0; padding-right: 20px; box-sizing: border-box; text-align: right;\">\n<li style=\"margin-bottom: 6px; box-sizing: border-box;\">\n<strong>נזקים מכניים</strong>: קרע, שבר באבזם, משיכה בכוח, או נזק מפעילות ספורט אינטנסיבית.</li>\n<li style=\"margin-bottom: 6px; box-sizing: border-box;\">\n<strong>חשיפה לכימיקלים</strong>: מגע ישיר עם בשמים, קרמים, דאודורנטים וחומרי ניקוי.</li>\n<li style=\"margin-bottom: 6px; box-sizing: border-box;\">\n<strong>תנאי מים קיצוניים</strong>: רחצה בים המלח, ג'קוזי או שהייה ממושכת בבריכות כלור.</li>\n<li style=\"margin-bottom: 6px; box-sizing: border-box;\">\n<strong>אובדן או שבר</strong>: אובדן מלא או חלקי של התכשיט, או שברים שאינם נובעים מפגם ייצור.</li>\n</ul>\n</div>\n<!-- חלק 3: תהליך הטיפול והעלויות -->\n<h2 style=\"font-size: 18px; color: #111111; margin: 25px 0 15px 0; padding-bottom: 6px; border-bottom: 1px solid #eaeaea; font-weight: bold; box-sizing: border-box; text-align: right;\">3. תהליך הטיפול ועלויות שילוח</h2>\n<p style=\"margin: 0 0 15px 0; box-sizing: border-box; text-align: right;\">לפתיחת פנייה, שלחו מספר הזמנה וצילום ברור של התכשיט לוואטסאפ או למייל: support@nerostudio.co.il</p>\n<!-- פגם תוך 7 ימים -->\n<div style=\"border: 1px solid #dddddd; padding: 14px; margin-bottom: 12px; border-radius: 4px; box-sizing: border-box; text-align: right; background-color: #fffefe;\">\n<div style=\"font-size: 15px; font-weight: bold; color: #111111; margin-bottom: 5px; box-sizing: border-box;\">🕒 בתוך 7 ימים מקבלת המוצרים (פגם ייצור)</div>\n<div style=\"font-size: 14px; color: #2b7a4c; font-weight: bold; margin-bottom: 5px; box-sizing: border-box;\">עלות: חינם לחלוטין</div>\n<p style=\"margin: 0; font-size: 13.5px; color: #555555; box-sizing: border-box;\">החלפת המוצרים והמשלוח המלא יבוצעו על חשבון החברה ללא כל עלות נוספת.</p>\n</div>\n<!-- פגם במהלך תקופת האחריות (רקע לבן) -->\n<div style=\"border: 1px solid #dddddd; padding: 14px; margin-bottom: 25px; border-radius: 4px; background-color: #fffefe; box-sizing: border-box; text-align: right;\">\n<div style=\"background-color: #fffefe; font-size: 15px; font-weight: bold; color: #111111; margin-bottom: 5px; box-sizing: border-box;\">🛡️ במהלך תקופת האחריות (לאחר שימוש)</div>\n<div style=\"font-size: 14px; color: #111111; font-weight: bold; margin-bottom: 8px; box-sizing: border-box;\">עלות: 20 ₪ דמי השתתפות בטיפול</div>\n<p style=\"margin: 0 0 8px 0; font-size: 13.5px; color: #555555; box-sizing: border-box;\"><strong>אפשרויות קבלת המוצר החלופי:</strong></p>\n<ul style=\"margin: 0; padding-right: 20px; font-size: 13.5px; color: #444444; box-sizing: border-box; text-align: right;\">\n<li style=\"margin-bottom: 4px; box-sizing: border-box;\">\n<strong>איסוף עצמי מהסניף:</strong> ללא עלות שילוח נוספת (סה\"כ ₪20).</li>\n<li style=\"margin-bottom: 4px; box-sizing: border-box;\">\n<strong>משלוח מהיר עד הבית:</strong> עלות מסובסדת של משלוח עד הבית 40 ₪ (סה\"כ ₪60).</li>\n</ul>\n</div>\n<!-- תיבת הערה וכפיפות למדיניות -->\n<div style=\"background-color: #fcfaf2; border-right: 4px solid #f2994a; padding: 12px 16px; margin-top: 10px; font-size: 13.5px; margin-bottom: 25px; border-radius: 0 4px 4px 0; box-sizing: border-box; text-align: right; color: #333333;\">\n<p style=\"margin: 0; font-size: 13.5px; box-sizing: border-box;\"><strong>🛈 לתשומת לבך:</strong> <strong>כל האמור במסמך זה כפוף לתנאים ולהגבלות המופיעים <a rel=\"noopener\" title=\"תנאי השימוש באתר\" href=\"https://nerostudio.co.il/policies/terms-of-service\" target=\"the same window\">בתנאי השימוש באתר</a>.</strong></p>\n</div>\n<!-- מדריך תחזוקה --><hr>\n<div style=\"background-color: #fefefe; padding: 20px; border-radius: 4px; margin-top: 25px; border: 1px solid #eeeeee; box-sizing: border-box; text-align: right;\">\n<h3 style=\"margin: 0 0 15px 0; font-size: 15px; color: #111111; font-weight: bold; box-sizing: border-box;\">✨ מדריך קצר: איך לשמור על התכשיט שלך?</h3>\n<div style=\"margin-bottom: 15px; box-sizing: border-box;\">\n<h4 style=\"margin: 0 0 4px 0; font-size: 14px; color: #111111; font-weight: bold; box-sizing: border-box;\">💧 מים וספורט</h4>\n<p style=\"margin: 0; font-size: 13px; color: #555555; box-sizing: border-box;\">התכשיטים מתאימים למקלחת יומיומית. מומלץ להסירם לפני כניסה לים, לבריכה, לג'קוזי או בזמן אימונים מפרכים למניעת אובדן או קריעה חריגה.</p>\n</div>\n<div style=\"margin-bottom: 15px; box-sizing: border-box;\">\n<h4 style=\"margin: 0 0 4px 0; font-size: 14px; color: #111111; font-weight: bold; box-sizing: border-box;\">⚡ הגנה וטיפוח</h4>\n<p style=\"margin: 0; font-size: 13px; color: #555555; box-sizing: border-box;\">מומלץ להתבשם ולהתמרח לפני ענידת התכשיט (אלכוהול מרוכז פוגע בברק). שים לב שהתכשיט לא נתפס במצעים או בציוד בזמן שינה ואימון.</p>\n</div>\n<div style=\"margin-bottom: 15px; box-sizing: border-box;\">\n<h4 style=\"margin: 0 0 4px 0; font-size: 14px; color: #111111; font-weight: bold; box-sizing: border-box;\">🧼 ניקוי נכון</h4>\n<p style=\"margin: 0; font-size: 13px; color: #555555; box-sizing: border-box;\">נקה בעזרת מטלית רכה ויבשה בלבד (ללא חומרים כימיים או נוזלי ניקוי כסף העלולים לפגוע בציפוי).</p>\n</div>\n<div style=\"box-sizing: border-box;\">\n<h4 style=\"margin: 0 0 4px 0; font-size: 14px; color: #111111; font-weight: bold; box-sizing: border-box;\">🏠 אחסון בטוח</h4>\n<p style=\"margin: 0; font-size: 13px; color: #555555; box-sizing: border-box;\">אחסן במקום יבש, רצוי בקופסה המקורית או בתיק בד, כדי למנוע שריטות וקשרים עם תכשיטים אחרים.</p>\n</div>\n</div>\n<!-- חתימת מותג - מודגשת, מוגדלת וממורכזת -->\n<div style=\"text-align: center; margin-top: 40px; border-top: 1px solid #eaeaea; padding-top: 20px; box-sizing: border-box;\"><span style=\"font-size: 14.5px; color: rgb(51, 82, 92); font-weight: bold; letter-spacing: 0.5px; display: block;\">Nero Studio – תכשיטים שבנויים לקצב שלך. איכות ללא פשרות.</span></div>\n</div>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/189598927225150",
+       "namespace": "custom",
+       "key": "sale_terms",
+       "type": "single_line_text_field",
+       "value": "Jewelry Care & Warranty"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/161491616062",
+    "handle": "size-guide",
+    "title": "מדריכי מידות לתכשיטי גברים",
+    "templateSuffix": "page",
+    "isPublished": true,
+    "body": "<div dir=\"rtl\" style=\"font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f7f7f7; color: #222222; max-width: 800px; margin: 0 auto; padding: 26px; line-height: 1.6; font-size: 14.5px; box-sizing: border-box; text-align: right;\">\n<!-- כותרת ראשית -->\n<div style=\"padding: 16px; border-radius: 4px; border: 1px solid #eeeeee; margin-bottom: 15px; box-sizing: border-box; text-align: right;\">\n<h3 style=\"text-align: center; margin: 0;\">Nero Studio<br>מדריכי מידות לתכשיטי גברים</h3>\n</div>\n<!-- הקדמה -->\n<div style=\"background: #FEFFFD; padding: 16px; border-radius: 4px; border: 1px solid #eeeeee; margin-bottom: 15px; box-sizing: border-box; text-align: right;\">\n<h4 style=\"margin-top: 0;\">לא בטוחים לגבי המידה הנכונה עבורכם?</h4>\n<p>כדי שהתכשיט החדש שלכם ישב בדיוק כפי שאתם אוהבים – בנוחות מקסימלית ובסטייל מדויק – הכנו עבורכם מדריכי מידות מפורטים ופשוטים לכל סוג תכשיט.</p>\n</div>\n<!-- מדריך שרשראות -->\n<div style=\"background: #FFFEFE; padding: 16px; border-radius: 4px; border: 1px solid #eeeeee; margin-bottom: 15px; box-sizing: border-box; text-align: right;\">\n<h4 style=\"margin-top: 0;\">📐 לחצו על המדריך הרצוי למדידה קלה בבית:<strong><br><br></strong>\n</h4>\n<h4 style=\"margin-top: 0;\">⛓ <a href=\"https://nerostudio.co.il/pages/necklace-size-guide\" rel=\"noopener\" target=\"_blank\">מדריך מידות שרשראות</a>\n</h4>\n<p style=\"margin-bottom: 0;\">גלו איך נראים אורכי השרשראות השונים (50 ס\"מ, 55 ס\"מ, 60 ס\"מ וכו') על הגוף ואיך לבחור את האורך המדויק לסגנון האישי שלך.</p>\n<p style=\"margin-bottom: 0;\"> </p>\n<!-- מדריך צמידים -->\n<h4 style=\"margin-top: 0;\">۝ <a href=\"https://nerostudio.co.il/pages/bracelet-size-guide\" rel=\"noopener\" target=\"_blank\">מדריך מידות צמידים</a>\n</h4>\n<p style=\"margin-bottom: 0;\">איך למדוד את היקף פרק כף היד בצורה נכונה ואיך לבחור בין מידה צמודה למראה משוחרר וקז'ואלי.</p>\n<p style=\"margin-bottom: 0;\"> </p>\n<!-- מדריך טבעות -->\n<h4 style=\"margin-top: 0;\">💍 <a href=\"https://nerostudio.co.il/pages/rings-size-guide\" rel=\"noopener\" target=\"_blank\">מדריך מידות טבעות</a>\n</h4>\n<p style=\"margin-bottom: 0;\">מדריך פשוט למדידת היקף האצבע בבית לצד טבלת המרת מידות בינלאומית (US / EU), שתבטיח שהטבעת תתאים בדיוק.</p>\n</div>\n<!-- עדיין מתלבטים -->\n<div style=\"background: #fffcff; padding: 16px; border-radius: 4px; border: 1px solid #eeeeee; margin-bottom: 15px; box-sizing: border-box; text-align: right;\">\n<h4 style=\"margin-top: 0;\">עדיין מתלבטים לגבי המידה?</h4>\n<p>צוות שירות הלקוחות של Nero Studio זמין לכל שאלה והתייעצות כדי לוודא שאתם בוחרים במידה המדויקת ביותר.</p>\n<hr style=\"border: 0; border-top: 2px dashed #eeeeee; margin: 25px 0 15px 0;\">\n<p style=\"margin: 0;\">צריכים עזרה נוספת? 📱 <a href=\"https://nerostudio.co.il/pages/contact\">צרו איתנו קשר כאן</a></p>\n</div>\n</div>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/190993894768958",
+       "namespace": "global",
+       "key": "title_tag",
+       "type": "string",
+       "value": "מדריכי מידות לתכשיטי גברים | Nero Studio – צמידים, שרשראות וטבעות"
+      },
+      {
+       "id": "gid://shopify/Metafield/190993894801726",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "string",
+       "value": "א בטוחים באיזו מידה לבחור? היכנסו למדריך המידות הרשמי של Nero Studio. מדריכים פשוטים למדידת היקף היד, האצבע ואורך השרשרת המושלם עבורך."
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/162488647998",
+    "handle": "test",
+    "title": "דף נחיתה",
+    "templateSuffix": "landing-page",
+    "isPublished": true,
+    "body": "",
+    "metafields": {
+     "nodes": []
+    }
+   },
+   {
+    "id": "gid://shopify/Page/163185492286",
+    "handle": "corporate-gifts",
+    "title": "מתנות לחברות",
+    "templateSuffix": "page",
+    "isPublished": true,
+    "body": "<style>\n  .nero-corp { direction: rtl; text-align: right; font-family: inherit; color: #0a0a0a; max-width: 1100px; margin: 0 auto; padding: 24px 20px 80px; }\n  .nero-corp * { box-sizing: border-box; }\n  .nero-corp a { color: inherit; }\n  .nc-eyebrow { display: inline-block; font-size: 11px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #777; margin-bottom: 20px; }\n  .nc-section { border-top: 1px solid #ececec; padding: 72px 0; }\n  .nc-head { text-align: center; margin-bottom: 52px; }\n  .nc-head h2 { font-size: clamp(24px, 3.6vw, 34px); font-weight: 600; margin: 0 0 12px; letter-spacing: -0.01em; }\n  .nc-head p { font-size: 15px; color: #555; max-width: 600px; margin: 0 auto; line-height: 1.75; }\n  .nc-hero { text-align: center; padding: 24px 0 72px; }\n  .nc-hero h1 { font-size: clamp(32px, 5vw, 50px); font-weight: 600; margin: 0 0 20px; letter-spacing: -0.015em; line-height: 1.15; }\n  .nc-hero p { font-size: 16px; color: #555; max-width: 600px; margin: 0 auto 40px; line-height: 1.8; }\n  .nc-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }\n  .nc-btn { display: inline-block; min-width: 220px; padding: 16px 32px; font-size: 15px; font-weight: 500; text-decoration: none; border: 1px solid #0a0a0a; border-radius: 6px; text-align: center; cursor: pointer; font-family: inherit; transition: opacity .2s; }\n  .nc-btn:hover { opacity: .85; }\n  .nc-btn-primary { background: #0a0a0a; color: #fff !important; }\n  .nc-btn-outline { background: transparent; color: #0a0a0a !important; }\n  .nc-collage { display: grid; grid-template-columns: 1.35fr 1fr; gap: 12px; max-width: 900px; margin: 56px auto 0; }\n  .nc-side { display: flex; flex-direction: column; gap: 12px; min-height: 0; }\n  .nc-tile { position: relative; overflow: hidden; border-radius: 4px; background: #f6f6f6; }\n  .nc-tile-big { aspect-ratio: 4 / 5; }\n  .nc-side .nc-tile { flex: 1 1 0; min-height: 0; }\n  .nc-tile img { position: absolute !important; top: 0; left: 0; width: 100% !important; height: 100% !important; max-width: none !important; margin: 0 !important; object-fit: cover; display: block; }\n  .nc-trust { display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-top: 40px; font-size: 13px; color: #555; letter-spacing: 0.02em; }\n  .nc-trust span::before { content: '—'; margin-left: 8px; color: #bbb; }\n  .nc-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: #ececec; border: 1px solid #ececec; }\n  .nc-card { background: #fff; padding: 32px 24px; }\n  .nc-card h3 { font-size: 17px; font-weight: 600; margin: 0 0 10px; }\n  .nc-card p { font-size: 14px; color: #555; line-height: 1.7; margin: 0; }\n  .nc-list { max-width: 720px; margin: 0 auto; }\n  .nc-list-item { display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #ececec; }\n  .nc-list-item:last-child { border-bottom: none; }\n  .nc-list-item strong { flex-shrink: 0; min-width: 150px; font-size: 16px; font-weight: 600; }\n  .nc-list-item span { font-size: 14px; color: #555; line-height: 1.7; }\n  .nc-steps { max-width: 720px; margin: 0 auto; }\n  .nc-step { display: flex; align-items: flex-start; gap: 32px; padding: 28px 0; border-bottom: 1px solid #ececec; }\n  .nc-step:last-child { border-bottom: none; }\n  .nc-step-num { flex-shrink: 0; font-size: 52px; font-weight: 300; line-height: 1; min-width: 60px; font-family: Georgia, 'Times New Roman', serif; font-style: italic; }\n  .nc-step h3 { font-size: 18px; font-weight: 600; margin: 6px 0 8px; }\n  .nc-step p { font-size: 14px; color: #555; line-height: 1.7; margin: 0; }\n  .nc-form-wrap { max-width: 640px; margin: 0 auto; background: #fafafa; border: 1px solid #ececec; border-radius: 6px; padding: 40px 32px; }\n  .nc-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }\n  .nc-form-grid .full { grid-column: 1 / -1; }\n  .nc-form-wrap label { display: block; font-size: 12px; letter-spacing: 0.08em; color: #555; margin-bottom: 6px; }\n  .nc-form-wrap input, .nc-form-wrap select, .nc-form-wrap textarea { width: 100%; padding: 13px 14px; border: 1px solid #dcdcdc; border-radius: 4px; background: #fff; font-size: 15px; font-family: inherit; color: #0a0a0a; direction: rtl; }\n  .nc-form-wrap input:focus, .nc-form-wrap select:focus, .nc-form-wrap textarea:focus { outline: none; border-color: #0a0a0a; }\n  .nc-form-wrap textarea { min-height: 96px; resize: vertical; }\n  .nc-form-wrap button { width: 100%; margin-top: 20px; }\n  .nc-form-note { text-align: center; font-size: 13px; color: #777; margin-top: 18px; }\n  .nc-faq { max-width: 720px; margin: 0 auto; }\n  .nc-faq details { border-bottom: 1px solid #ececec; }\n  .nc-faq details:first-child { border-top: 1px solid #ececec; }\n  .nc-faq summary { list-style: none; cursor: pointer; padding: 22px 0; display: flex; justify-content: space-between; align-items: center; gap: 20px; font-size: 16px; font-weight: 500; }\n  .nc-faq summary::-webkit-details-marker { display: none; }\n  .nc-faq summary::after { content: '+'; font-size: 22px; font-weight: 300; transition: transform .3s; flex-shrink: 0; }\n  .nc-faq details[open] summary::after { transform: rotate(45deg); }\n  .nc-faq-answer { padding: 0 0 22px; font-size: 14px; color: #555; line-height: 1.8; }\n  .nc-seo { max-width: 760px; margin: 0 auto; font-size: 15px; color: #444; line-height: 1.9; }\n  .nc-seo h2 { font-size: 22px; font-weight: 600; color: #0a0a0a; margin: 36px 0 12px; }\n  .nc-seo h2:first-child { margin-top: 0; }\n  .nc-seo p { margin: 0 0 14px; }\n  @media (max-width: 800px) {\n    .nc-grid-4 { grid-template-columns: 1fr 1fr; }\n  }\n  @media (max-width: 560px) {\n    .nc-section { padding: 56px 0; }\n    .nc-grid-4 { grid-template-columns: 1fr; }\n    .nc-form-grid { grid-template-columns: 1fr; }\n    .nc-form-wrap { padding: 28px 18px; }\n    .nc-btn { width: 100%; }\n    .nc-step { gap: 18px; }\n    .nc-step-num { font-size: 40px; min-width: 44px; }\n    .nc-list-item { flex-direction: column; gap: 6px; }\n    .nc-trust { gap: 14px; flex-direction: column; align-items: center; }\n    .nc-collage { grid-template-columns: 1fr; gap: 8px; margin-top: 40px; }\n    .nc-side { flex-direction: row; gap: 8px; }\n    .nc-side .nc-tile { flex: 1 1 0; aspect-ratio: 3 / 4; }\n  }\n</style>\n<div class=\"nero-corp\">\n  <section class=\"nc-hero\">\n    <span class=\"nc-eyebrow\">Corporate Gifts</span>\n    <h1>מתנות לעובדים שבאמת עונדים</h1>\n    <p>תכשיטים מעוצבים לגברים לצוותים, למנהלים ולאירועים מיוחדים. אריזת מתנה ממותגת, ברכה אישית ומחיר לפי כמות, עם חשבונית מס ואספקה בתאריך שתבחרו.</p>\n    <div class=\"nc-buttons\">\n      <a href=\"#nc-form\" class=\"nc-btn nc-btn-primary\">לקבלת הצעת מחיר</a>\n      <a href=\"https://api.whatsapp.com/send?phone=972538811791&amp;text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%AA%D7%A2%D7%A0%D7%99%D7%99%D7%9F%2F%D7%AA%20%D7%91%D7%9E%D7%AA%D7%A0%D7%95%D7%AA%20%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%9E-NERO\" class=\"nc-btn nc-btn-outline\" target=\"_blank\" rel=\"noopener\">שיחה בוואטסאפ</a>\n    </div>\n    <div class=\"nc-collage\">\n      <div class=\"nc-tile nc-tile-big\"><img src=\"https://cdn.shopify.com/s/files/1/0771/3210/3998/files/470209960_17911116630048344_3826138448988857102_n.jpg?v=1792485850&amp;width=1200\" alt=\"מתנות לעובדים: קופסת מתנה של NERO עם שרשרת וטבעת לגבר וכרטיס מותג\" loading=\"eager\"></div>\n      <div class=\"nc-side\">\n        <div class=\"nc-tile\"><img src=\"https://cdn.shopify.com/s/files/1/0771/3210/3998/files/DSC07684.jpg?v=1724013509&amp;width=800\" alt=\"קופסת מתנה ממותגת של NERO ביד מול הים\" loading=\"eager\"></div>\n        <div class=\"nc-tile\"><img src=\"https://cdn.shopify.com/s/files/1/0771/3210/3998/files/NEROGIFT.jpg?v=1716195552&amp;width=800\" alt=\"גיפט קארד של NERO\" loading=\"eager\"></div>\n      </div>\n    </div>\n    <div class=\"nc-trust\">\n      <span>אריזת מתנה ממותגת</span>\n      <span>עמיד במים</span>\n      <span>חשבונית מס לחברה</span>\n      <span>משלוח מרוכז או לכל עובד</span>\n    </div>\n  </section>\n  <section class=\"nc-section\">\n    <div class=\"nc-head\">\n      <span class=\"nc-eyebrow\">Occasions</span>\n      <h2>למי זה מתאים</h2>\n      <p>מתנה שנשארת על היד ולא במגירה, לרגעים שחשוב לציין.</p>\n    </div>\n    <div class=\"nc-grid-4\">\n      <div class=\"nc-card\">\n<h3>מתנות לחגים</h3>\n<p>ראש השנה, פסח וסוף שנה. מתנה אחידה לצוות עם אריזה מוכנה לחלוקה.</p>\n</div>\n      <div class=\"nc-card\">\n<h3>מנהלים ו-VIP</h3>\n<p>סטים מעוצבים למנהלים, לשותפים וללקוחות חשובים.</p>\n</div>\n      <div class=\"nc-card\">\n<h3>עובדים חדשים</h3>\n<p>מתנת קליטה לעובד חדש, שמרגישה אישית כבר מהיום הראשון.</p>\n</div>\n      <div class=\"nc-card\">\n<h3>צוותים ואירועים</h3>\n<p>צוותי פיתוח, סיום פרויקט, ימי גיבוש וכנסים.</p>\n</div>\n    </div>\n  </section>\n  <section class=\"nc-section\">\n    <div class=\"nc-head\">\n      <span class=\"nc-eyebrow\">Personal touch</span>\n      <h2>מה כלול בהזמנה ארגונית</h2>\n    </div>\n    <div class=\"nc-list\">\n      <div class=\"nc-list-item\">\n<strong>אריזת מתנה</strong><span>קופסת NERO ממותגת, מוכנה לחלוקה בלי עבודה נוספת מצדכם.</span>\n</div>\n      <div class=\"nc-list-item\">\n<strong>ברכה אישית</strong><span>כרטיס ברכה עם שם החברה ונוסח לבחירתכם. אפשר גם ברכה שונה לכל עובד.</span>\n</div>\n      <div class=\"nc-list-item\">\n<strong>אספקה</strong><span>משלוח מרוכז למשרד, או ישירות לבית של כל עובד, בתאריך שנקבע מראש.</span>\n</div>\n      <div class=\"nc-list-item\">\n<strong>ליווי אישי</strong><span>איש קשר אחד מההצעה ועד המסירה, כולל עזרה בבחירת דגמים ומידות.</span>\n</div>\n    </div>\n  </section>\n  <section class=\"nc-section\">\n    <div class=\"nc-head\">\n      <span class=\"nc-eyebrow\">Process</span>\n      <h2>איך זה עובד</h2>\n    </div>\n    <div class=\"nc-steps\">\n      <div class=\"nc-step\">\n<div class=\"nc-step-num\">01</div>\n<div>\n<h3>משאירים פרטים</h3>\n<p>כמות משוערת, תקציב לעובד ותאריך יעד. שתי דקות.</p>\n</div>\n</div>\n      <div class=\"nc-step\">\n<div class=\"nc-step-num\">02</div>\n<div>\n<h3>מקבלים הצעה</h3>\n<p>תוך יום עסקים: דגמים מומלצים לתקציב, מחיר לפי כמות ואפשרויות התאמה.</p>\n</div>\n</div>\n      <div class=\"nc-step\">\n<div class=\"nc-step-num\">03</div>\n<div>\n<h3>מאשרים ומתאמים</h3>\n<p>בוחרים דגמים, נוסח ברכה ואופן משלוח. מקבלים חשבונית מס.</p>\n</div>\n</div>\n      <div class=\"nc-step\">\n<div class=\"nc-step-num\">04</div>\n<div>\n<h3>מקבלים מוכן לחלוקה</h3>\n<p>כל מתנה ארוזה ומוכנה, בתאריך שסיכמנו.</p>\n</div>\n</div>\n    </div>\n  </section>\n  <section class=\"nc-section\" id=\"nc-form\">\n    <div class=\"nc-head\">\n      <span class=\"nc-eyebrow\">Get a quote</span>\n      <h2>קבלת הצעת מחיר</h2>\n      <p>השאירו פרטים ונחזור אליכם תוך יום עסקים.</p>\n    </div>\n    <div class=\"nc-form-wrap\">\n      <form method=\"post\" action=\"/contact#nc-form\" accept-charset=\"UTF-8\">\n        <input type=\"hidden\" name=\"form_type\" value=\"contact\">\n        <input type=\"hidden\" name=\"utf8\" value=\"✓\">\n        <input type=\"hidden\" name=\"contact[מקור]\" value=\"דף מתנות לחברות\">\n        <div class=\"nc-form-grid\">\n          <div>\n<label for=\"nc-name\">שם מלא</label><input id=\"nc-name\" type=\"text\" name=\"contact[name]\" required>\n</div>\n          <div>\n<label for=\"nc-company\">שם החברה</label><input id=\"nc-company\" type=\"text\" name=\"contact[חברה]\" required>\n</div>\n          <div>\n<label for=\"nc-phone\">טלפון</label><input id=\"nc-phone\" type=\"tel\" name=\"contact[phone]\" required>\n</div>\n          <div>\n<label for=\"nc-email\">אימייל</label><input id=\"nc-email\" type=\"email\" name=\"contact[email]\" required>\n</div>\n          <div>\n            <label for=\"nc-qty\">כמות משוערת</label>\n            <select id=\"nc-qty\" name=\"contact[כמות]\">\n              <option value=\"10-24\">10–24</option>\n              <option value=\"25-49\">25–49</option>\n              <option value=\"50-99\">50–99</option>\n              <option value=\"100+\">100 ומעלה</option>\n            </select>\n          </div>\n          <div>\n            <label for=\"nc-budget\">תקציב לעובד</label>\n            <select id=\"nc-budget\" name=\"contact[תקציב לעובד]\">\n              <option value=\"עד 100\">עד ₪100</option>\n              <option value=\"100-200\">₪100–200</option>\n              <option value=\"200+\">₪200 ומעלה</option>\n              <option value=\"לא בטוח\">עוד לא סגרנו</option>\n            </select>\n          </div>\n          <div class=\"full\">\n<label for=\"nc-date\">תאריך יעד לאספקה</label><input id=\"nc-date\" type=\"text\" name=\"contact[תאריך יעד]\" placeholder=\"למשל: לפני פסח\">\n</div>\n          <div class=\"full\">\n<label for=\"nc-msg\">פרטים נוספים</label><textarea id=\"nc-msg\" name=\"contact[body]\" placeholder=\"אירוע, הרכב הצוות, רעיונות לברכה\"></textarea>\n</div>\n        </div>\n        <button type=\"submit\" class=\"nc-btn nc-btn-primary\">שליחת בקשה</button>\n      </form>\n      <p class=\"nc-form-note\">מעדיפים לדבר? <a href=\"https://api.whatsapp.com/send?phone=972538811791\" target=\"_blank\" rel=\"noopener\">053-8811791 בוואטסאפ</a> · א׳–ה׳ 09:00–17:00</p>\n    </div>\n  </section>\n  <section class=\"nc-section\">\n    <div class=\"nc-head\">\n      <span class=\"nc-eyebrow\">FAQ</span>\n      <h2>שאלות נפוצות</h2>\n    </div>\n    <div class=\"nc-faq\">\n      <details><summary>מה הכמות המינימלית להזמנה ארגונית?</summary><div class=\"nc-faq-answer\">הזמנה ארגונית מתחילה מ-10 יחידות. לכמויות קטנות יותר אפשר להזמין ישירות באתר.</div></details>\n      <details><summary>האם מתנה לעובדים חייבת במס?</summary><div class=\"nc-faq-answer\">מתנות לחג עד תקרה שרשות המסים מעדכנת מדי שנה פטורות ממס אצל העובד, ומעבר לתקרה השווי נזקף לעובד. מומלץ לבדוק את התקרה העדכנית מול רואה החשבון של החברה ולבחור דגם בהתאם. יש לנו אפשרויות בכל טווח מחירים.</div></details>\n      <details><summary>מקבלים חשבונית מס?</summary><div class=\"nc-faq-answer\">כן. כל הזמנה ארגונית מקבלת חשבונית מס על שם החברה.</div></details>\n      <details><summary>כמה זמן לוקחת אספקה?</summary><div class=\"nc-faq-answer\">תלוי בכמות ובהתאמות. לרוב בין כמה ימים לשבועיים. לקראת חגים מומלץ להזמין 3–4 שבועות מראש כדי להבטיח מלאי ותאריך.</div></details>\n      <details><summary>מה עם מידות?</summary><div class=\"nc-faq-answer\">רוב הצמידים והשרשראות מגיעים במידה שמתאימה לרוב הגברים. נעזור לכם לבחור דגמים שלא דורשים לאסוף מידות מכל עובד.</div></details>\n      <details><summary>אפשר לשלוח לכל עובד הביתה?</summary><div class=\"nc-faq-answer\">כן. מעבירים לנו רשימת כתובות ואנחנו שולחים לכל עובד בנפרד, או משלוח מרוכז אחד למשרד.</div></details>\n      <details><summary>מה קורה אם עובד רוצה להחליף?</summary><div class=\"nc-faq-answer\">ניתן לבצע החלפות מידה בתוספת תשלום קטנה עבור משלוח.</div></details>\n    </div>\n  </section>\n  <section class=\"nc-section\">\n    <div class=\"nc-seo\">\n      <h2>מתנות לעובדים שלא נשכחות במגירה</h2>\n      <p>רוב המתנות לעובדים נראות אותו דבר: תו שי, מארז או גאדג'ט שנשכח אחרי שבוע. תכשיט הוא מתנה אישית שהעובד עונד כל יום ומזכיר לו מי נתן לו אותה. התכשיטים של NERO מעוצבים בקו מינימליסטי שמתאים לקוד לבוש של משרד, של הייטק ושל סוף שבוע, אז קל לבחור דגם אחד לכל הצוות.</p>\n      <h2>מתנה לעובד שפורש או לעובד ותיק</h2>\n      <p>לפרישה או לציון ותק כדאי לבחור תכשיט עם משמעות. שרשרת או סט מתואם, יחד עם ברכה אישית מההנהלה, הופכים את המתנה למזכרת אמיתית מהשנים בחברה.</p>\n      <h2>מתנה למנהל</h2>\n      <p>למנהלים, לשותפים וללקוחות חשובים מומלצים הסטים שלנו: שילוב של צמיד, שרשרת או טבעת באותו קו עיצובי, באריזת מתנה מוכנה למסירה.</p>\n      <h2>מתנות לעובדים גברים</h2>\n      <p>בצוותים עם רוב גברי, כמו פיתוח, תפעול או שטח, קשה למצוא מתנה שגברים באמת ישמחו לקבל. תכשיט גברי איכותי, עמיד במים ובעיצוב נקי, הוא פתרון שגם נראה טוב וגם מחזיק.</p>\n    </div>\n  </section>\n</div>",
+    "metafields": {
+     "nodes": [
+      {
+       "id": "gid://shopify/Metafield/193178114228542",
+       "namespace": "global",
+       "key": "title_tag",
+       "type": "single_line_text_field",
+       "value": "מתנות לעובדים | תכשיטים מעוצבים לחברות ולמנהלים – NERO"
+      },
+      {
+       "id": "gid://shopify/Metafield/193178114261310",
+       "namespace": "global",
+       "key": "description_tag",
+       "type": "multi_line_text_field",
+       "value": "מתנות לעובדים ולמנהלים: תכשיטים מעוצבים לגברים באריזת מתנה ממותגת, ברכה אישית ומחיר לפי כמות. חשבונית מס ואספקה לפני החג. השאירו פרטים להצעת מחיר."
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Page/163486400830",
+    "handle": "nero-club",
+    "title": "NERO Club",
+    "templateSuffix": "page",
+    "isPublished": false,
+    "body": "<style>\n.nc{max-width:760px;margin:0 auto;color:#212121;line-height:1.7;direction:rtl;text-align:right}\n.nc *{box-sizing:border-box}\n.nc-eyebrow{font-size:12px;letter-spacing:.3em;color:#868154;text-transform:uppercase;margin:0 0 8px}\n.nc h2{font-size:26px;font-weight:400;text-transform:uppercase;letter-spacing:.03em;margin:0 0 10px}\n.nc h3{font-size:15px;font-weight:600;letter-spacing:.04em;margin:0 0 4px}\n.nc-lead{color:#6f6c66;margin:0 0 28px}\n.nc-tiers{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #e4e0d7;margin:0 0 8px}\n.nc-tiers div{padding:22px 18px;background:#fff;text-align:center}\n.nc-tiers div+div{border-right:1px solid #e4e0d7}\n.nc-tier{font-size:13px;letter-spacing:.25em;color:#868154;margin:0 0 6px}\n.nc-big{font-size:30px;font-weight:600;margin:0 0 2px;line-height:1.2}\n.nc-small{font-size:14px;color:#6f6c66;margin:0}\n.nc-note{font-size:13px;color:#6f6c66;margin:0 0 36px}\n.nc-steps{list-style:none;padding:0;margin:0 0 30px;counter-reset:s}\n.nc-steps li{counter-increment:s;display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #e4e0d7}\n.nc-steps li:before{content:counter(s);flex:none;width:30px;height:30px;border:1px solid #212121;display:flex;align-items:center;justify-content:center;font-size:14px}\n.nc-btns{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 40px}\n.rte .nc a.nc-btn{display:inline-block;padding:12px 26px;font-size:15px;line-height:1.4;text-decoration:none;border:1px solid #212121;color:#212121!important;-webkit-text-fill-color:#212121!important;background:transparent!important;background-image:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important}\n.rte .nc a.nc-btn.solid{background:#212121!important;color:#fff!important;-webkit-text-fill-color:#fff!important}\n.rte .nc a.nc-btn::after{display:none!important}\n.nc details{border-bottom:1px solid #e4e0d7;padding:12px 0}\n.nc summary{cursor:pointer;font-weight:600;list-style:none}\n.nc summary::-webkit-details-marker{display:none}\n.nc summary:after{content:'+';float:left;color:#868154}\n.nc details[open] summary:after{content:'–'}\n.nc details p{margin:8px 0 0;color:#6f6c66}\n.nc-review{background:#eeebe4;padding:20px;margin:40px 0 0}\n@media(max-width:600px){.nc-tiers{grid-template-columns:1fr}.nc-tiers div+div{border-right:0;border-top:1px solid #e4e0d7}.nc h2{font-size:22px}.rte .nc a.nc-btn{flex:1;text-align:center}}\n</style>\n<div class=\"nc\">\n<p class=\"nc-eyebrow\">NERO CLUB</p>\n<h2>כל קנייה מחזירה לך כסף</h2>\n<p class=\"nc-lead\">כל מי שרכש ב-NERO STUDIO הוא חבר מועדון, אוטומטית. בלי הרשמה ובלי תשלום. על כל הזמנה חוזר אליך אחוז מהסכום כקרדיט בחשבון, למימוש בקנייה הבאה.</p>\n\n<h3>שלוש דרגות, לכל החיים</h3>\n<div class=\"nc-tiers\">\n<div>\n<p class=\"nc-tier\">WAVE</p>\n<p class=\"nc-big\">6%</p>\n<p class=\"nc-small\">קרדיט חוזר, מהקנייה הראשונה</p>\n</div>\n<div>\n<p class=\"nc-tier\">REEF</p>\n<p class=\"nc-big\">9%</p>\n<p class=\"nc-small\">קרדיט חוזר, מ-500 ₪ מצטבר</p>\n</div>\n<div>\n<p class=\"nc-tier\">DEEP</p>\n<p class=\"nc-big\">12%</p>\n<p class=\"nc-small\">קרדיט חוזר, מ-1,000 ₪ מצטבר</p>\n</div>\n</div>\n<p class=\"nc-note\">הגעת לדרגה? היא שלך לתמיד, גם אם עבר זמן מאז הקנייה האחרונה.</p>\n\n<h3>איך זה עובד</h3>\n<ol class=\"nc-steps\">\n<li><span><b>קונים.</b> על כל הזמנה נצבר קרדיט לפי הדרגה שלך.</span></li>\n<li><span><b>הקרדיט נכנס לחשבון</b> ברגע שההזמנה יוצאת למשלוח.</span></li>\n<li><span><b>מממשים בקופה.</b> מתחברים עם המייל של ההזמנה, והקרדיט מופיע בעמוד התשלום. בלי מינימום ובלי קודים.</span></li>\n</ol>\n\n<div class=\"nc-btns\">\n<a class=\"nc-btn solid\" href=\"/account/login?return_url=/collections/all\">התחברות לחשבון</a>\n<a class=\"nc-btn\" href=\"/collections/all\">לכל התכשיטים</a>\n</div>\n\n<h3>שאלות נפוצות</h3>\n<details><summary>איך אני יודע כמה קרדיט יש לי?</summary><p>אחרי שמתחברים לאתר, היתרה מופיעה בחשבון שלך ובעמוד התשלום.</p></details>\n<details><summary>התחברתי ואני לא רואה קרדיט</summary><p>ודא שהתחברת עם אותו מייל שבו ביצעת את ההזמנה. הקרדיט נכנס רק אחרי שההזמנה נשלחה. אם עדיין לא מופיע, כתבו לנו ונסדר את זה.</p></details>\n<details><summary>מתי הקרדיט פג?</summary><p>12 חודשים מהיום שהוא נכנס לחשבון. נשלח לך תזכורת לפני שהוא פג.</p></details>\n<details><summary>מה קורה אם החזרתי מוצר?</summary><p>הקרדיט שנצבר מההזמנה שהוחזרה יורד מהחשבון, באופן יחסי לסכום שהוחזר.</p></details>\n<details><summary>צריך לשלם על החברות?</summary><p>לא. המועדון חינם לכל מי שרכש אצלנו.</p></details>\n\n<div class=\"nc-review\">\n<h3>קיבלת את ההזמנה?</h3>\n<p class=\"nc-small\">נשמח לשמוע מה דעתך. אפשר להשאיר ביקורת בעמוד המוצר שרכשת. זה עוזר לנו מאוד.</p>\n</div>\n</div>",
+    "metafields": {
+     "nodes": []
+    }
+   }
+  ],
+  "pageInfo": {
+   "hasNextPage": false,
+   "endCursor": "eyJsYXN0X2lkIjoxNjM0ODY0MDA4MzAsImxhc3RfdmFsdWUiOiIyMDI2LTEwLTMxIDE2OjQ2OjAyLjAwMDAwMCJ9"
+  }
+ },
+ "products": {
+  "nodes": [
+   {
+    "id": "gid://shopify/Product/12307648676158",
+    "handle": "green-lagoon-necklace",
+    "title": "שרשרת Lagoon Emerald",
+    "vendor": "OCEAN GEMS",
+    "seo": {
+     "title": "שרשרת Lagoon לגבר | אבן זירקוניה כחולה | עיצוב יוקרתי | NERO STUDIO",
+     "description": "שרשרת Lagoon לגבר בגרסה הירוקה והעוצמתית. תליון עם אבן זירקוניה ירוקה בגימור מבריק ועיצוב יוקרתי בהשראת הטבע והאוקיינוס. שדרג את הלוק שלך עם NERO STUDIO."
+    }
+   }
+  ]
+ },
+ "menus": {
+  "nodes": [
+   {
+    "id": "gid://shopify/Menu/230101254462",
+    "handle": "main-menu",
+    "title": "תפריט",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/540519104830",
+      "title": "כל התכשיטים",
+      "type": "COLLECTION",
+      "url": "/collections/all",
+      "resourceId": "gid://shopify/Collection/459095867710",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/568549376318",
+      "title": "צמידים",
+      "type": "COLLECTION",
+      "url": "/collections/bracelets",
+      "resourceId": "gid://shopify/Collection/448261325118",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/568549343550",
+      "title": "שרשראות",
+      "type": "COLLECTION",
+      "url": "/collections/necklaces",
+      "resourceId": "gid://shopify/Collection/448261292350",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/568549409086",
+      "title": "טבעות",
+      "type": "COLLECTION",
+      "url": "/collections/rings",
+      "resourceId": "gid://shopify/Collection/458227056958",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/599133552958",
+      "title": "סטים",
+      "type": "COLLECTION",
+      "url": "/collections/sets",
+      "resourceId": "gid://shopify/Collection/474637795646",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/578027454782",
+      "title": "קולקציות",
+      "type": "COLLECTIONS",
+      "url": "/collections",
+      "resourceId": null,
+      "tags": [],
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/608500318526",
+        "title": "הנמכרים ביותר",
+        "type": "COLLECTION",
+        "url": "/collections/best-sellers",
+        "resourceId": "gid://shopify/Collection/470357573950",
+        "tags": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/747632951614",
+        "title": "חדש באתר",
+        "type": "COLLECTION",
+        "url": "/collections/new-arrivals",
+        "resourceId": "gid://shopify/Collection/494015676734",
+        "tags": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/745464332606",
+        "title": "WILD SPIRIT",
+        "type": "COLLECTION",
+        "url": "/collections/wild-spirit",
+        "resourceId": "gid://shopify/Collection/493157122366",
+        "tags": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/606991253822",
+        "title": "OCEAN GEMS",
+        "type": "COLLECTION",
+        "url": "/collections/ocean-gems",
+        "resourceId": "gid://shopify/Collection/478425547070",
+        "tags": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/578029912382",
+        "title": "MINIMALIST",
+        "type": "COLLECTION",
+        "url": "/collections/minimalist",
+        "resourceId": "gid://shopify/Collection/464589422910",
+        "tags": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/589997572414",
+        "title": "ESSENCE OF GOD",
+        "type": "COLLECTION",
+        "url": "/collections/essence-of-god",
+        "resourceId": "gid://shopify/Collection/470318121278",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/798955700542",
+      "title": "מועדון NERO",
+      "type": "HTTP",
+      "url": "https://nerostudio.co.il/apps/club",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/Menu/230101287230",
+    "handle": "footer",
+    "title": "תקנון ותנאי השימוש",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/545665515838",
+      "title": "תנאי השימוש",
+      "type": "SHOP_POLICY",
+      "url": "/policies/terms-of-service",
+      "resourceId": "gid://shopify/ShopPolicy/32882426174",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/545641398590",
+      "title": "מדיניות הפרטיות",
+      "type": "SHOP_POLICY",
+      "url": "/policies/privacy-policy",
+      "resourceId": "gid://shopify/ShopPolicy/32882393406",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/545666597182",
+      "title": "מדיניות משלוחים",
+      "type": "SHOP_POLICY",
+      "url": "/policies/shipping-policy",
+      "resourceId": "gid://shopify/ShopPolicy/32882458942",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/545668333886",
+      "title": "החלפות וביטולים",
+      "type": "SHOP_POLICY",
+      "url": "/policies/refund-policy",
+      "resourceId": "gid://shopify/ShopPolicy/32882360638",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/784181756222",
+      "title": "תקנון מבצעים באתר",
+      "type": "PAGE",
+      "url": "/pages/sale-terms",
+      "resourceId": "gid://shopify/Page/160613794110",
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/Menu/232190345534",
+    "handle": "link-list",
+    "title": "כללי",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/545673675070",
+      "title": "הסיפור שלנו",
+      "type": "PAGE",
+      "url": "/pages/our-story",
+      "resourceId": "gid://shopify/Page/119528522046",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/574954209598",
+      "title": "לקוחות מרוצים ⭐",
+      "type": "PAGE",
+      "url": "/pages/reviews",
+      "resourceId": "gid://shopify/Page/129372750142",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/795160543550",
+      "title": "שי לעובדים",
+      "type": "PAGE",
+      "url": "/pages/corporate-gifts",
+      "resourceId": "gid://shopify/Page/163185492286",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/598463775038",
+      "title": "חדשות ועדכונים",
+      "type": "BLOG",
+      "url": "/blogs/news",
+      "resourceId": "gid://shopify/Blog/99713122622",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/748347588926",
+      "title": "שירות לקוחות",
+      "type": "PAGE",
+      "url": "/pages/contact",
+      "resourceId": "gid://shopify/Page/119446470974",
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/Menu/267954880830",
+    "handle": "customer-account-main-menu",
+    "title": "Customer account main menu",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/668259909950",
+      "title": "Orders",
+      "type": "CUSTOMER_ACCOUNT_PAGE",
+      "url": "https://account.nerostudio.co.il/orders",
+      "resourceId": "gid://shopify/CustomerAccountPage/170242900286",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/763353760062",
+      "title": "Profile",
+      "type": "CUSTOMER_ACCOUNT_PAGE",
+      "url": "https://account.nerostudio.co.il/profile",
+      "resourceId": "gid://shopify/CustomerAccountPage/170242933054",
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/Menu/299334041918",
+    "handle": "link-list-1",
+    "title": "תפריט (מובייל אופקי)",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/746973167934",
+      "title": "כל התכשיטים",
+      "type": "COLLECTION",
+      "url": "/collections/all",
+      "resourceId": "gid://shopify/Collection/459095867710",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/746973462846",
+      "title": "צמידים",
+      "type": "COLLECTION",
+      "url": "/collections/bracelets",
+      "resourceId": "gid://shopify/Collection/448261325118",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/746973430078",
+      "title": "שרשראות",
+      "type": "COLLECTION",
+      "url": "/collections/necklaces",
+      "resourceId": "gid://shopify/Collection/448261292350",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/746973495614",
+      "title": "טבעות",
+      "type": "COLLECTION",
+      "url": "/collections/rings",
+      "resourceId": "gid://shopify/Collection/458227056958",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/746973200702",
+      "title": "סטים",
+      "type": "COLLECTION",
+      "url": "/collections/sets",
+      "resourceId": "gid://shopify/Collection/474637795646",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/746973135166",
+      "title": "הנמכרים ביותר",
+      "type": "COLLECTION",
+      "url": "/collections/best-sellers",
+      "resourceId": "gid://shopify/Collection/470357573950",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/747628134718",
+      "title": "חדש באתר",
+      "type": "COLLECTION",
+      "url": "/collections/new-arrivals",
+      "resourceId": "gid://shopify/Collection/494015676734",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/798956323134",
+      "title": "מועדון NERO",
+      "type": "HTTP",
+      "url": "https://nerostudio.co.il/apps/club",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/Menu/310814703934",
+    "handle": "link-list-2",
+    "title": "מידע נוסף",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/780704252222",
+      "title": "שאלות ותשובות ",
+      "type": "PAGE",
+      "url": "/pages/faq",
+      "resourceId": "gid://shopify/Page/147815301438",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/784179593534",
+      "title": "מועדון NERO",
+      "type": "HTTP",
+      "url": "https://nerostudio.co.il/apps/club",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/784179364158",
+      "title": "סוגי התכשיטים באתר",
+      "type": "PAGE",
+      "url": "/pages/%D7%A1%D7%95%D7%92%D7%99-%D7%AA%D7%9B%D7%A9%D7%99%D7%98%D7%99%D7%9D",
+      "resourceId": "gid://shopify/Page/158707810622",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/780703433022",
+      "title": "אחריות וטיב המוצרים",
+      "type": "PAGE",
+      "url": "/pages/warranty-policy",
+      "resourceId": "gid://shopify/Page/160662880574",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/784179069246",
+      "title": "מדריכי מידות לתכשיטים",
+      "type": "PAGE",
+      "url": "/pages/size-guide",
+      "resourceId": "gid://shopify/Page/161491616062",
+      "tags": [],
+      "items": []
+     }
+    ]
+   }
+  ]
+ }
+}

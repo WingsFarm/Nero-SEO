@@ -36,7 +36,7 @@
   "image_alt": "גבר בחליפה עם שעון, טבעת וצמידים דקים על פרק היד - תכשיטים לגבר בזול שנראים יקרים",
   "image_prompt": "Close-up of a man in a grey wool suit, hands crossed, wearing a watch, a band ring and thin bracelets, soft light, no text",
   "image_source": "Pixabay photo id 5576342 (see images/SOURCE.txt)",
-  "status": "scheduled",
+  "status": "merged",
   "word_count": 800,
   "internal_links": [
     {
@@ -55,5 +55,6 @@
   "external_sources": [
     "https://www.newswise.com/articles/nickel-allergy-dermatologists-share-tips-to-avoid-exposure-and-reduce-symptoms"
   ],
-  "shopify_article_id": "gid://shopify/Article/695119511870"
+  "shopify_article_id": "gid://shopify/Article/695119511870",
+  "redirect_to": "/blogs/news/affordable-jewelry-men"
 }
